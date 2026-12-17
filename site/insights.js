@@ -52,7 +52,7 @@ const BRIEFS = {
 };
 
 const PRODUCTS = ["Exchange", "Entra", "SharePoint", "Windows", "Azure", "Defender", "Intune", "Fortinet", "Cisco", "Citrix", "Ivanti", "VMware", "Chrome", "Linux"];
-const haystack = a => `${a.title} ${a.summary}`;
+const haystack = a => `${a.title} ${a.summary} ${a.original?.title || ""} ${a.original?.summary || ""}`;
 const productsOf = a => PRODUCTS.filter(p => new RegExp(`\\b${p}`, "i").test(haystack(a)));
 const themesOf = a => BRIEFS[a.id]?.themes || THEMES.filter(t => t.re.test(haystack(a))
   || (t.key === "misbruik" && (a.likelihood?.kev || a.likelihood?.exploitedReported))

@@ -183,6 +183,7 @@ async function articlePage(id) {
   <div class="article">${meta(a)}
   <h1>${esc(a.title)}</h1><nav class="jump" id="jump" aria-label="Op deze pagina"></nav>
   ${box("In het kort", list(sentences(a.summary)))}
+  ${a.original ? `<p class="warn">Automatisch vertaald uit het Engels, dit kan fouten bevatten. Oorspronkelijke titel: ${esc(a.original.title)}</p>` : ""}
   ${insightBoxes(a)}
   <div class="filters">${btn("read", m.read, "Gelezen")}${btn("fav", m.fav, "Opslaan")}${btn("open", m.action === "open", "Actie vereist")}${btn("done", m.action === "done", "Actie afgerond")}</div>
   ${box("Gegevens", dl([["Publicatiedatum", fmt(a.published)], ["Datum gebeurtenis", /^\d{4}-\d{2}-\d{2}$/.test(a.eventDate) ? fmt(a.eventDate) : esc(a.eventDate || "onbekend")], ["Laatste update", fmt(a.updated)], ["Bron", link(a.sources[0].url, a.sources[0].name)],
