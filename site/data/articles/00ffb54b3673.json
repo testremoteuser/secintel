@@ -1,0 +1,51 @@
+{
+ "id": "00ffb54b3673",
+ "title": "CVE-2025-46337: actief misbruikt - ADOdb ADOdb",
+ "summary": "ADOdb SQL Injection Vulnerability. ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method. Vereiste actie volgens CISA: Apply mitigations in…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T12:00:00Z",
+ "updated": "2026-12-16T12:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA Known Exploited Vulnerabilities",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+   "title": "CVE-2025-46337: actief misbruikt - ADOdb ADOdb",
+   "published": "2026-12-16T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2025-46337"
+ ],
+ "severity": {
+  "cvss": 10.0,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": true,
+  "epss": 0.01365,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: actief misbruik.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

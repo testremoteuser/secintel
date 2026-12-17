@@ -1,0 +1,46 @@
+{
+ "id": "f2212cad88c0",
+ "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
+ "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program] Introduction In July 2026, an ISC diary described scanners looking for Model Context Protocol (MCP) servers on an ordinary web host: about 200 requests from 49 addresses in two weeks [ 1 ] (hereafter referred to as the July…",
+ "categories": [
+  "microsoft",
+  "azure"
+ ],
+ "region": "INT",
+ "published": "2026-12-17T11:41:08Z",
+ "updated": "2026-12-17T11:41:08Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "SANS Internet Storm Center",
+   "url": "https://isc.sans.edu/diary/rss/33596",
+   "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
+   "published": "2026-12-17T11:41:08Z",
+   "primary": true,
+   "type": "onderzoeker",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

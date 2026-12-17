@@ -1,0 +1,43 @@
+{
+ "id": "b386514133bf",
+ "title": "Google agrees to $1 billion fine for requiring AI search for children",
+ "summary": "Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the Federal Trade Commission.",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-17T14:30:00Z",
+ "updated": "2026-12-17T14:30:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "The Record",
+   "url": "https://therecord.media/google-ai-overview-ftc",
+   "title": "Google agrees to $1 billion fine for requiring AI search for children",
+   "published": "2026-12-17T14:30:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "46a428503bb9",
+ "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+ "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+ "categories": [
+  "aanvallen",
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T01:00:00Z",
+ "updated": "2026-12-16T01:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+   "published": "2026-12-16T01:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: overheid.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

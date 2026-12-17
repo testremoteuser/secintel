@@ -1,0 +1,43 @@
+{
+ "id": "62dbed75bf3f",
+ "title": "Financial regulators confident on bank security, mostly mum on technical details",
+ "summary": "The post Financial regulators confident on bank security, mostly mum on technical details appeared first on CyberScoop .",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-15T22:19:53Z",
+ "updated": "2026-12-15T22:19:53Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/",
+   "title": "Financial regulators confident on bank security, mostly mum on technical details",
+   "published": "2026-12-15T22:19:53Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

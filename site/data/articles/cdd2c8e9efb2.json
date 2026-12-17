@@ -1,0 +1,46 @@
+{
+ "id": "cdd2c8e9efb2",
+ "title": "Gemeente Almelo waarschuwt voor datalek met gegevens inwoners",
+ "summary": "De gemeente Almelo waarschuwt voor een datalek, waarbij de gegevens van inwoners twee maanden lang voor iedereen op internet ...",
+ "categories": [
+  "datalekken",
+  "overheid"
+ ],
+ "region": "NL",
+ "published": "2026-12-16T16:15:57Z",
+ "updated": "2026-12-16T16:15:57Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966172/Gemeente+Almelo+waarschuwt+voor+datalek+met+gegevens+inwoners?channel=rss",
+   "title": "Gemeente Almelo waarschuwt voor datalek met gegevens inwoners",
+   "published": "2026-12-16T16:15:57Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Nederland, overheid.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": true
+ }
+}

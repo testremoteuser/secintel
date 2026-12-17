@@ -1,0 +1,45 @@
+{
+ "id": "c4f51f04ca0b",
+ "title": "NIST’s International Cybersecurity and Privacy Engagement Update – Looking Back on International Engagement on NIST Frameworks and Guidelines in 2026",
+ "summary": "Over the past year, NIST has continued to engage with our international stakeholders to strengthen the implementation of NIST cybersecurity and privacy resources and frameworks to help them improve cybersecurity risk management. We look forward to more opportunities in the next year to increase this collaboration and…",
+ "categories": [
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-09T12:00:00Z",
+ "updated": "2026-12-09T12:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NIST cybersecurity",
+   "url": "https://www.nist.gov/blogs/cybersecurity-insights/nists-international-cybersecurity-and-privacy-engagement-update-looking",
+   "title": "NIST’s International Cybersecurity and Privacy Engagement Update – Looking Back on International Engagement on NIST Frameworks and Guidelines in 2026",
+   "published": "2026-12-09T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: overheid.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

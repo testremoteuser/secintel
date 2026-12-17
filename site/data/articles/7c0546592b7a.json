@@ -1,0 +1,64 @@
+{
+ "id": "7c0546592b7a",
+ "title": "Schneider Electric Google Brotli Decoder",
+ "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-15T12:00:00Z",
+ "updated": "2026-12-16T14:02:59Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+   "title": "Schneider Electric Google Brotli Decoder",
+   "published": "2026-12-15T12:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0577",
+   "title": "NCSC-2026-0577 [1.00] [M/H] Kwetsbaarheid verholpen in JD Edwards EnterpriseOne",
+   "published": "2026-12-16T14:02:59Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-111497"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "epss": 0.99998,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [
+  {
+   "date": "2026-12-16T14:02:59Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL beveiligingsadviezen"
+  }
+ ],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

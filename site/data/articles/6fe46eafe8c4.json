@@ -1,0 +1,48 @@
+{
+ "id": "6fe46eafe8c4",
+ "title": "NCSC-2026-0571 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Analytics",
+ "summary": "Oracle heeft 15 kwetsbaarheden verholpen in Oracle Analytics. Daarvan kunnen 6 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. Alle kwetsbaarheden bevinden zich in Oracle Business Intelligence Enterprise Edition versies 8.2.0.0.0, 12.2.1.4.0 en 26.01.0.0.0, de zwaarste in de component…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-16T13:53:58Z",
+ "updated": "2026-12-16T13:53:58Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0571",
+   "title": "NCSC-2026-0571 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Analytics",
+   "published": "2026-12-16T13:53:58Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-127566"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "epss": 0.00615,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

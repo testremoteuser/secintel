@@ -1,0 +1,52 @@
+{
+ "id": "466c1dbcdc6e",
+ "title": "NCSC-2026-0576 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Enterprise Manager",
+ "summary": "Oracle heeft vijf kwetsbaarheden verholpen in Oracle Enterprise Manager. De kwetsbaarheden treffen versies 13.5 en 24.1 van Oracle Enterprise Manager en versie 24.1.1.0.0 van Oracle Enterprise Manager for Miscellaneous Plug-ins. Van de vijf kwetsbaarheden hebben er vier een CVSS-score van 8.8. De vijfde kwetsbaarheid…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-16T14:02:37Z",
+ "updated": "2026-12-16T14:02:37Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0576",
+   "title": "NCSC-2026-0576 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Enterprise Manager",
+   "published": "2026-12-16T14:02:37Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-114922",
+  "CVE-2026-114936",
+  "CVE-2026-115045",
+  "CVE-2026-127471",
+  "CVE-2026-127484"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "epss": 0.00286,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

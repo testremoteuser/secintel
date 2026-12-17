@@ -1,0 +1,54 @@
+{
+ "id": "77c51f4dc042",
+ "title": "Pour one out for our incident response friends",
+ "summary": "Whooooweeeee! What a heck of a past 60 days. NemesIIS , am I right? Or was it PHP2Shell ? Terminal2Shell ? IIS2Bleed ? I can’t keep them straight anymore, even the joke websites, and odds are most you can’t either. This is our new normal. The Known Exploited Vulnerability (KEV) database, published by CISA, tracks CVEs…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden",
+  "microsoft",
+  "defender"
+ ],
+ "region": "INT",
+ "published": "2026-12-17T19:00:00Z",
+ "updated": "2026-12-17T19:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Cisco Talos",
+   "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+   "title": "Pour one out for our incident response friends",
+   "published": "2026-12-17T19:00:00Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [
+  "CVE-2023-20867"
+ ],
+ "severity": {
+  "cvss": 3.9,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "epss": 0.13638,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

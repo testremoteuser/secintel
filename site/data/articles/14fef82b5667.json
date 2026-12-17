@@ -1,0 +1,51 @@
+{
+ "id": "14fef82b5667",
+ "title": "CVE-2024-37152: actief misbruikt - Argo Project Argo CD",
+ "summary": "Argo Project Argo CD Improper Authentication Vulnerability. Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T12:00:00Z",
+ "updated": "2026-12-16T12:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA Known Exploited Vulnerabilities",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+   "title": "CVE-2024-37152: actief misbruikt - Argo Project Argo CD",
+   "published": "2026-12-16T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2024-37152"
+ ],
+ "severity": {
+  "cvss": 5.3,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": true,
+  "epss": 0.18624,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: actief misbruik.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "1fe2136fd4b4",
+ "title": "NCSC maakt Flash-reports met informatie over cyberdreigingen openbaar",
+ "summary": "Het Nationaal Cyber Security Centrum (NCSC) heeft besloten om de meeste Flash-reports die het publiceerde openbaar te maken. ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-17T12:55:42Z",
+ "updated": "2026-12-17T12:55:42Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966315/NCSC+maakt+Flash-reports+met+informatie+over+cyberdreigingen+openbaar?channel=rss",
+   "title": "NCSC maakt Flash-reports met informatie over cyberdreigingen openbaar",
+   "published": "2026-12-17T12:55:42Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

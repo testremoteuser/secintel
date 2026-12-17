@@ -1,0 +1,43 @@
+{
+ "id": "81961afb56c5",
+ "title": "[UPDATE] [hoch] Xwayland und X.Org X Server: Mehrere Schwachstellen",
+ "summary": "Ein Angreifer kann mehrere Schwachstellen in Xwayland und X.Org X11 ausnutzen, um einen Denial of Service Angriff durchzuführen, möglicherweise vertrauliche Informationen offenzulegen oder den Speicher zu beschädigen.",
+ "categories": [],
+ "region": "EU",
+ "published": "2026-12-17T12:14:42Z",
+ "updated": "2026-12-17T12:14:42Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4511",
+   "title": "[UPDATE] [hoch] Xwayland und X.Org X Server: Mehrere Schwachstellen",
+   "published": "2026-12-17T12:14:42Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

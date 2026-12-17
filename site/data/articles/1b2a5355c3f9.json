@@ -1,0 +1,43 @@
+{
+ "id": "1b2a5355c3f9",
+ "title": "Kabinet start onderzoek naar risico's van AI-speelgoed voor kinderen",
+ "summary": "Het kabinet gaat onderzoek doen naar de risico's van AI-speelgoed voor kinderen en zal daarbij kijken via welke wetgeving de ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-16T08:29:15Z",
+ "updated": "2026-12-16T08:29:15Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966053/Kabinet+start+onderzoek+naar+risico%27s+van+AI-speelgoed+voor+kinderen?channel=rss",
+   "title": "Kabinet start onderzoek naar risico's van AI-speelgoed voor kinderen",
+   "published": "2026-12-16T08:29:15Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

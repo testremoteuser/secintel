@@ -1,0 +1,47 @@
+{
+ "id": "f314e34aa65b",
+ "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+ "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence…",
+ "categories": [
+  "aanvallen",
+  "microsoft",
+  "defender"
+ ],
+ "region": "INT",
+ "published": "2026-12-11T17:00:00Z",
+ "updated": "2026-12-11T17:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft Security Blog",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+   "published": "2026-12-11T17:00:00Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 5,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie, Europa.",
+  "microsoft": true,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

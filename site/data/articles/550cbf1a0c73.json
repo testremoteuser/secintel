@@ -1,0 +1,47 @@
+{
+ "id": "550cbf1a0c73",
+ "title": "Microsoft meldt actief misbruik van iis2bleed-lek in Windows HTTP.sys",
+ "summary": "Aanvallers maken actief misbruik van een beveiligingslek in Windows HTTP.sys, waarvoor op 8 december updates verschenen. Bij de ...",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "NL",
+ "published": "2026-12-17T10:44:59Z",
+ "updated": "2026-12-17T10:44:59Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966258/Microsoft+meldt+actief+misbruik+van+iis2bleed-lek+in+Windows+HTTP_sys?channel=rss",
+   "title": "Microsoft meldt actief misbruik van iis2bleed-lek in Windows HTTP.sys",
+   "published": "2026-12-17T10:44:59Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Kritiek",
+ "priorityReason": "Actief misbruik van veelgebruikte bedrijfssoftware. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 5,
+  "reason": "Geraakt: Microsoft-ecosysteem, Nederland, actief misbruik.",
+  "microsoft": true,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

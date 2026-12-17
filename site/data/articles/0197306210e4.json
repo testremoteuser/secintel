@@ -1,0 +1,45 @@
+{
+ "id": "0197306210e4",
+ "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+ "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "INT",
+ "published": "2026-12-15T22:06:45Z",
+ "updated": "2026-12-15T22:06:45Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Dark Reading",
+   "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+   "published": "2026-12-15T22:06:45Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

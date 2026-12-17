@@ -1,0 +1,43 @@
+{
+ "id": "62a49de440a9",
+ "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+ "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in…",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-15T11:00:00Z",
+ "updated": "2026-12-15T11:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+   "published": "2026-12-15T11:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

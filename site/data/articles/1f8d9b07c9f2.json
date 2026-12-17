@@ -1,0 +1,45 @@
+{
+ "id": "1f8d9b07c9f2",
+ "title": "Meerdere kwetsbaarheden in PHP 8.2 t/m 8.6 met risico op misbruik",
+ "summary": "Er zijn 15 kwetsbaarheden gevonden in PHP, een veelgebruikte programmeertaal voor websites. Deze kwetsbaarheden treffen de versies 8.2 tot en met 8.6 en hebben CVSS-scores tot 9,3, wat wijst op een hoog risico. De kans op misbruik wordt als middelmatig beoordeeld, maar de mogelijke schade is groot. Het NCSC adviseert…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-17T15:30:54Z",
+ "updated": "2026-12-17T15:30:54Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL nieuws",
+   "url": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-php-82-tm-86-met-risico-op-misbruik",
+   "title": "Meerdere kwetsbaarheden in PHP 8.2 t/m 8.6 met risico op misbruik",
+   "published": "2026-12-17T15:30:54Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

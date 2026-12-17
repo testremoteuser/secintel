@@ -1,0 +1,76 @@
+{
+ "id": "acb8aa587192",
+ "title": "CVE-2026-142383: actief misbruikt - Fortinet FortiWeb",
+ "summary": "Fortinet FortiWeb Path Traversal Vulnerability. Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator. Vereiste actie volgens CISA: Apply mitigations in accordance with vendor…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T12:00:00Z",
+ "updated": "2026-12-17T05:16:22Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA Known Exploited Vulnerabilities",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+   "title": "CVE-2026-142383: actief misbruikt - Fortinet FortiWeb",
+   "published": "2026-12-16T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  },
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+   "published": "2026-12-16T14:22:28Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  },
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "published": "2026-12-17T05:16:22Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [
+  "CVE-2026-142383"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": true,
+  "epss": 0.04795,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [
+  {
+   "date": "2026-12-16T14:22:28Z",
+   "note": "Aanvullende berichtgeving: SecurityWeek"
+  },
+  {
+   "date": "2026-12-17T05:16:22Z",
+   "note": "Aanvullende berichtgeving: The Hacker News"
+  }
+ ],
+ "priority": "Kritiek",
+ "priorityReason": "Actief misbruik van veelgebruikte bedrijfssoftware. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: actief misbruik.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

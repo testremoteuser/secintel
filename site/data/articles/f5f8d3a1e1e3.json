@@ -1,0 +1,53 @@
+{
+ "id": "f5f8d3a1e1e3",
+ "title": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
+ "summary": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Part 1 covered account compromise, email impersonation and unauthorized mailbox access, while Part 2 followed malicious email into the signed-in web client. Part 3 examined Zimbra's document services and…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden",
+  "technieken"
+ ],
+ "region": "INT",
+ "published": "2026-12-17T10:28:42Z",
+ "updated": "2026-12-17T10:28:42Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Rapid7",
+   "url": "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+   "title": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
+   "published": "2026-12-17T10:28:42Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [
+  "CVE-2026-50056",
+  "CVE-2026-50057",
+  "CVE-2026-93640",
+  "CVE-2026-93645"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "epss": 0.00521,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "04fe30c47d85",
+ "title": "Rein Security partners with E2B to bring runtime protection to sandboxed AI agents",
+ "summary": "Organizations are moving quickly to build sandboxed AI agents, and for the security teams asked to approve them, the appeal is clear. Running an agent inside its own isolated environment offers a level of control that few deployment models can match, which has made sandboxing one of the hottest trends in AI agent…",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-17T14:00:05Z",
+ "updated": "2026-12-17T14:00:05Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/",
+   "title": "Rein Security partners with E2B to bring runtime protection to sandboxed AI agents",
+   "published": "2026-12-17T14:00:05Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

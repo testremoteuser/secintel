@@ -1,0 +1,53 @@
+{
+ "id": "846f3acb0d10",
+ "title": "CVE-2024-3157: actief misbruikt - Google Chromium",
+ "summary": "Google Chromium Out-of-Bounds Write Vulnerability. Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T12:00:00Z",
+ "updated": "2026-12-16T12:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA Known Exploited Vulnerabilities",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+   "title": "CVE-2024-3157: actief misbruikt - Google Chromium",
+   "published": "2026-12-16T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2024-3157"
+ ],
+ "severity": {
+  "cvss": 9.6,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": true,
+  "epss": 0.01638,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Kritiek",
+ "priorityReason": "Actief misbruik van veelgebruikte bedrijfssoftware. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, actief misbruik.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

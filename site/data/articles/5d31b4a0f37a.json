@@ -1,0 +1,45 @@
+{
+ "id": "5d31b4a0f37a",
+ "title": "Your 2027 Security Priorities: A Plan for the First 90 Days",
+ "summary": "Your team may be responsible for controlling AI access, investigating suspicious activity, and fixing exposures, while the authority to approve changes sits elsewhere in the business. Making progress in the first quarter means getting the right people involved, agreeing what they can deliver, and deciding how you’ll…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-17T14:32:53Z",
+ "updated": "2026-12-17T14:32:53Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Rapid7",
+   "url": "https://www.rapid7.com/blog/post/it-2027-security-priorities-first-90-days",
+   "title": "Your 2027 Security Priorities: A Plan for the First 90 Days",
+   "published": "2026-12-17T14:32:53Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: identity, data of detectie.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

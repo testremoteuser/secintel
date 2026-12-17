@@ -1,0 +1,70 @@
+{
+ "id": "0719894727bc",
+ "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
+ "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-15T02:00:03Z",
+ "updated": "2026-12-17T02:55:12Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "SANS Internet Storm Center",
+   "url": "https://isc.sans.edu/diary/rss/33624",
+   "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
+   "published": "2026-12-15T02:00:03Z",
+   "primary": true,
+   "type": "onderzoeker",
+   "reliability": 4
+  },
+  {
+   "name": "SANS Internet Storm Center",
+   "url": "https://isc.sans.edu/diary/rss/33630",
+   "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
+   "published": "2026-12-16T04:25:11Z",
+   "primary": true,
+   "type": "onderzoeker",
+   "reliability": 4
+  },
+  {
+   "name": "SANS Internet Storm Center",
+   "url": "https://isc.sans.edu/diary/rss/33634",
+   "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+   "published": "2026-12-17T02:55:12Z",
+   "primary": true,
+   "type": "onderzoeker",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [
+  {
+   "date": "2026-12-16T04:25:11Z",
+   "note": "Aanvullende berichtgeving: SANS Internet Storm Center"
+  },
+  {
+   "date": "2026-12-17T02:55:12Z",
+   "note": "Aanvullende berichtgeving: SANS Internet Storm Center"
+  }
+ ],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

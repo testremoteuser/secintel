@@ -1,0 +1,63 @@
+{
+ "id": "49c6acefb6f0",
+ "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
+ "summary": "Oracle heeft 3 kwetsbaarheden verholpen in Oracle Database Server, waaronder in Oracle Text & XML Database. Van de 3 kwetsbaarheden hebben er 2 een CVSS-score van 9.0 of hoger, variërend van 9.8 tot 9.9. Één van deze 2 kwetsbaarheden kan zonder authenticatie op afstand via het netwerk worden misbruikt. Op dit moment…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-16T13:42:09Z",
+ "updated": "2026-12-16T14:09:49Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570",
+   "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
+   "published": "2026-12-16T13:42:09Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "NCSC-NL nieuws",
+   "url": "https://www.ncsc.nl/alerts/ernstige-kwetsbaarheden-in-oracle-database-server",
+   "title": "Ernstige kwetsbaarheden in Oracle Database Server",
+   "published": "2026-12-16T14:09:49Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-127506",
+  "CVE-2026-127507"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "epss": 0.01502,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [
+  {
+   "date": "2026-12-16T14:09:49Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL nieuws"
+  }
+ ],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

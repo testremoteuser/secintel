@@ -1,0 +1,45 @@
+{
+ "id": "cbd04cbdec8b",
+ "title": "2026-029: Critical Vulnerability in Keycloak",
+ "summary": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators. CERT-EU recommends updating affected…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "EU",
+ "published": "2026-12-17T11:31:50Z",
+ "updated": "2026-12-17T11:31:50Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CERT-EU advisories",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+   "title": "2026-029: Critical Vulnerability in Keycloak",
+   "published": "2026-12-17T11:31:50Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: identity, data of detectie, Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

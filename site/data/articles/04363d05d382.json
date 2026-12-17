@@ -1,0 +1,46 @@
+{
+ "id": "04363d05d382",
+ "title": "Kwetsbaarheden in Microsoft Windows Admin Center en DFS: update nu",
+ "summary": "Er zijn drie kwetsbaarheden gevonden in Microsoft Windows Admin Center, Windows Distributed File System (DFS) en Microsoft AutoUpdate (MAU). Deze kwetsbaarheden hebben een middelgrote kans op misbruik en kunnen leiden tot hoge schade. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de risico's als middelgroot…",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "NL",
+ "published": "2026-12-11T14:11:13Z",
+ "updated": "2026-12-11T14:11:13Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL nieuws",
+   "url": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-microsoft-windows-admin-center-en-dfs-update-nu",
+   "title": "Kwetsbaarheden in Microsoft Windows Admin Center en DFS: update nu",
+   "published": "2026-12-11T14:11:13Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, Nederland.",
+  "microsoft": true,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

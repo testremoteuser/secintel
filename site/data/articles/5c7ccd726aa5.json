@@ -1,0 +1,45 @@
+{
+ "id": "5c7ccd726aa5",
+ "title": "Booking.com meldt datalek met identiteitsbewijzen van gebruikers",
+ "summary": "Booking.com heeft gebruikers gewaarschuwd voor een datalek met hun identiteitsbewijzen, die als onderdeel van de online ...",
+ "categories": [
+  "datalekken"
+ ],
+ "region": "NL",
+ "published": "2026-12-17T12:37:00Z",
+ "updated": "2026-12-17T12:37:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966307/Booking_com+meldt+datalek+met+identiteitsbewijzen+van+gebruikers?channel=rss",
+   "title": "Booking.com meldt datalek met identiteitsbewijzen van gebruikers",
+   "published": "2026-12-17T12:37:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

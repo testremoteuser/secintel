@@ -1,0 +1,46 @@
+{
+ "id": "9437c0ca9a59",
+ "title": "An acquisition is an attack surface you paid for",
+ "summary": "Every acquisition is also a security event. Buyers spend months examining a target’s financials and customers because that’s what they’re paying for. The network gets far less scrutiny, even though it’s harder to assess than a balance sheet. It changes daily, its documentation is incomplete, and the people who built…",
+ "categories": [
+  "aanvallen",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T11:00:00Z",
+ "updated": "2026-12-16T11:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/mergers-acquisitions-cybersecurity-due-diligence-inherited-risk-opinion/",
+   "title": "An acquisition is an attack surface you paid for",
+   "published": "2026-12-16T11:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

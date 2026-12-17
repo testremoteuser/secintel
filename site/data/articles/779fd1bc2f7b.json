@@ -1,0 +1,47 @@
+{
+ "id": "779fd1bc2f7b",
+ "title": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked",
+ "summary": "Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack",
+ "categories": [
+  "aanvallen",
+  "datalekken",
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T12:16:00Z",
+ "updated": "2026-12-16T12:16:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
+   "title": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked",
+   "published": "2026-12-16T12:16:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "f620f8aea54c",
+ "title": "ARTEX-Like Frameworks Account for Third of Critical Incidents",
+ "summary": "ReliaQuest says one in three of the critical incidents it investigated in the past three months was linked to ARTEX",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-17T13:00:00Z",
+ "updated": "2026-12-17T13:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/artexlike-frameworks-third/",
+   "title": "ARTEX-Like Frameworks Account for Third of Critical Incidents",
+   "published": "2026-12-17T13:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

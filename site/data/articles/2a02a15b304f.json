@@ -1,0 +1,51 @@
+{
+ "id": "2a02a15b304f",
+ "title": "CVE-2022-32793: actief misbruikt - Apple Multiple Products",
+ "summary": "Apple Multiple Products Out-of-Bounds Write Vulnerability. Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory. Vereiste actie volgens CISA: Apply mitigations in accordance with vendor…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T12:00:00Z",
+ "updated": "2026-12-16T12:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA Known Exploited Vulnerabilities",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+   "title": "CVE-2022-32793: actief misbruikt - Apple Multiple Products",
+   "published": "2026-12-16T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2022-32793"
+ ],
+ "severity": {
+  "cvss": 7.5,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": true,
+  "epss": 0.01897,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Kritiek",
+ "priorityReason": "Actief misbruik van veelgebruikte bedrijfssoftware. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: actief misbruik.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "35efb4c0013d",
+ "title": "Nine in 10 Companies Report a Printer Compromise",
+ "summary": "HP warns that lack of printer monitoring has led to mass machine compromise over past two years",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T10:00:00Z",
+ "updated": "2026-12-16T10:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/nine-10-companies-report-printer/",
+   "title": "Nine in 10 Companies Report a Printer Compromise",
+   "published": "2026-12-16T10:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

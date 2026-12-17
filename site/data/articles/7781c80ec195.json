@@ -1,0 +1,45 @@
+{
+ "id": "7781c80ec195",
+ "title": "Computerworm verspreidt zich automatisch via Windows NemesIIS-lek",
+ "summary": "Antivirusbedrijf ESET waarschuwt voor een computerworm die zich automatisch via het Windows NemesIIS-lek verspreidt. De ...",
+ "categories": [
+  "microsoft"
+ ],
+ "region": "NL",
+ "published": "2026-12-15T13:39:26Z",
+ "updated": "2026-12-15T13:39:26Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/965962/Computerworm+verspreidt+zich+automatisch+via+Windows+NemesIIS-lek?channel=rss",
+   "title": "Computerworm verspreidt zich automatisch via Windows NemesIIS-lek",
+   "published": "2026-12-15T13:39:26Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, Nederland.",
+  "microsoft": true,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

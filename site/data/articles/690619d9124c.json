@@ -1,0 +1,78 @@
+{
+ "id": "690619d9124c",
+ "title": "Apple Patches December 2026, (Tue, Dec 15th)",
+ "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited. In recent days, details about a new iOS sandbox escape vulnerability, also known as the \"hotd0g\" vulnerability, were released. It does not…",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-15T13:33:19Z",
+ "updated": "2026-12-15T13:33:19Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "SANS Internet Storm Center",
+   "url": "https://isc.sans.edu/diary/rss/33626",
+   "title": "Apple Patches December 2026, (Tue, Dec 15th)",
+   "published": "2026-12-15T13:33:19Z",
+   "primary": true,
+   "type": "onderzoeker",
+   "reliability": 4
+  }
+ ],
+ "cves": [
+  "CVE-2026-112411",
+  "CVE-2026-112412",
+  "CVE-2026-112419",
+  "CVE-2026-112420",
+  "CVE-2026-112422",
+  "CVE-2026-112431",
+  "CVE-2026-112435",
+  "CVE-2026-112436",
+  "CVE-2026-112439",
+  "CVE-2026-112445",
+  "CVE-2026-112450",
+  "CVE-2026-112452",
+  "CVE-2026-112458",
+  "CVE-2026-112460",
+  "CVE-2026-112461",
+  "CVE-2026-112463",
+  "CVE-2026-112489",
+  "CVE-2026-112490",
+  "CVE-2026-112509",
+  "CVE-2026-112527",
+  "CVE-2026-112528",
+  "CVE-2026-112549",
+  "CVE-2026-112564",
+  "CVE-2026-112573",
+  "CVE-2026-112574",
+  "CVE-2026-112578",
+  "CVE-2026-112579",
+  "CVE-2026-112580",
+  "CVE-2026-112581",
+  "CVE-2026-112583"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "epss": 0.00677,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

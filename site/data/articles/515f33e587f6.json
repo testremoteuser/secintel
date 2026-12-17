@@ -1,0 +1,43 @@
+{
+ "id": "515f33e587f6",
+ "title": "Bunq-klant die door fraude 81.000 euro verloor vangt bot bij klachteninstituut",
+ "summary": "Een klant van bunq die als gevolg van bankhelpdeskfraude 81.000 euro verloor heeft tevergeefs bij het financiële ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-16T14:46:26Z",
+ "updated": "2026-12-16T14:46:26Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966151/Bunq-klant+die+door+fraude+81_000+euro+verloor+vangt+bot+bij+klachteninstituut?channel=rss",
+   "title": "Bunq-klant die door fraude 81.000 euro verloor vangt bot bij klachteninstituut",
+   "published": "2026-12-16T14:46:26Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "0bc5e29b5165",
+ "title": "Meta, ministers en uitzendbureaus genomineerd voor Big Brother Award",
+ "summary": "Techbedrijf Meta, ministers Heerma van Binnenlandse Zaken, Yesilgoz van Defensie en Van Weel van Justitie en Veiligheid en ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-16T09:53:00Z",
+ "updated": "2026-12-16T09:53:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966060/Meta%2C+ministers+en+uitzendbureaus+genomineerd+voor+Big+Brother+Award?channel=rss",
+   "title": "Meta, ministers en uitzendbureaus genomineerd voor Big Brother Award",
+   "published": "2026-12-16T09:53:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

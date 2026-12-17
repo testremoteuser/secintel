@@ -1,0 +1,47 @@
+{
+ "id": "926f5fd33839",
+ "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
+ "summary": "If you already test networks with Metasploit , you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak , the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the…",
+ "categories": [
+  "aanvallen",
+  "datalekken",
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T14:00:00Z",
+ "updated": "2026-12-16T14:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Rapid7",
+   "url": "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak",
+   "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
+   "published": "2026-12-16T14:00:00Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: identity, data of detectie.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

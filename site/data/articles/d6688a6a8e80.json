@@ -1,0 +1,49 @@
+{
+ "id": "d6688a6a8e80",
+ "title": "CVE-2026-118740 Aspire Security Feature Bypass Vulnerability",
+ "summary": "Added Aspire Dashboard CLI 17.0.2 to the Security Updates table. Customers who use the Aspire Dashboard CLI should update to version 17.0.2 or later.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T16:00:00Z",
+ "updated": "2026-12-16T16:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft Security Update Guide",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118740",
+   "title": "CVE-2026-118740 Aspire Security Feature Bypass Vulnerability",
+   "published": "2026-12-16T16:00:00Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [
+  "CVE-2026-118740"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "epss": 0.00923,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

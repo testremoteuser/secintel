@@ -1,0 +1,43 @@
+{
+ "id": "d2ddfce83c13",
+ "title": "Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you",
+ "summary": "On March 14, 2025, the release tags of a widely used GitHub Action were repointed to a single malicious commit. Any pipeline that referred to the action by version ran the new code on its next build. That code read secrets out of the build runner’s memory and printed them into the build log. One analysis later counted…",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-17T07:30:53Z",
+ "updated": "2026-12-17T07:30:53Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/github-actions-workflow-security/",
+   "title": "Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you",
+   "published": "2026-12-17T07:30:53Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

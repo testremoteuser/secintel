@@ -1,0 +1,43 @@
+{
+ "id": "c1a8e8f9b613",
+ "title": "Evolution des publications vulnérabilités du CERT FR (17 décembre 2026)",
+ "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre croissant de produits (plus de 600 actuellement) d’un...",
+ "categories": [],
+ "region": "EU",
+ "published": "2026-12-17T00:00:00Z",
+ "updated": "2026-12-17T00:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CERT-FR",
+   "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
+   "title": "Evolution des publications vulnérabilités du CERT FR (17 décembre 2026)",
+   "published": "2026-12-17T00:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

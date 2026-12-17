@@ -1,0 +1,47 @@
+{
+ "id": "ecd1d3e7a6e0",
+ "title": "Iranian espionage campaign targeting academics, former officials tracks alongside war",
+ "summary": "Likely Iranian government-linked hackers set up lookalike CBS News and Atlantic Council webpages to get espionage targets among former government officials and academics to register as guests or sign up for meetings, a cybersecurity firm said in a report published Thursday. The hackers would use the pages to lure…",
+ "categories": [
+  "aanvallen",
+  "microsoft",
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-17T19:41:41Z",
+ "updated": "2026-12-17T19:41:41Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/",
+   "title": "Iranian espionage campaign targeting academics, former officials tracks alongside war",
+   "published": "2026-12-17T19:41:41Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, overheid.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "ed94c20a4cbc",
+ "title": "Griekse student krijgt voor soa-onderzoek AVG-boete van 20.000 euro",
+ "summary": "Een Griekse student geneeskunde heeft wegens een soa-onderzoek een AVG-boete van 20.000 euro gekregen, zo laat de Griekse ...",
+ "categories": [
+  "wet-eu"
+ ],
+ "region": "NL",
+ "published": "2026-12-15T15:37:52Z",
+ "updated": "2026-12-15T15:37:52Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/965986/Griekse+student+krijgt+voor+soa-onderzoek+AVG-boete+van+20_000+euro?channel=rss",
+   "title": "Griekse student krijgt voor soa-onderzoek AVG-boete van 20.000 euro",
+   "published": "2026-12-15T15:37:52Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

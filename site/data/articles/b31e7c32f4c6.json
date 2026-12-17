@@ -1,0 +1,43 @@
+{
+ "id": "b31e7c32f4c6",
+ "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+ "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-17T05:31:30Z",
+ "updated": "2026-12-17T05:31:30Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "published": "2026-12-17T05:31:30Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "id": "dfc724a3c531",
+ "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+ "summary": "On 16 December 2026, Cisco published a security advisory addressing a critical vulnerability affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Firewall Threat Defense (FTD) software. The vulnerability could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden"
+ ],
+ "region": "EU",
+ "published": "2026-12-16T17:31:30Z",
+ "updated": "2026-12-17T11:31:02Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CERT-EU advisories",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-028/",
+   "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "published": "2026-12-17T11:31:02Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "Rapid7",
+   "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
+   "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+   "published": "2026-12-16T17:31:30Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [
+  "CVE-2026-131524",
+  "CVE-2026-131525",
+  "CVE-2026-131526",
+  "CVE-2026-131527",
+  "CVE-2026-131529"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "epss": 0.09441,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [
+  {
+   "date": "2026-12-16T17:31:30Z",
+   "note": "Aanvullende berichtgeving: Rapid7"
+  }
+ ],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

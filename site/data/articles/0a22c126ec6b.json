@@ -1,0 +1,96 @@
+{
+ "id": "0a22c126ec6b",
+ "title": "[NEU] [hoch] Progress Software MOVEit: Mehrere Schwachstellen",
+ "summary": "Ein Angreifer kann mehrere Schwachstellen in Progress Software MOVEit ausnutzen, um einen Cross-Site Scripting Angriff durchzuführen, Sicherheitsmaßnahmen zu umgehen oder Informationen auszulesen.",
+ "categories": [],
+ "region": "EU",
+ "published": "2026-12-17T12:30:48Z",
+ "updated": "2026-12-17T12:31:35Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5355",
+   "title": "[NEU] [hoch] Progress Software MOVEit: Mehrere Schwachstellen",
+   "published": "2026-12-17T12:30:48Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5362",
+   "title": "[NEU] [hoch] LiteLLM: Mehrere Schwachstellen",
+   "published": "2026-12-17T12:31:12Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5359",
+   "title": "[NEU] [hoch] MediaWiki: Mehrere Schwachstellen",
+   "published": "2026-12-17T12:31:12Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5371",
+   "title": "[NEU] [hoch] Google Cloud Platform: Mehrere Schwachstellen",
+   "published": "2026-12-17T12:31:34Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5374",
+   "title": "[NEU] [hoch] PgBouncer: Mehrere Schwachstellen",
+   "published": "2026-12-17T12:31:35Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [
+  {
+   "date": "2026-12-17T12:31:12Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-17T12:31:12Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-17T12:31:34Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-17T12:31:35Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  }
+ ],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

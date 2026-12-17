@@ -1,0 +1,52 @@
+{
+ "id": "907379a13438",
+ "title": "Released: December 2026 Exchange Server Security Updates",
+ "summary": "Microsoft has released Security Updates (SUs) for vulnerabilities found in: Exchange Server Subscription Edition (SE) SUs are available for the following specific versions of Exchange Server: Exchange SE RTM Exchange SE CU1 The December 2026 SUs address vulnerabilities responsibly reported to Microsoft by security…",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-10T22:11:45Z",
+ "updated": "2026-12-10T22:11:45Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Exchange Team Blog",
+   "url": "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-december-2026-exchange-server-security-updates/ba-p/4579442",
+   "title": "Released: December 2026 Exchange Server Security Updates",
+   "published": "2026-12-10T22:11:45Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [
+  "CVE-2026-105519",
+  "CVE-2026-135353",
+  "CVE-2026-142748",
+  "CVE-2026-145693"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "epss": 0.99797,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

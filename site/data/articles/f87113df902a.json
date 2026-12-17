@@ -1,0 +1,46 @@
+{
+ "id": "f87113df902a",
+ "title": "Wifi-routers met MediaTek-chip kwetsbaar voor wifi-aanval",
+ "summary": "Een beveiligingslek in de wifi-drivers van chipfabrikant MediaTek maakt het mogelijk voor ongeauthenticeerde aanvallers om ...",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-15T16:19:39Z",
+ "updated": "2026-12-15T16:19:39Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966002/Wifi-routers+met+MediaTek-chip+kwetsbaar+voor+wifi-aanval?channel=rss",
+   "title": "Wifi-routers met MediaTek-chip kwetsbaar voor wifi-aanval",
+   "published": "2026-12-15T16:19:39Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

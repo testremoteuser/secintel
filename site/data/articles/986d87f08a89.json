@@ -1,0 +1,43 @@
+{
+ "id": "986d87f08a89",
+ "title": "Staatssecretaris: leverancier mag AI-functies niet verplichten bij scholen",
+ "summary": "Leveranciers zoals Google mogen AI-functies niet verplichten bij scholen of automatisch instellen, zo stelt staatssecretaris ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-15T14:34:52Z",
+ "updated": "2026-12-15T14:34:52Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/965975/Staatssecretaris%3A+leverancier+mag+AI-functies+niet+verplichten+bij+scholen?channel=rss",
+   "title": "Staatssecretaris: leverancier mag AI-functies niet verplichten bij scholen",
+   "published": "2026-12-15T14:34:52Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

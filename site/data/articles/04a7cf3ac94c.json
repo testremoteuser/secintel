@@ -1,0 +1,52 @@
+{
+ "id": "04a7cf3ac94c",
+ "title": "Siemens SIMATIC S7 PLCs Web Server",
+ "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-15T12:00:00Z",
+ "updated": "2026-12-15T12:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "published": "2026-12-15T12:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-133110",
+  "CVE-2026-135681",
+  "CVE-2026-136204"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "epss": 0.00739,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

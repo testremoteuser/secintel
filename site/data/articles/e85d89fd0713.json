@@ -1,0 +1,46 @@
+{
+ "id": "e85d89fd0713",
+ "title": "Power Automate: Built-in Power Automate credential vault",
+ "summary": "Power Automate will introduce a secure, built-in credential store for desktop flows, providing a first-party option for storing and using credentials directly within Power Automate. Makers can securely manage credentials without setting up or maintaining an external credential store, while organizations can continue…",
+ "categories": [
+  "microsoft",
+  "azure"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T00:11:06Z",
+ "updated": "2026-12-16T00:11:06Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft 365 Roadmap",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579908",
+   "title": "Power Automate: Built-in Power Automate credential vault",
+   "published": "2026-12-16T00:11:06Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

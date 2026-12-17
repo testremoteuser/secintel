@@ -1,0 +1,46 @@
+{
+ "id": "9aa4a44cab64",
+ "title": "Resetting ASP.NET keys on Exchange servers",
+ "summary": "Introducing the Reset-ExchangeAspNetKeys script for Exchange Server We are pleased to announce the availability of Reset-ExchangeAspNetKeys.ps1 , a new script designed to help Exchange Server administrators rotate the ASP.NET keys used by Exchange web applications . ASP.NET keys help protect data used by web…",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-15T22:16:30Z",
+ "updated": "2026-12-15T22:16:30Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Exchange Team Blog",
+   "url": "https://techcommunity.microsoft.com/t5/exchange-team-blog/resetting-asp-net-keys-on-exchange-servers/ba-p/4581608",
+   "title": "Resetting ASP.NET keys on Exchange servers",
+   "published": "2026-12-15T22:16:30Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

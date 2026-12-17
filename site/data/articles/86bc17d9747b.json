@@ -1,0 +1,45 @@
+{
+ "id": "86bc17d9747b",
+ "title": "Duitse overheid waarschuwt eigenaren van besmette Androidtelefoons",
+ "summary": "De Duitse overheid waarschuwt eigenaren van besmette Androidtelefoons door een pop-up op het toestel te tonen waarin staat dat ...",
+ "categories": [
+  "overheid"
+ ],
+ "region": "NL",
+ "published": "2026-12-17T09:00:00Z",
+ "updated": "2026-12-17T09:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966235/Duitse+overheid+waarschuwt+eigenaren+van+besmette+Androidtelefoons?channel=rss",
+   "title": "Duitse overheid waarschuwt eigenaren van besmette Androidtelefoons",
+   "published": "2026-12-17T09:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Nederland, overheid.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": true
+ }
+}

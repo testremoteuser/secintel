@@ -1,0 +1,48 @@
+{
+ "id": "cedf93b3a83a",
+ "title": "Com-linked extortion group shows signs of using ARTEX",
+ "summary": "Researchers at Palo Alto Networks’ Unit 42 have linked use of an agentic offensive framework to a threat group with ties to The Com , a global collective of loosely associated groups that commit financially motivated, sexual and violent crimes. Researchers released a threat brief Tuesday stating that the Com-linked…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden",
+  "microsoft",
+  "defender"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T16:43:53Z",
+ "updated": "2026-12-16T16:43:53Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",
+   "title": "Com-linked extortion group shows signs of using ARTEX",
+   "published": "2026-12-16T16:43:53Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "id": "5699739de272",
+ "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+ "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T12:00:00Z",
+ "updated": "2026-12-16T12:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "published": "2026-12-16T12:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2022-0342",
+  "CVE-2022-26771",
+  "CVE-2022-32793",
+  "CVE-2023-45648",
+  "CVE-2024-25608",
+  "CVE-2024-3157",
+  "CVE-2024-37152",
+  "CVE-2024-38474",
+  "CVE-2025-29927",
+  "CVE-2025-4123",
+  "CVE-2025-4388",
+  "CVE-2025-4576",
+  "CVE-2025-46337",
+  "CVE-2025-54249",
+  "CVE-2026-120017",
+  "CVE-2026-131524",
+  "CVE-2026-142383",
+  "CVE-2026-145705",
+  "CVE-2026-41225",
+  "CVE-2026-58072",
+  "CVE-2026-58073",
+  "CVE-2026-86934"
+ ],
+ "severity": {
+  "cvss": 10.0,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "epss": 0.99931,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "CVSS 10.0 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "eb9589828779",
+ "title": "DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes",
+ "summary": "Captured code showed the kit pulling payment threads from hijacked mailboxes for an AI email writer",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-17T15:00:00Z",
+ "updated": "2026-12-17T15:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/",
+   "title": "DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes",
+   "published": "2026-12-17T15:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

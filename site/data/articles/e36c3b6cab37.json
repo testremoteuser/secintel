@@ -1,0 +1,47 @@
+{
+ "id": "e36c3b6cab37",
+ "title": "[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
+ "summary": "Announcing the GA of 'Service Tags as inbound rules' support for third-party (3P) customers in Azure network security perimeter. Service Tags support for Third-Party (3P) resources in Azure network security perimeter is now generally available. This capab",
+ "categories": [
+  "microsoft",
+  "azure",
+  "technieken"
+ ],
+ "region": "INT",
+ "published": "2026-12-17T19:46:21Z",
+ "updated": "2026-12-17T19:46:21Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Azure updates",
+   "url": "https://azure.microsoft.com/updates?id=583641",
+   "title": "[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
+   "published": "2026-12-17T19:46:21Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": "c3424dd3bc60",
+ "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
+ "summary": "Google introduced Gemini Titanium on Wednesday, the latest frontier AI model particularly tuned for cyber defense, along with a restricted-access tier that will place the technology with vetted government agencies, critical infrastructure operators and security firms. The release comes as AI has upended the…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden",
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T19:52:28Z",
+ "updated": "2026-12-16T19:52:28Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
+   "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
+   "published": "2026-12-16T19:52:28Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: identity, data of detectie, overheid.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

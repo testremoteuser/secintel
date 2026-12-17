@@ -1,0 +1,43 @@
+{
+ "id": "64d57bb20553",
+ "title": "[UPDATE] [mittel] dnsmasq: Schwachstelle ermöglicht Offenlegung von Informationen",
+ "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in dnsmasq ausnutzen, um Informationen offenzulegen.",
+ "categories": [],
+ "region": "EU",
+ "published": "2026-12-17T12:12:12Z",
+ "updated": "2026-12-17T12:12:12Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2042",
+   "title": "[UPDATE] [mittel] dnsmasq: Schwachstelle ermöglicht Offenlegung von Informationen",
+   "published": "2026-12-17T12:12:12Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

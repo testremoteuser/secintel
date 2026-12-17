@@ -40,7 +40,6 @@
  ],
  "firstSeen": "2026-12-16T23:00:00Z",
  "analysisType": "handmatig",
- "updates": [],
  "eventDate": "2026-12-06",
  "legalStatus": "niet van toepassing",
  "severity": {
@@ -77,6 +76,7 @@
  },
  "impact": "Meelezen en versturen van e-mail vanuit de sessie van het slachtoffer.",
  "actionRequired": true,
+ "hasAnalysis": true,
  "analysis": {
   "eli5": "Stel je het webmailprogramma voor als een brievenbus met een kijkvenster. Iemand stuurt een brief met een truc erin. Zodra je de brief in dat venster leest, gaat de brief zelf dingen doen alsof jij het bent. Hij kan in je post kijken. Hij kan brieven versturen met jouw naam. Microsoft heeft nu een soort beschermfolie voor het venster. De echte reparatie komt later.",
   "happened": {
@@ -318,5 +318,6 @@
     "title": "Exchange Emergency Mitigation Service (Microsoft Learn)"
    }
   ]
- }
+ },
+ "updates": []
 }

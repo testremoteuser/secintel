@@ -1,0 +1,43 @@
+{
+ "id": "896eaf3de0c1",
+ "title": "Top Cryptographers Call for Loosening of AI Research Restrictions",
+ "summary": "The world’s top crypto experts want access to AI models to study encryption weaknesses",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-15T10:00:00Z",
+ "updated": "2026-12-15T10:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/top-cryptographers-call-loosening/",
+   "title": "Top Cryptographers Call for Loosening of AI Research Restrictions",
+   "published": "2026-12-15T10:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

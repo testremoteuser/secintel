@@ -1,0 +1,45 @@
+{
+ "id": "5866c303de78",
+ "title": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations",
+ "summary": "Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-17T12:30:00Z",
+ "updated": "2026-12-17T12:30:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/",
+   "title": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations",
+   "published": "2026-12-17T12:30:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

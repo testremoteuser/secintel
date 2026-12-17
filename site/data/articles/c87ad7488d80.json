@@ -1,0 +1,45 @@
+{
+ "id": "c87ad7488d80",
+ "title": "Crypto Attacks Triple to Hit $9bn in Losses",
+ "summary": "TRM Labs says hackers stole a record $9bn in cryptocurrency in 2026",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T09:00:00Z",
+ "updated": "2026-12-16T09:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/crypto-attacks-triple-to-hit-9bn/",
+   "title": "Crypto Attacks Triple to Hit $9bn in Losses",
+   "published": "2026-12-16T09:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

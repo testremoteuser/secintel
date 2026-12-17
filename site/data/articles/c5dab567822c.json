@@ -1,0 +1,43 @@
+{
+ "id": "c5dab567822c",
+ "title": "Kabinet komt niet met apart beleid voor proactief opschonen internet",
+ "summary": "Het kabinet komt vooralsnog niet met apart beleid voor het proactief opschonen van internet, zo laat staatssecretaris Aerdts ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-15T10:02:05Z",
+ "updated": "2026-12-15T10:02:05Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/965905/Kabinet+komt+niet+met+apart+beleid+voor+proactief+opschonen+internet?channel=rss",
+   "title": "Kabinet komt niet met apart beleid voor proactief opschonen internet",
+   "published": "2026-12-15T10:02:05Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

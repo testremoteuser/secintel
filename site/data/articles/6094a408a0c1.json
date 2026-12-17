@@ -1,0 +1,79 @@
+{
+ "id": "6094a408a0c1",
+ "title": "Siemens Private Mendix Platform",
+ "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-15T12:00:00Z",
+ "updated": "2026-12-16T14:57:04Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+   "title": "Siemens Private Mendix Platform",
+   "published": "2026-12-15T12:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579",
+   "title": "NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
+   "published": "2026-12-16T14:08:07Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0583",
+   "title": "NCSC-2026-0583 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hospitality Applications",
+   "published": "2026-12-16T14:57:04Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-114938",
+  "CVE-2026-133949",
+  "CVE-2026-127580",
+  "CVE-2026-127581"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "epss": 0.71965,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [
+  {
+   "date": "2026-12-16T14:08:07Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL beveiligingsadviezen"
+  },
+  {
+   "date": "2026-12-16T14:57:04Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL beveiligingsadviezen"
+  }
+ ],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

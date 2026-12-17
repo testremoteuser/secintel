@@ -1,0 +1,47 @@
+{
+ "id": "30d8da9fafda",
+ "title": "Gemeente Stichtse Vecht haalt Microsoft-servers wegens cyberaanval offline",
+ "summary": "De gemeente Stichtse Vecht heeft wegens een cyberaanval twee Microsoft-servers offline gehaald. \"Afgelopen week zijn wereldwijd ...",
+ "categories": [
+  "aanvallen",
+  "microsoft",
+  "overheid"
+ ],
+ "region": "NL",
+ "published": "2026-12-17T12:18:07Z",
+ "updated": "2026-12-17T12:18:07Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966296/Gemeente+Stichtse+Vecht+haalt+Microsoft-servers+wegens+cyberaanval+offline?channel=rss",
+   "title": "Gemeente Stichtse Vecht haalt Microsoft-servers wegens cyberaanval offline",
+   "published": "2026-12-17T12:18:07Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 5,
+  "reason": "Geraakt: Microsoft-ecosysteem, Nederland, overheid.",
+  "microsoft": true,
+  "nl": true,
+  "eu": true,
+  "government": true
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "bcad1f9f3f06",
+ "title": "[UPDATE] [niedrig] Linux Kernel: Schwachstelle ermöglicht Codeausführung",
+ "summary": "Ein lokaler Angreifer kann eine Schwachstelle in Linux Kernel ausnutzen, um einen Denial of Service Zustand herbeizuführen und potenziell beliebigen Programmcode auszuführen.",
+ "categories": [],
+ "region": "EU",
+ "published": "2026-12-17T12:10:51Z",
+ "updated": "2026-12-17T12:10:51Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1914",
+   "title": "[UPDATE] [niedrig] Linux Kernel: Schwachstelle ermöglicht Codeausführung",
+   "published": "2026-12-17T12:10:51Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "708cb6a749c7",
+ "title": "NCSC Flash-reports: cyberinformatie nu breed beschikbaar",
+ "summary": "In onze Flash-reports lees je actuele en toegankelijke dreigingsinformatie én welke acties je kunt ondernemen. Tot nu toe was deze informatie niet vrij beschikbaar, maar vanaf vandaag zijn de meeste Flash-reports TLP:CLEAR. Dit betekent dat je ze vrij kunt delen.",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-17T11:57:40Z",
+ "updated": "2026-12-17T11:57:40Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL nieuws",
+   "url": "https://www.ncsc.nl/nieuws/ncsc-flash-reports-cyberinformatie-nu-breed-beschikbaar",
+   "title": "NCSC Flash-reports: cyberinformatie nu breed beschikbaar",
+   "published": "2026-12-17T11:57:40Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

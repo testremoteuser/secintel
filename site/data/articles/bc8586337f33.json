@@ -1,0 +1,43 @@
+{
+ "id": "bc8586337f33",
+ "title": "EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe",
+ "summary": "Elite hacking group Shahid Kaveh and three of its key operators have been sanctioned by the EU over the sabotage attacks on supermarket refrigeration systems",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-15T13:45:00Z",
+ "updated": "2026-12-15T13:45:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/",
+   "title": "EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe",
+   "published": "2026-12-15T13:45:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

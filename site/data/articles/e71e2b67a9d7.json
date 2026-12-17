@@ -1,0 +1,65 @@
+{
+ "id": "e71e2b67a9d7",
+ "title": "NCSC-2026-0574 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications",
+ "summary": "Oracle heeft 110 beveiligingspatches uitgebracht voor kwetsbaarheden in Oracle Communications, waarvan volgens Oracle 90 kwetsbaarheden zonder authenticatie op afstand via het netwerk kunnen worden misbruikt. De kwetsbaarheden bevinden zich onder meer in Oracle Communications Unified Assurance, EAGLE Application…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-16T13:57:22Z",
+ "updated": "2026-12-16T13:57:22Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0574",
+   "title": "NCSC-2026-0574 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications",
+   "published": "2026-12-16T13:57:22Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-101356",
+  "CVE-2026-101590",
+  "CVE-2026-111497",
+  "CVE-2026-114820",
+  "CVE-2026-119618",
+  "CVE-2026-129483",
+  "CVE-2026-28808",
+  "CVE-2026-33186",
+  "CVE-2026-44973",
+  "CVE-2026-53914",
+  "CVE-2026-63073",
+  "CVE-2026-75595",
+  "CVE-2026-78662",
+  "CVE-2026-91403",
+  "CVE-2026-98432"
+ ],
+ "severity": {
+  "cvss": 9.1,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "epss": 0.99998,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Kritiek",
+ "priorityReason": "Actief misbruik van veelgebruikte bedrijfssoftware. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Nederland, actief misbruik.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

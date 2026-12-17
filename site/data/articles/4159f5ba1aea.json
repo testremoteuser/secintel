@@ -1,0 +1,43 @@
+{
+ "id": "4159f5ba1aea",
+ "title": "Privacytoezichthouders voor rechter gesleept wegens 'beschermen Amazon'",
+ "summary": "Privacyorganisatie noyb heeft de Oostenrijkse en Luxemburgse privacytoezichthouders voor de rechter gesleept omdat ze Amazon de ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-15T10:30:25Z",
+ "updated": "2026-12-15T10:30:25Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/965911/Privacytoezichthouders+voor+rechter+gesleept+wegens+%27beschermen+Amazon%27?channel=rss",
+   "title": "Privacytoezichthouders voor rechter gesleept wegens 'beschermen Amazon'",
+   "published": "2026-12-15T10:30:25Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "501ab0b01188",
+ "title": "Waterschap HHNK getroffen door beveiligingsincident: 'Inbraak op systemen'",
+ "summary": "Het Hoogheemraadschap Hollands Noorderkwartier (HHNK) is getroffen door een beveiligingsincident, waardoor de MijnHHNK-omgeving ...",
+ "categories": [
+  "overheid"
+ ],
+ "region": "NL",
+ "published": "2026-12-15T10:46:18Z",
+ "updated": "2026-12-15T10:46:18Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/965917/Waterschap+HHNK+getroffen+door+beveiligingsincident%3A+%27Inbraak+op+systemen%27?channel=rss",
+   "title": "Waterschap HHNK getroffen door beveiligingsincident: 'Inbraak op systemen'",
+   "published": "2026-12-15T10:46:18Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Nederland, overheid.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": true
+ }
+}

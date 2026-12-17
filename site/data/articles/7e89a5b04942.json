@@ -1,0 +1,45 @@
+{
+ "id": "7e89a5b04942",
+ "title": "Google dicht grootste aantal kritieke Chrome-lekken tot nu toe",
+ "summary": "Google heeft met de nieuwste Chrome-update het grootste aantal kritieke kwetsbaarheden in de browser tot nu toe gedicht. In ...",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-16T08:42:57Z",
+ "updated": "2026-12-16T08:42:57Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966054/Google+dicht+grootste+aantal+kritieke+Chrome-lekken+tot+nu+toe?channel=rss",
+   "title": "Google dicht grootste aantal kritieke Chrome-lekken tot nu toe",
+   "published": "2026-12-16T08:42:57Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

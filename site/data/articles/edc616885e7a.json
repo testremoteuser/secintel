@@ -1,0 +1,59 @@
+{
+ "id": "edc616885e7a",
+ "title": "[UPDATE] [kritisch] Fortinet Produkte: Mehrere Schwachstellen",
+ "summary": "Ein Angreifer kann mehrere Schwachstellen in Fortinet FortiWeb, FortiMail, FortiRecorder, FortiVoice, FortiSIEM, FortiOS, FortiAnalyzer und FortiManager ausnutzen, um erweiterte Berechtigungen bis hin zu Administratorrechten zu erlangen, beliebigen Code auszuführen, Sicherheitsmaßnahmen zu umgehen, Daten zu…",
+ "categories": [
+  "microsoft"
+ ],
+ "region": "EU",
+ "published": "2026-12-17T10:10:46Z",
+ "updated": "2026-12-17T12:15:55Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5183",
+   "title": "[UPDATE] [kritisch] Fortinet Produkte: Mehrere Schwachstellen",
+   "published": "2026-12-17T10:10:46Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5090",
+   "title": "[UPDATE] [kritisch] Microsoft Developer Tools: Mehrere Schwachstellen",
+   "published": "2026-12-17T12:15:55Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [
+  {
+   "date": "2026-12-17T12:15:55Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  }
+ ],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, Europa.",
+  "microsoft": true,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

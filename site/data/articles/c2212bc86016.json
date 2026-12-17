@@ -1,0 +1,48 @@
+{
+ "id": "c2212bc86016",
+ "title": "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
+ "summary": "Oracle heeft een kwetsbaarheid verholpen in Oracle Financial Services Enterprise Case Management. De kwetsbaarheid treft versie 8.1.2.10 en kan zonder authenticatie op afstand via het netwerk worden misbruikt. De kwetsbaarheid met kenmerk CVE-2026-127510 heeft een CVSS-score van 7.5 en bevindt zich in de Web…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-16T14:04:03Z",
+ "updated": "2026-12-16T14:04:03Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
+   "title": "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
+   "published": "2026-12-16T14:04:03Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-127510"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "epss": 0.007,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

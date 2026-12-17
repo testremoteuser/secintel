@@ -1,0 +1,45 @@
+{
+ "id": "1400215a3350",
+ "title": "Meerdere kwetsbaarheden in GitLab Enterprise Edition",
+ "summary": "Er zijn meerdere kwetsbaarheden gevonden in GitLab Enterprise Edition (EE) met verschillende CVE-nummers. Deze kwetsbaarheden hebben een gemiddelde kans op misbruik en kunnen leiden tot ernstige schade. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de beschikbare updates zo snel mogelijk te installeren om…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-11T11:30:54Z",
+ "updated": "2026-12-11T11:30:54Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL nieuws",
+   "url": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-gitlab-enterprise-edition",
+   "title": "Meerdere kwetsbaarheden in GitLab Enterprise Edition",
+   "published": "2026-12-11T11:30:54Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

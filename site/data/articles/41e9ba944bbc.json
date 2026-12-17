@@ -1,0 +1,45 @@
+{
+ "id": "41e9ba944bbc",
+ "title": "EU: koelsystemen 700 Franse supermarkten aangevallen, 15 keer brand",
+ "summary": "In oktober zijn bij een omvangrijke cyberaanval de koelsystemen van zevenhonderd Franse supermarkten getroffen, wat minstens ...",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "NL",
+ "published": "2026-12-15T14:01:29Z",
+ "updated": "2026-12-15T14:01:29Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/965969/EU%3A+koelsystemen+700+Franse+supermarkten+aangevallen%2C+15+keer+brand?channel=rss",
+   "title": "EU: koelsystemen 700 Franse supermarkten aangevallen, 15 keer brand",
+   "published": "2026-12-15T14:01:29Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

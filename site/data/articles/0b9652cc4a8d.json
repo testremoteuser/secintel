@@ -1,0 +1,45 @@
+{
+ "id": "0b9652cc4a8d",
+ "title": "PHP Releases Patches Fixing New Series of Critical Vulnerabilities",
+ "summary": "A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-17T15:05:00Z",
+ "updated": "2026-12-17T15:05:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/",
+   "title": "PHP Releases Patches Fixing New Series of Critical Vulnerabilities",
+   "published": "2026-12-17T15:05:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

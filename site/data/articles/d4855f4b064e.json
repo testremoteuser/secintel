@@ -1,0 +1,88 @@
+{
+ "id": "d4855f4b064e",
+ "title": "CVE-2026-131524: actief misbruikt - Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+ "summary": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability. Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T12:00:00Z",
+ "updated": "2026-12-17T12:30:04Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA Known Exploited Vulnerabilities",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+   "title": "CVE-2026-131524: actief misbruikt - Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "published": "2026-12-16T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  },
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+   "published": "2026-12-17T10:37:49Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  },
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "published": "2026-12-16T18:49:03Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  },
+  {
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
+   "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+   "published": "2026-12-17T12:30:04Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [
+  "CVE-2026-131524"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": true,
+  "epss": 0.09441,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [
+  {
+   "date": "2026-12-17T10:37:49Z",
+   "note": "Aanvullende berichtgeving: SecurityWeek"
+  },
+  {
+   "date": "2026-12-16T18:49:03Z",
+   "note": "Aanvullende berichtgeving: The Hacker News"
+  },
+  {
+   "date": "2026-12-17T12:30:04Z",
+   "note": "Aanvullende berichtgeving: Help Net Security"
+  }
+ ],
+ "priority": "Kritiek",
+ "priorityReason": "Actief misbruik van veelgebruikte bedrijfssoftware. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: actief misbruik.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

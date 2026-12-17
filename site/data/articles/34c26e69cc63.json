@@ -1,0 +1,46 @@
+{
+ "id": "34c26e69cc63",
+ "title": "Mailbird waarschuwt voor malware in e-mailclient: 'Windows opnieuw installeren'",
+ "summary": "Aanvallers zijn erin geslaagd om e-mailclient Mailbird te compromitteren en zowel de installer als updates met malware te ...",
+ "categories": [
+  "aanvallen",
+  "microsoft"
+ ],
+ "region": "NL",
+ "published": "2026-12-15T09:04:46Z",
+ "updated": "2026-12-15T09:04:46Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/965897/Mailbird+waarschuwt+voor+malware+in+e-mailclient%3A+%27Windows+opnieuw+installeren%27?channel=rss",
+   "title": "Mailbird waarschuwt voor malware in e-mailclient: 'Windows opnieuw installeren'",
+   "published": "2026-12-15T09:04:46Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, Nederland.",
+  "microsoft": true,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

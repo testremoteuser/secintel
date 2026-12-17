@@ -1,0 +1,45 @@
+{
+ "id": "9827937e8ddb",
+ "title": "Apple dicht groot aantal beveiligingslekken in Macs en iPhones",
+ "summary": "Apple heeft een groot aantal beveiligingslekken in Macs en iPhones gedicht. Er zijn updates uitgekomen voor iOS en iPadOS 27, ...",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-15T08:37:00Z",
+ "updated": "2026-12-15T08:37:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/965893/Apple+dicht+groot+aantal+beveiligingslekken+in+Macs+en+iPhones?channel=rss",
+   "title": "Apple dicht groot aantal beveiligingslekken in Macs en iPhones",
+   "published": "2026-12-15T08:37:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

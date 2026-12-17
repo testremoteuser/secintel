@@ -1,0 +1,46 @@
+{
+ "id": "c59eaad4f5f9",
+ "title": "Released: Exchange Subscription Edition (SE) Cumulative Update 1",
+ "summary": "Today, we are announcing the availability of the Cumulative Update 1 (CU1) for Exchange Server Subscription Edition (SE). Exchange SE CU1 includes new features, fixes for customer reported issues, and incorporates previously released Security Updates (SUs). CU1 contains Exchange SE security changes since the original…",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-15T13:53:31Z",
+ "updated": "2026-12-15T13:53:31Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Exchange Team Blog",
+   "url": "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-exchange-subscription-edition-se-cumulative-update-1/ba-p/4581076",
+   "title": "Released: Exchange Subscription Edition (SE) Cumulative Update 1",
+   "published": "2026-12-15T13:53:31Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "id": "66f9073e55af",
+ "title": "Siemens WIBU CodeMeter Runtime",
+ "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-15T12:00:00Z",
+ "updated": "2026-12-15T12:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+   "title": "Siemens WIBU CodeMeter Runtime",
+   "published": "2026-12-15T12:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-81572",
+  "CVE-2026-81573",
+  "CVE-2026-81574",
+  "CVE-2026-81575",
+  "CVE-2026-81576"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "epss": 0.0036,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

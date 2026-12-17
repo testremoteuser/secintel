@@ -1,0 +1,62 @@
+{
+ "id": "ea5b4978a794",
+ "title": "DPS Telecom NetGuardian832-G5",
+ "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328,…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-17T12:00:00Z",
+ "updated": "2026-12-17T12:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+   "title": "DPS Telecom NetGuardian832-G5",
+   "published": "2026-12-17T12:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-134590",
+  "CVE-2026-134906",
+  "CVE-2026-134911",
+  "CVE-2026-140328",
+  "CVE-2026-140438",
+  "CVE-2026-140439",
+  "CVE-2026-141678",
+  "CVE-2026-144494",
+  "CVE-2026-144495",
+  "CVE-2026-146742",
+  "CVE-2026-146745",
+  "CVE-2026-146852",
+  "CVE-2026-147462",
+  "CVE-2026-147468",
+  "CVE-2026-147469",
+  "CVE-2026-149190"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

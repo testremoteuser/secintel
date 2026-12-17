@@ -1,0 +1,45 @@
+{
+ "id": "ab1e83ca69c8",
+ "title": "Oracle publiceert ruim 600 patches voor allerlei kritieke kwetsbaarheden",
+ "summary": "Tijdens de laatste geplande patchronde van 2026 heeft Oracle ruim zeshonderd patches voor kritieke kwetsbaarheden in allerlei ...",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-16T13:35:52Z",
+ "updated": "2026-12-16T13:35:52Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966132/Oracle+publiceert+ruim+600+patches+voor+allerlei+kritieke+kwetsbaarheden?channel=rss",
+   "title": "Oracle publiceert ruim 600 patches voor allerlei kritieke kwetsbaarheden",
+   "published": "2026-12-16T13:35:52Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

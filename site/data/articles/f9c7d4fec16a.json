@@ -40,7 +40,6 @@
  ],
  "firstSeen": "2026-12-16T23:00:00Z",
  "analysisType": "handmatig",
- "updates": [],
  "eventDate": "2026-11-18",
  "legalStatus": "niet van toepassing",
  "severity": {
@@ -77,6 +76,7 @@
  },
  "impact": "Diefstal van API-sleutels, client secrets en backendwachtwoorden.",
  "actionRequired": true,
+ "hasAnalysis": true,
  "analysis": {
   "eli5": "Stel dat een receptie alle sleutels van het gebouw in een kastje bewaart. Door een fout kon een vreemde bij het kastje. De fout is nu gerepareerd. Maar de vreemde heeft misschien sleutels nagemaakt. Daarom moet je nieuwe sloten plaatsen.",
   "happened": {
@@ -259,5 +259,6 @@
     "title": "Rotating credentials in Azure API Management"
    }
   ]
- }
+ },
+ "updates": []
 }

@@ -1,0 +1,46 @@
+{
+ "id": "152db86ccc4c",
+ "title": "Announcing general availability of customized Message Trace retention in Exchange Online",
+ "summary": "Customized Message Trace retention in Exchange Online will be generally available on December 30, 2026 . This feature allows organizations with specific regulatory or compliance obligations to shorten their Message trace data retention for their tenant. Who should use this feature Customized Message Trace retention is…",
+ "categories": [
+  "microsoft",
+  "purview"
+ ],
+ "region": "INT",
+ "published": "2026-12-14T17:00:00Z",
+ "updated": "2026-12-14T17:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Exchange Team Blog",
+   "url": "https://techcommunity.microsoft.com/t5/exchange-team-blog/announcing-general-availability-of-customized-message-trace/ba-p/4581133",
+   "title": "Announcing general availability of customized Message Trace retention in Exchange Online",
+   "published": "2026-12-14T17:00:00Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

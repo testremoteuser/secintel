@@ -1,0 +1,46 @@
+{
+ "id": "2a33011938a8",
+ "title": "Microsoft Dataverse: Create Dataverse agent users with Microsoft Entra agent 's user account",
+ "summary": "Organizations can securely deploy AI agents to access and interact with Dataverse data by using enterprise‑managed Microsoft Entra agent identities. This feature enables Entra agent applications to be provisioned as Dataverse agent application users with dedicated, least‑privileged security roles based on their…",
+ "categories": [
+  "microsoft",
+  "entra"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T00:03:35Z",
+ "updated": "2026-12-16T00:03:35Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft 365 Roadmap",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581894",
+   "title": "Microsoft Dataverse: Create Dataverse agent users with Microsoft Entra agent 's user account",
+   "published": "2026-12-16T00:03:35Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

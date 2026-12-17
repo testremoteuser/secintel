@@ -1,0 +1,43 @@
+{
+ "id": "9d791659ee6c",
+ "title": "Kabinet wil inzet gezichtsherkenning door politie wettelijk vastleggen",
+ "summary": "De politie maakt al jaren gebruik van software om gezichten mee te herkennen en dat moet nu specifiek wettelijk worden ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-16T11:24:24Z",
+ "updated": "2026-12-16T11:24:24Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966072/Kabinet+wil+inzet+gezichtsherkenning+door+politie+wettelijk+vastleggen?channel=rss",
+   "title": "Kabinet wil inzet gezichtsherkenning door politie wettelijk vastleggen",
+   "published": "2026-12-16T11:24:24Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

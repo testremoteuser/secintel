@@ -1,0 +1,49 @@
+{
+ "id": "6ee30114baa1",
+ "title": "AI agents are your new insiders. You can now see what they can reach.",
+ "summary": "AI agents now work like insiders: they hold identities, call tools, and reach data on behalf of your organization. An inventory tells you which agents you have, but it doesn't always tell you what else could be affected if one is compromised or misused. An agent built for a narrow task may use a broadly privileged…",
+ "categories": [
+  "aanvallen",
+  "microsoft",
+  "entra",
+  "defender",
+  "technieken"
+ ],
+ "region": "INT",
+ "published": "2026-12-15T18:20:49Z",
+ "updated": "2026-12-15T18:20:49Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft Security Community Blog",
+   "url": "https://techcommunity.microsoft.com/t5/microsoft-security-community/ai-agents-are-your-new-insiders-you-can-now-see-what-they-can/ba-p/4581144",
+   "title": "AI agents are your new insiders. You can now see what they can reach.",
+   "published": "2026-12-15T18:20:49Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

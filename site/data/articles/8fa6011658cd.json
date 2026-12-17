@@ -1,0 +1,43 @@
+{
+ "id": "8fa6011658cd",
+ "title": "'Nederlandse cybersecuritybedrijven kunnen toename incidenten nauwelijks aan'",
+ "summary": "Nederlandse cybersecuritybedrijven kunnen de toename van het aantal beveiligingsincidenten bij bedrijven en organisaties ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-17T13:29:12Z",
+ "updated": "2026-12-17T13:29:12Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966327/%27Nederlandse+cybersecuritybedrijven+kunnen+toename+incidenten+nauwelijks+aan%27?channel=rss",
+   "title": "'Nederlandse cybersecuritybedrijven kunnen toename incidenten nauwelijks aan'",
+   "published": "2026-12-17T13:29:12Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

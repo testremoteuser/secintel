@@ -1,0 +1,161 @@
+{
+ "id": "eb6044045550",
+ "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+ "summary": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS): - CVE-2026-142748 (dubbed NemesIIS), a critical remote code execution vulnerability in ASP.NET on .NET Framework - CVE-2026-145705 (dubbed…",
+ "categories": [
+  "aanvallen",
+  "azure",
+  "defender",
+  "entra",
+  "kwetsbaarheden",
+  "microsoft",
+  "technieken"
+ ],
+ "region": "EU",
+ "published": "2026-12-10T22:05:24Z",
+ "updated": "2026-12-17T15:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CERT-EU advisories",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+   "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+   "published": "2026-12-10T22:05:24Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "NCSC-NL nieuws",
+   "url": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-microsoft-iis-met-actief-misbruik-update-nu",
+   "title": "Kwetsbaarheid in Microsoft IIS met actief misbruik: update nu",
+   "published": "2026-12-11T08:30:14Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "CISA Known Exploited Vulnerabilities",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+   "title": "CVE-2026-145705: actief misbruikt - Microsoft Windows",
+   "published": "2026-12-16T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  },
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
+   "title": "NCSC-2026-0550 [1.01] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
+   "published": "2026-12-17T14:03:03Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "NCSC-NL nieuws",
+   "url": "https://www.ncsc.nl/alerts/casus-microsoft-net-framework-nemesiis",
+   "title": "Casus: Microsoft .NET Framework (NemesIIS)",
+   "published": "2026-12-17T15:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+   "published": "2026-12-11T21:40:18Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "published": "2026-12-12T03:20:24Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  },
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "published": "2026-12-17T11:53:15Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  },
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+   "published": "2026-12-15T09:27:30Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [
+  "CVE-2026-105519",
+  "CVE-2026-142748",
+  "CVE-2026-145705"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": true,
+  "epss": 0.99797,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [
+  {
+   "date": "2026-12-11T08:30:14Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL nieuws"
+  },
+  {
+   "date": "2026-12-16T12:00:00Z",
+   "note": "Aanvullende berichtgeving: CISA Known Exploited Vulnerabilities (nu in CISA KEV)"
+  },
+  {
+   "date": "2026-12-17T14:03:03Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL beveiligingsadviezen"
+  },
+  {
+   "date": "2026-12-17T15:00:00Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL nieuws"
+  },
+  {
+   "date": "2026-12-11T21:40:18Z",
+   "note": "Aanvullende berichtgeving: Microsoft Security Blog"
+  },
+  {
+   "date": "2026-12-12T03:20:24Z",
+   "note": "Aanvullende berichtgeving: Microsoft Security Blog"
+  },
+  {
+   "date": "2026-12-17T11:53:15Z",
+   "note": "Aanvullende berichtgeving: SecurityWeek"
+  },
+  {
+   "date": "2026-12-15T09:27:30Z",
+   "note": "Aanvullende berichtgeving: The Hacker News"
+  }
+ ],
+ "priority": "Kritiek",
+ "priorityReason": "Actief misbruik van veelgebruikte bedrijfssoftware. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 5,
+  "reason": "Geraakt: Microsoft-ecosysteem, Europa, actief misbruik.",
+  "microsoft": true,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "ff4ab74c244b",
+ "title": "Microsoft Teams: Detect third-party applications capturing Teams meeting audio",
+ "summary": "Teams admins can enable detection of third-party applications capturing Teams meeting audio on participants' devices. This capability helps meeting participants identify potential unauthorized audio capture, improving awareness of meeting privacy risks and helping organizations protect sensitive meeting conversations.…",
+ "categories": [
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-15T00:07:57Z",
+ "updated": "2026-12-15T00:07:57Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft 365 Roadmap",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582982",
+   "title": "Microsoft Teams: Detect third-party applications capturing Teams meeting audio",
+   "published": "2026-12-15T00:07:57Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

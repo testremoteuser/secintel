@@ -1,0 +1,51 @@
+{
+ "id": "7df883c5bc52",
+ "title": "NCSC-2026-0572 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Commerce",
+ "summary": "Oracle heeft drie kwetsbaarheden verholpen in Oracle Commerce Guided Search en Oracle Commerce Experience Manager, waarvan er twee zonder authenticatie op afstand via het netwerk kunnen worden misbruikt. De kwetsbaarheden treffen versie 11.4.0. Twee kwetsbaarheden hebben een hoge ernstscore, met CVSS-scores van 8.1 en…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-16T13:55:45Z",
+ "updated": "2026-12-16T13:55:45Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0572",
+   "title": "NCSC-2026-0572 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Commerce",
+   "published": "2026-12-16T13:55:45Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-114938",
+  "CVE-2026-127517",
+  "CVE-2026-127518",
+  "CVE-2026-91403"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "epss": 0.71965,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

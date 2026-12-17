@@ -1,0 +1,43 @@
+{
+ "id": "33536ab9a0ba",
+ "title": "EU-cyberdienst: AI-aanvallen misbruiken bekende, simpele fouten",
+ "summary": "De laatste weken wordt er veel geschreven over AI-aanvallen, maar hierbij worden geen nieuwe technieken toegepast. In bijna ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-16T15:51:51Z",
+ "updated": "2026-12-16T15:51:51Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966163/EU-cyberdienst%3A+AI-aanvallen+misbruiken+bekende%2C+simpele+fouten?channel=rss",
+   "title": "EU-cyberdienst: AI-aanvallen misbruiken bekende, simpele fouten",
+   "published": "2026-12-16T15:51:51Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

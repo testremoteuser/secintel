@@ -1,0 +1,45 @@
+{
+ "id": "a1c06ffa7af7",
+ "title": "Consumentenbond klaagt bij AP over cookiebeleid DPG Media en Mediahuis",
+ "summary": "De Consumentenbond heeft bij de Autoriteit Persoonsgegevens (AP) een klacht ingediend over het cookiebeleid van DPG Media en ...",
+ "categories": [
+  "wet-nl"
+ ],
+ "region": "NL",
+ "published": "2026-12-16T09:04:24Z",
+ "updated": "2026-12-16T09:04:24Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966056/Consumentenbond+klaagt+bij+AP+over+cookiebeleid+DPG+Media+en+Mediahuis?channel=rss",
+   "title": "Consumentenbond klaagt bij AP over cookiebeleid DPG Media en Mediahuis",
+   "published": "2026-12-16T09:04:24Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

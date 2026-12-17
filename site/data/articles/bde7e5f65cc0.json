@@ -1,0 +1,45 @@
+{
+ "id": "bde7e5f65cc0",
+ "title": "Justice, Treasury strike out at Southeast Asia scam compound abetters",
+ "summary": "The departments of Justice and Treasury took joint action Tuesday against people and companies accused of helping provide communications infrastructure and other assistance to Asian scam compounds that defraud Americans. DOJ’s Scam Center Strike Force announced it had unsealed charges against a Chinese man, Wu…",
+ "categories": [
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-15T17:51:08Z",
+ "updated": "2026-12-15T17:51:08Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/doj-treasury-sanctions-charges-southeast-asia-scam-compounds-laos-mobile/",
+   "title": "Justice, Treasury strike out at Southeast Asia scam compound abetters",
+   "published": "2026-12-15T17:51:08Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: overheid.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

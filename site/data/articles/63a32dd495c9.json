@@ -1,0 +1,45 @@
+{
+ "id": "63a32dd495c9",
+ "title": "'Recordbedrag van 9 miljard dollar aan crypto gestolen dit jaar'",
+ "summary": "Aanvallers wisten dit jaar een recordbedrag van 9 miljard dollar aan cryptovaluta te stelen, zo beweert ...",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "NL",
+ "published": "2026-12-17T16:06:59Z",
+ "updated": "2026-12-17T16:06:59Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966382/%27Recordbedrag+van+9+miljard+dollar+aan+crypto+gestolen+dit+jaar%27?channel=rss",
+   "title": "'Recordbedrag van 9 miljard dollar aan crypto gestolen dit jaar'",
+   "published": "2026-12-17T16:06:59Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

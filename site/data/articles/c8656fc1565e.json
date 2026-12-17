@@ -1,0 +1,57 @@
+{
+ "id": "c8656fc1565e",
+ "title": "NCSC-2026-0575 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite",
+ "summary": "Oracle heeft 27 kwetsbaarheden verholpen in Oracle E-Business Suite, waarvan er vijf zonder authenticatie op afstand via het netwerk kunnen worden misbruikt. De kwetsbaarheden treffen versies 12.2.3 tot en met 12.2.15. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-16T13:59:59Z",
+ "updated": "2026-12-16T13:59:59Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0575",
+   "title": "NCSC-2026-0575 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite",
+   "published": "2026-12-16T13:59:59Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-127520",
+  "CVE-2026-127521",
+  "CVE-2026-127523",
+  "CVE-2026-127525",
+  "CVE-2026-127529",
+  "CVE-2026-127533",
+  "CVE-2026-127534",
+  "CVE-2026-127536",
+  "CVE-2026-127540",
+  "CVE-2026-127543"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "epss": 0.00556,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Nederland, actief misbruik.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

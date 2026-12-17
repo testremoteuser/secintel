@@ -1,0 +1,46 @@
+{
+ "id": "8e06e45f8f8f",
+ "title": "Finland sounds alarm over Russian spies targeting Signal users",
+ "summary": "Russian special services have attempted to hijack the Signal accounts of Finnish users across government, industry and even social media influencers, the Finnish Security and Intelligence Service (SUPO) warned Thursday. “Intelligence-gathering in instant messaging applications has increased in 2026, targeting…",
+ "categories": [
+  "aanvallen",
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-17T15:09:11Z",
+ "updated": "2026-12-17T15:09:11Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/finland-supo-warns-russian-intelligence-signal-account-hijacking/",
+   "title": "Finland sounds alarm over Russian spies targeting Signal users",
+   "published": "2026-12-17T15:09:11Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: overheid.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

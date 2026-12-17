@@ -31,7 +31,6 @@
  ],
  "firstSeen": "2026-12-16T23:00:00Z",
  "analysisType": "handmatig",
- "updates": [],
  "eventDate": "2026-08-15",
  "legalStatus": "in werking",
  "severity": {},
@@ -61,6 +60,7 @@
  },
  "impact": "Toezicht, meldplicht en bestuurlijke verantwoordelijkheid.",
  "actionRequired": true,
+ "hasAnalysis": true,
  "analysis": {
   "eli5": "Stel dat er een nieuwe regel komt voor belangrijke gebouwen: je moet goede sloten hebben, je inschrijven in een register en snel bellen als er is ingebroken. De baas van het gebouw moet weten hoe het zit. Die regel geldt nu ook voor computers van belangrijke organisaties.",
   "happened": {
@@ -242,5 +242,6 @@
     "title": "BIO-overheid over de Cbw"
    }
   ]
- }
+ },
+ "updates": []
 }

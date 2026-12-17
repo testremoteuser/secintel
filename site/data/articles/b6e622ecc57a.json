@@ -1,0 +1,46 @@
+{
+ "id": "b6e622ecc57a",
+ "title": "Introducing ingest-time normalization in Microsoft Sentinel with managed parsers",
+ "summary": "Security teams collect data from a growing mix of cloud platforms, identity providers, network devices, and security tools. Each source brings its own formats and field names. Making that telemetry consistent takes work, often repeated every time a query runs. Ingest-time normalization moves that work earlier in the…",
+ "categories": [
+  "microsoft",
+  "technieken"
+ ],
+ "region": "INT",
+ "published": "2026-12-14T22:16:01Z",
+ "updated": "2026-12-14T22:16:01Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft Sentinel Blog",
+   "url": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
+   "title": "Introducing ingest-time normalization in Microsoft Sentinel with managed parsers",
+   "published": "2026-12-14T22:16:01Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "id": "5f9eac6d621a",
+ "title": "CVE-2026-151754: actief misbruikt - Barracuda Networks Email Security Gateway (ESG)",
+ "summary": "Barracuda Email Security Gateway OS Command Injection Vulnerability. Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-17T12:00:00Z",
+ "updated": "2026-12-17T13:39:02Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA Known Exploited Vulnerabilities",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+   "title": "CVE-2026-151754: actief misbruikt - Barracuda Networks Email Security Gateway (ESG)",
+   "published": "2026-12-17T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  },
+  {
+   "name": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "published": "2026-12-17T12:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0587",
+   "title": "NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway",
+   "published": "2026-12-17T13:01:13Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "NCSC-NL nieuws",
+   "url": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-barracuda-email-security-gateway-met-actief-misbruik",
+   "title": "Kwetsbaarheid in Barracuda Email Security Gateway met actief misbruik",
+   "published": "2026-12-17T13:39:02Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-151754",
+  "CVE-2026-133146",
+  "CVE-2026-154269"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": true,
+  "epss": 0.01145,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [
+  {
+   "date": "2026-12-17T12:00:00Z",
+   "note": "Aanvullende berichtgeving: CISA advisories"
+  },
+  {
+   "date": "2026-12-17T13:01:13Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL beveiligingsadviezen"
+  },
+  {
+   "date": "2026-12-17T13:39:02Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL nieuws"
+  }
+ ],
+ "priority": "Hoog",
+ "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: actief misbruik.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

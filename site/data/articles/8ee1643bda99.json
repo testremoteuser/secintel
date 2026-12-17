@@ -1,0 +1,45 @@
+{
+ "id": "8ee1643bda99",
+ "title": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
+ "summary": "Four states are suing a wide range of U.S. and foreign AI companies, accusing them of recklessly developing their technology without safeguards to prevent it from hacking real victims online. The case, filed in the U.S. District Court for the District of Rhode Island, comes after a summer when AI models from OpenAI,…",
+ "categories": [
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T16:47:08Z",
+ "updated": "2026-12-16T16:47:08Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/",
+   "title": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
+   "published": "2026-12-16T16:47:08Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: overheid.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

@@ -40,7 +40,6 @@
  ],
  "firstSeen": "2026-12-16T23:00:00Z",
  "analysisType": "handmatig",
- "updates": [],
  "eventDate": "2026-12-08",
  "legalStatus": "niet van toepassing",
  "severity": {
@@ -76,6 +75,7 @@
  },
  "impact": "Overname van een bevoorrecht cloudaccount.",
  "actionRequired": true,
+ "hasAnalysis": true,
  "analysis": {
   "eli5": "Stel dat je kantoor twee sleutelboeken heeft: een oud boek in de kelder en een nieuw boek in de cloud. Een postbode zet de namen uit het oude boek over in het nieuwe. Iemand die in het oude boek mag schrijven, kon doen alsof hij de directeur was. Dan kreeg hij de sleutel van de directeur. Nu kijkt de postbode eerst: heeft deze persoon een belangrijke sleutel? Dan zet hij niets over.",
   "happened": {
@@ -347,5 +347,6 @@
     "title": "Entra Connect Health voor sync"
    }
   ]
- }
+ },
+ "updates": []
 }

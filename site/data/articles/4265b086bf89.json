@@ -1,0 +1,48 @@
+{
+ "id": "4265b086bf89",
+ "title": "Microsoft Cybersecurity Reference Architectures (MCRA)",
+ "summary": "The latest Microsoft Cybersecurity Reference Architectures (MCRA) update is here, with major changes to help you keep up with how AI is reshaping security on several fronts: Attack acceleration : AI is accelerating threat actor capabilities and operations. New risks : AI introduces new attack surfaces, security risks,…",
+ "categories": [
+  "aanvallen",
+  "microsoft",
+  "defender",
+  "technieken"
+ ],
+ "region": "INT",
+ "published": "2026-12-14T18:08:25Z",
+ "updated": "2026-12-14T18:08:25Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft Security Community Blog",
+   "url": "https://techcommunity.microsoft.com/t5/microsoft-security-community/microsoft-cybersecurity-reference-architectures-mcra/ba-p/4581591",
+   "title": "Microsoft Cybersecurity Reference Architectures (MCRA)",
+   "published": "2026-12-14T18:08:25Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

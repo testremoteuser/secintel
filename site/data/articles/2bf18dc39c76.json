@@ -1,0 +1,43 @@
+{
+ "id": "2bf18dc39c76",
+ "title": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
+ "summary": "A likely hijacked account let an attacker print a deployment platform's secrets into public logs",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-16T15:00:00Z",
+ "updated": "2026-12-16T15:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/",
+   "title": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
+   "published": "2026-12-16T15:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

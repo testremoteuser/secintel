@@ -1,0 +1,47 @@
+{
+ "id": "01529c923133",
+ "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+ "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft",
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-14T22:32:08Z",
+ "updated": "2026-12-14T22:32:08Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+   "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+   "published": "2026-12-14T22:32:08Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, overheid.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

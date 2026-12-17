@@ -1,0 +1,45 @@
+{
+ "id": "687bc4e7949f",
+ "title": "WinRAR verhelpt meerdere kwetsbaarheden met nieuwste versie",
+ "summary": "Er is een nieuwe versie van de populaire archiveringssoftware WinRAR verschenen waarmee meerdere kwetsbaarheden worden ...",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-15T09:16:06Z",
+ "updated": "2026-12-15T09:16:06Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/965900/WinRAR+verhelpt+meerdere+kwetsbaarheden+met+nieuwste+versie?channel=rss",
+   "title": "WinRAR verhelpt meerdere kwetsbaarheden met nieuwste versie",
+   "published": "2026-12-15T09:16:06Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

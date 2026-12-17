@@ -1,0 +1,45 @@
+{
+ "id": "f0adf41de5f2",
+ "title": "VodafoneZiggo meldt datalek met persoonlijke gegevens 148.000 klanten",
+ "summary": "VodafoneZiggo heeft te maken gekregen met een datalek, waarbij de persoonlijke gegevens van 148.000 klanten en medewerkers in ...",
+ "categories": [
+  "datalekken"
+ ],
+ "region": "NL",
+ "published": "2026-12-16T13:57:00Z",
+ "updated": "2026-12-16T13:57:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966137/VodafoneZiggo+meldt+datalek+met+persoonlijke+gegevens+148_000+klanten?channel=rss",
+   "title": "VodafoneZiggo meldt datalek met persoonlijke gegevens 148.000 klanten",
+   "published": "2026-12-16T13:57:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

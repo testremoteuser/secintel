@@ -1,0 +1,43 @@
+{
+ "id": "1ec196a5b799",
+ "title": "Kabinet trekt miljoenen euro's uit voor inzet van AI in de zorg",
+ "summary": "Het kabinet trekt miljoenen euro's uit voor een 'passende inzet' van AI in de zorg, zo laat minister Sterk van Langdurige Zorg ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-17T10:31:47Z",
+ "updated": "2026-12-17T10:31:47Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966252/Kabinet+trekt+miljoenen+euro%27s+uit+voor+inzet+van+AI+in+de+zorg?channel=rss",
+   "title": "Kabinet trekt miljoenen euro's uit voor inzet van AI in de zorg",
+   "published": "2026-12-17T10:31:47Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

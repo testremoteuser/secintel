@@ -1,0 +1,43 @@
+{
+ "id": "a8cd93bc34b8",
+ "title": "AP: leeftijdsverificatie is niet de oplossing voor beschermen van kinderen",
+ "summary": "Leeftijdsverificatie is niet de oplossing voor het beschermen van kinderen op social media en andere platforms, zo stelt de ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-17T11:15:18Z",
+ "updated": "2026-12-17T11:15:18Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966268/AP%3A+leeftijdsverificatie+is+niet+de+oplossing+voor+beschermen+van+kinderen?channel=rss",
+   "title": "AP: leeftijdsverificatie is niet de oplossing voor beschermen van kinderen",
+   "published": "2026-12-17T11:15:18Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

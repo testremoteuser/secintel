@@ -1,0 +1,43 @@
+{
+ "id": "4b2258af40ed",
+ "title": "NCTV: ruim helft Nederlanders maakt zich zorgen over cyberdreigingen",
+ "summary": "Meer dan de helft van de Nederlanders maakt zich zorgen over cyberdreigingen, zo stelt de Nationaal Coördinator ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-17T10:04:17Z",
+ "updated": "2026-12-17T10:04:17Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966250/NCTV%3A+ruim+helft+Nederlanders+maakt+zich+zorgen+over+cyberdreigingen?channel=rss",
+   "title": "NCTV: ruim helft Nederlanders maakt zich zorgen over cyberdreigingen",
+   "published": "2026-12-17T10:04:17Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

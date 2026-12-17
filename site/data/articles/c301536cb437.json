@@ -1,0 +1,43 @@
+{
+ "id": "c301536cb437",
+ "title": "'Fraudeurs verspreiden app via nagemaakte NCSC-website'",
+ "summary": "Fraudeurs gebruiken een nagemaakte website van het Nationaal Cyber Security Centrum (NCSC) voor het verspreiden van een app. ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-16T14:58:28Z",
+ "updated": "2026-12-16T14:58:28Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966156/%27Fraudeurs+verspreiden+app+via+nagemaakte+NCSC-website%27?channel=rss",
+   "title": "'Fraudeurs verspreiden app via nagemaakte NCSC-website'",
+   "published": "2026-12-16T14:58:28Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

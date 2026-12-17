@@ -1,0 +1,43 @@
+{
+ "id": "0c356aca6433",
+ "title": "Oracle Patches Database Bug That Went Unnoticed Since 2002",
+ "summary": "An attacker with no database account could run commands on unpatched servers, Xint showed",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-16T16:00:00Z",
+ "updated": "2026-12-16T16:00:00Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/",
+   "title": "Oracle Patches Database Bug That Went Unnoticed Since 2002",
+   "published": "2026-12-16T16:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

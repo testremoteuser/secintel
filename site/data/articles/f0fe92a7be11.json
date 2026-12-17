@@ -1,0 +1,51 @@
+{
+ "id": "f0fe92a7be11",
+ "title": "Kwetsbaarheden in SolarWinds Web Help Desk: update aanbevolen",
+ "summary": "Er zijn meerdere kwetsbaarheden gevonden in SolarWinds Web Help Desk, waaronder CVE-2026-28332, CVE-2026-28333, CVE-2026-28334 en CVE-2026-127238. Deze kwetsbaarheden hebben een gemiddelde kans op misbruik en kunnen leiden tot ernstige schade. Het NCSC beoordeelt de kans op misbruik als medium en de mogelijke schade…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-11T10:53:22Z",
+ "updated": "2026-12-11T10:53:22Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL nieuws",
+   "url": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-solarwinds-web-help-desk-update-aanbevolen",
+   "title": "Kwetsbaarheden in SolarWinds Web Help Desk: update aanbevolen",
+   "published": "2026-12-11T10:53:22Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-127238",
+  "CVE-2026-28332",
+  "CVE-2026-28333",
+  "CVE-2026-28334"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "epss": 0.02305,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "307205478884",
+ "title": "Kamer vraagt kabinet om AI-verbod in primair onderwijs alsnog in te voeren",
+ "summary": "Partijen in de Tweede Kamer hebben het kabinet gevraagd om een AI-verbod in het primair onderwijs alsnog in te voeren. Eerder ...",
+ "categories": [
+  "wet-nl"
+ ],
+ "region": "NL",
+ "published": "2026-12-15T12:29:24Z",
+ "updated": "2026-12-15T12:29:24Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/965942/Kamer+vraagt+kabinet+om+AI-verbod+in+primair+onderwijs+alsnog+in+te+voeren?channel=rss",
+   "title": "Kamer vraagt kabinet om AI-verbod in primair onderwijs alsnog in te voeren",
+   "published": "2026-12-15T12:29:24Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

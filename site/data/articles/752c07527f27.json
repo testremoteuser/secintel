@@ -1,0 +1,45 @@
+{
+ "id": "752c07527f27",
+ "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+ "summary": "On 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical. An attacker can exploit the vulnerabilities to bypass authentication, obtain elevated privileges, access sensitive information, cause a…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "EU",
+ "published": "2026-12-10T23:19:17Z",
+ "updated": "2026-12-10T23:19:17Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CERT-EU advisories",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+   "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "published": "2026-12-10T23:19:17Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

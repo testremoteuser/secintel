@@ -1,0 +1,45 @@
+{
+ "id": "acbce0d2c279",
+ "title": "Dynamics 365 Customer Insights: Enhanced security controls for Customer Insights - Data administrators",
+ "summary": "Customer Insights - Data introduces additional administrative controls that allow super administrators to disable selected product features at the environment level. These controls help organizations tailor the capabilities available to users based on their security policies and organizational requirements. GA date:…",
+ "categories": [
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T00:08:57Z",
+ "updated": "2026-12-16T00:08:57Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft 365 Roadmap",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580467",
+   "title": "Dynamics 365 Customer Insights: Enhanced security controls for Customer Insights - Data administrators",
+   "published": "2026-12-16T00:08:57Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": "eb24739ac143",
+ "title": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
+ "summary": "Researchers at ESET say a cyberattack in March against an Israeli construction and manufacturing firm used a new form of destructive “wiper” malware deployed on multiple computers and is designed to permanently disable them. The attack targeted the firmware that manages the computers’ UEFI booting process. Attacks on…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T21:09:31Z",
+ "updated": "2026-12-16T21:09:31Z",
+ "firstSeen": "2026-12-17T21:48:55Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/",
+   "title": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
+   "published": "2026-12-16T21:09:31Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}
