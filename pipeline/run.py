@@ -4,7 +4,7 @@ from datetime import timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-import analyze, collect
+import analyze, collect, translate
 from common import (DATA, ROOT, article_id, assess, classify, dump, find_duplicate, iso, load, load_all, now,
                     parse_iso, save_all)
 
@@ -46,7 +46,7 @@ def merge(items, articles):
         art["updated"] = max(art["updated"], it["published"])
         art["likelihood"]["kev"] = bool(art["likelihood"].get("kev") or it.get("kev"))
         art["categories"] = sorted(set(art["categories"]) | set(classify(text, source)))
-        art["_text"] = art.get("_text", f"{art['title']} {art['summary']}") + " " + text
+        art["_text"] = art.get("_text", "{title} {summary}".format(**art.get("original", art))) + " " + text
         art["updates"].append({"date": it["published"], "note": f"Aanvullende berichtgeving: {source['name']}"
                                + (" (nu in CISA KEV)" if newly_kev else "")})
         if newly_kev and art["analysisType"] == "ai":
@@ -115,6 +115,13 @@ def main():
     analyzed = run_analyses(articles, int(os.environ.get("MAX_ANALYSES", "3")), errors) if has_key else 0
     for a in articles:
         a.pop("_text", None)
+    translated = 0
+    if os.environ.get("TRANSLATE") == "1":
+        try:
+            translated = translate.translate_articles(articles)
+        except Exception as exc:
+            errors.append(f"Vertaling: {str(exc)[:200]}")
+    print(f"Vertaald: {translated}")
     save_all(articles)
 
     old = {s["id"]: s for s in previous.get("sources", [])}
