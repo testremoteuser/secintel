@@ -1,0 +1,263 @@
+{
+ "id": "f9c7d4fec16a",
+ "sources": [
+  {
+   "name": "Microsoft (Azure Integration Services)",
+   "url": "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+   "title": "Rotating credentials in Azure API Management",
+   "published": "2026-11-21T12:00:00Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 5
+  },
+  {
+   "name": "Cyber Security Agency Singapore",
+   "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-178/",
+   "title": "Active exploitation of Azure API Management and Exchange",
+   "published": "2026-12-09T12:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "Threat Defence",
+   "url": "https://threatdefence.com/article/azure-api-management-cve-2026-139934-secret-rotation-hunting",
+   "title": "CVE-2026-139934: rotation and hunting",
+   "published": "2026-12-04T12:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  },
+  {
+   "name": "Hive Security",
+   "url": "https://hivesecurity.gitlab.io/blog/azure-apim-cve-2026-139934-secrets-rotation/",
+   "title": "Azure APIM's secrets outlive the patch",
+   "published": "2026-12-05T12:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "firstSeen": "2026-12-16T23:00:00Z",
+ "analysisType": "handmatig",
+ "updates": [],
+ "eventDate": "2026-11-18",
+ "legalStatus": "niet van toepassing",
+ "severity": {
+  "cvss": 9.8,
+  "source": "secundaire bronnen (MSRC geciteerd)"
+ },
+ "cves": [
+  "CVE-2026-139934"
+ ],
+ "likelihood": {
+  "kev": true,
+  "exploitedReported": true
+ },
+ "region": "INT",
+ "title": "Azure API Management: lek in Classic-lagen misbruikt, geheimen zelf vervangen",
+ "summary": "CVE-2026-139934 gaf aanvallers toegang tot beheerfuncties van Azure API Management Classic, waaronder opgeslagen geheimen. Microsoft heeft het platform op 19 november 2026 gerepareerd, maar gestolen sleutels blijven geldig tot je ze vervangt. De v2- en Consumption-lagen zijn volgens de bronnen niet getroffen. Het misbruik wordt in verband gebracht met aanvallen op Noorse energiebedrijven.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft",
+  "azure",
+  "aanvallen"
+ ],
+ "published": "2026-12-03T12:00:00Z",
+ "updated": "2026-12-09T12:00:00Z",
+ "priority": "Kritiek",
+ "priorityReason": "Actief misbruikt en de schade loopt door zolang geheimen niet zijn vervangen. Alleen van toepassing als je de Classic-lagen gebruikt.",
+ "relevance": {
+  "score": 4,
+  "reason": "Azure-beveiliging en secrets management; alleen relevant bij gebruik van API Management.",
+  "microsoft": true,
+  "nl": true,
+  "eu": true,
+  "government": true
+ },
+ "impact": "Diefstal van API-sleutels, client secrets en backendwachtwoorden.",
+ "actionRequired": true,
+ "analysis": {
+  "eli5": "Stel dat een receptie alle sleutels van het gebouw in een kastje bewaart. Door een fout kon een vreemde bij het kastje. De fout is nu gerepareerd. Maar de vreemde heeft misschien sleutels nagemaakt. Daarom moet je nieuwe sloten plaatsen.",
+  "happened": {
+   "what": "Een autorisatiefout in API Management Classic is misbruikt om beheeracties uit te voeren.",
+   "who": "Klanten met Classic Developer, Basic, Standard of Premium. Equinor en Skagerak Energi worden genoemd.",
+   "when": "Ontdekt 18 november, verholpen 19 november, CVE gepubliceerd 3 december, in CISA KEV 4 december 2026.",
+   "why": "Onjuiste autorisatiecontrole (CWE-863).",
+   "how": "Via speciaal gemaakte netwerkverzoeken.",
+   "technique": "Misbruik van een beheerinterface om geheimen te lezen.",
+   "impact": "Geheimen kunnen zijn ingezien.",
+   "importance": "Een platformpatch trekt gestolen geheimen niet in.",
+   "unknown": [
+    "Hoeveel klanten geraakt zijn.",
+    "Wie erachter zit.",
+    "Sinds wanneer het misbruik liep."
+   ],
+   "facts": [
+    "Microsoft heeft de dienst zelf gerepareerd; er is geen klantpatch."
+   ],
+   "claims": [
+    "Equinor: aanval gestopt, geen teken van datadiefstal gevonden."
+   ],
+   "research": [
+    "De Noorse veiligheidsdienst NSM adviseert aan te nemen dat geheimen zijn gecompromitteerd en alles te roteren."
+   ]
+  },
+  "practice": "Een organisatie ontsluit een zaaksysteem via API Management. In 'Named values' staat het wachtwoord van de backend, en er is een OpenID Connect-client secret voor het ontwikkelaarsportaal. Wie die leest, kan rechtstreeks bij de backend aankloppen.",
+  "technical": {
+   "vector": "Netwerkverzoeken naar de dienst.",
+   "components": "API Management Classic, Named values, backends, abonnementssleutels, OAuth/OIDC-providers, Key Vault-verwijzingen.",
+   "cause": "CWE-863, onjuiste autorisatie.",
+   "chain": [
+    "Toegang tot beheeracties.",
+    "Geheimen opvragen.",
+    "Geheimen gebruiken tegen API's of backends."
+   ],
+   "systems": "Classic-lagen; v2 en Consumption niet.",
+   "iocs": [],
+   "mitre": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application (eigen inschatting)"
+    },
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials (eigen inschatting)"
+    }
+   ],
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "detection": [
+    "Controleer in Azure Service Health de melding (bronnen noemen tracking-ID MZK9-GH0).",
+    "Zoek in de Activity Log naar listSecrets- en listValue-acties van onbekende adressen.",
+    "Let op: rechtstreekse aanroepen van de oude beheer-API staan niet in de Activity Log."
+   ],
+   "patches": "Door Microsoft aan de dienstkant toegepast op 19 november 2026."
+  },
+  "measures": [
+   {
+    "phase": "Respons",
+    "level": "Noodzakelijk",
+    "name": "Alle geheimen inventariseren en roteren",
+    "configure": "Named values, backendgegevens, client secrets, abonnementssleutels en Key Vault-geheimen waarnaar APIM verwijst.",
+    "why": "Gestolen geheimen blijven anders werken.",
+    "product": "Azure API Management, Key Vault, Entra ID",
+    "where": "Azure-portal > API Management services > APIs > Subscriptions / Named values / Backends; Entra ID: App registrations > Certificates & secrets",
+    "steps": [
+     "Maak eerst de nieuwe waarde bij de uitgever.",
+     "Werk API Management bij.",
+     "Test de API's.",
+     "Trek de oude waarde in.",
+     "Gebruik bij abonnementssleutels de secundaire sleutel om zonder uitval te wisselen."
+    ],
+    "recommended": "Begin met de geheimen met de grootste reikwijdte.",
+    "verify": "Oude sleutel moet 401 of 403 geven.",
+    "license": "Geen extra licentie.",
+    "sideEffects": "Afnemers van API's moeten nieuwe sleutels krijgen.",
+    "dependsOn": "Lijst van afnemers per sleutel.",
+    "docUrl": "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+    "verified": true
+   },
+   {
+    "phase": "Detectie",
+    "level": "Noodzakelijk",
+    "name": "Gebruik van geheimen nazoeken",
+    "configure": "Activity Log, gatewaylogs en aanmeldingen van service principals.",
+    "why": "Vaststellen of er misbruik is geweest.",
+    "product": "Azure Monitor, Microsoft Sentinel",
+    "where": "Azure-portal > Activity log",
+    "steps": [
+     "Kies de periode vanaf ruim vóór 18 november 2026.",
+     "Filter op listSecrets en listValue.",
+     "Vergelijk bron-IP's van API-gebruik met het verleden."
+    ],
+    "recommended": "Logs veiligstellen voordat de bewaartermijn verloopt.",
+    "verify": "Elke geheimopvraag is verklaard.",
+    "license": "Sentinel en logopslag kosten per volume.",
+    "sideEffects": "Geen.",
+    "dependsOn": "Geen.",
+    "docUrl": "",
+    "verified": false
+   },
+   {
+    "phase": "Preventie",
+    "level": "Sterk aanbevolen",
+    "name": "Managed identities en Key Vault",
+    "configure": "Vervang sleutels en connection strings door managed identities waar dat kan.",
+    "why": "Wat niet is opgeslagen, kan niet worden gestolen.",
+    "product": "API Management, Key Vault",
+    "where": "Azure-portal > de API Management-instantie",
+    "steps": [
+     "Bepaal welke backends Entra-authenticatie ondersteunen.",
+     "Schakel een managed identity in en geef minimale rechten.",
+     "Verwijder het oude geheim."
+    ],
+    "recommended": "Managed identity als standaard.",
+    "verify": "Geen statische geheimen meer in Named values.",
+    "license": "Geen extra licentie.",
+    "sideEffects": "Aanpassing van backends en policies.",
+    "dependsOn": "Rotatie eerst uitvoeren.",
+    "docUrl": "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+    "verified": true
+   },
+   {
+    "phase": "Herstel",
+    "level": "Sterk aanbevolen",
+    "name": "Configuratie controleren op achtergebleven toegang",
+    "configure": "Onbekende abonnementen, gebruikers, policies en backends zoeken.",
+    "why": "Een aanvaller kan iets hebben toegevoegd.",
+    "product": "API Management",
+    "where": "Azure-portal en infrastructure-as-code",
+    "steps": [
+     "Vergelijk met de bekende configuratie.",
+     "Verwijder wat niet verklaard kan worden.",
+     "Leg vast en overweeg migratie naar v2."
+    ],
+    "recommended": "Vergelijken met versiebeheer.",
+    "verify": "Configuratie gelijk aan de goedgekeurde versie.",
+    "license": "v2-lagen hebben eigen prijzen.",
+    "sideEffects": "Migratie vraagt testen.",
+    "dependsOn": "Geen.",
+    "docUrl": "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+    "verified": true
+   }
+  ],
+  "role": {
+   "outcome": "Onderzoeken binnen de tenant",
+   "reason": "Eerst vaststellen of de organisatie API Management Classic gebruikt; zo ja, dan is rotatie urgent.",
+   "actions": [
+    "Zoek API Management-instanties in alle abonnementen (az apim list).",
+    "Bepaal de laag.",
+    "Controleer Service Health.",
+    "Roteer en onderzoek bij Classic.",
+    "Documenteer en meld aan de CISO.",
+    "Controleer dat oude sleutels niet meer werken."
+   ],
+   "ownRole": "Inventarisatie, logonderzoek en advies; rotatie samen met de API-eigenaren.",
+   "escalate": [
+    {
+     "to": "CISO",
+     "what": "Als geheimen gebruikt kunnen zijn."
+    },
+    {
+     "to": "Privacy Officer / FG",
+     "what": "Als achterliggende systemen persoonsgegevens bevatten."
+    }
+   ]
+  },
+  "learning": [
+   {
+    "topic": "Secrets management in Azure",
+    "detail": "Named values, Key Vault en managed identities. Past bij AZ-500-onderwerpen.",
+    "url": "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478"
+   }
+  ],
+  "docs": [
+   {
+    "url": "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+    "title": "Rotating credentials in Azure API Management"
+   }
+  ]
+ }
+}

@@ -1,0 +1,322 @@
+{
+ "id": "445187e72cb0",
+ "sources": [
+  {
+   "name": "Microsoft Exchange Team",
+   "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+   "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693",
+   "published": "2026-12-06T12:00:00Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 5
+  },
+  {
+   "name": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "published": "2026-12-07T12:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  },
+  {
+   "name": "F5 Labs",
+   "url": "https://www.f5.com/labs/security-alerts/cve-2026-145693",
+   "title": "CVE-2026-145693 alert (KEV-datum en deadline)",
+   "published": "2026-12-08T12:00:00Z",
+   "primary": false,
+   "type": "leverancier",
+   "reliability": 4
+  },
+  {
+   "name": "SecPod",
+   "url": "https://www.secpod.com/learn/security-research/cve-2026-145693-mitigating-the-actively-exploited-microsoft-exchange-owa-vulnerability",
+   "title": "Mitigating the actively exploited Exchange OWA vulnerability",
+   "published": "2026-12-07T12:00:00Z",
+   "primary": false,
+   "type": "leverancier",
+   "reliability": 3
+  }
+ ],
+ "firstSeen": "2026-12-16T23:00:00Z",
+ "analysisType": "handmatig",
+ "updates": [],
+ "eventDate": "2026-12-06",
+ "legalStatus": "niet van toepassing",
+ "severity": {
+  "cvss": 9.3,
+  "source": "secundaire bronnen"
+ },
+ "cves": [
+  "CVE-2026-145693"
+ ],
+ "likelihood": {
+  "kev": true,
+  "exploitedReported": true
+ },
+ "region": "INT",
+ "title": "Actief misbruikt lek in Exchange Server (OWA), nog zonder definitieve patch",
+ "summary": "Aanvallers misbruiken CVE-2026-145693 in Outlook on the web van Exchange Server Subscription Edition. Een speciaal opgemaakte e-mail kan bij openen in OWA code uitvoeren in de browsersessie van de ontvanger. Microsoft heeft een noodmitigatie, maar nog geen definitieve beveiligingsupdate. Exchange Online is niet geraakt. Exchange 2016 en 2019 zijn niet meer ondersteund en gelden volgens Microsoft als blijvend kwetsbaar.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft",
+  "aanvallen",
+  "overheid"
+ ],
+ "published": "2026-12-06T12:00:00Z",
+ "updated": "2026-12-10T21:37:00Z",
+ "priority": "Kritiek",
+ "priorityReason": "Microsoft meldt misbruik, er is nog geen definitieve patch en OWA staat vaak aan internet.",
+ "relevance": {
+  "score": 5,
+  "reason": "Microsoft-product, actief misbruik en hybride Exchange komt voor bij overheidsorganisaties.",
+  "microsoft": true,
+  "nl": true,
+  "eu": true,
+  "government": true
+ },
+ "impact": "Meelezen en versturen van e-mail vanuit de sessie van het slachtoffer.",
+ "actionRequired": true,
+ "analysis": {
+  "eli5": "Stel je het webmailprogramma voor als een brievenbus met een kijkvenster. Iemand stuurt een brief met een truc erin. Zodra je de brief in dat venster leest, gaat de brief zelf dingen doen alsof jij het bent. Hij kan in je post kijken. Hij kan brieven versturen met jouw naam. Microsoft heeft nu een soort beschermfolie voor het venster. De echte reparatie komt later.",
+  "happened": {
+   "what": "Microsoft maakte op 6 december 2026 een lek in Outlook Web Access bekend dat al wordt misbruikt.",
+   "who": "Getroffen: organisaties met eigen (on-premises of hybride) Exchange Server SE. De aanvaller is niet bekendgemaakt.",
+   "when": "Bekendgemaakt op 6 december 2026; sinds wanneer het misbruik loopt is niet gepubliceerd.",
+   "why": "Invoer wordt bij het opbouwen van de webpagina niet goed onschadelijk gemaakt (cross-site scripting).",
+   "how": "De aanvaller stuurt een speciaal gemaakte e-mail. Opent de gebruiker die in OWA en is aan bepaalde interactievoorwaarden voldaan, dan draait JavaScript in de browser.",
+   "technique": "Cross-site scripting via e-mail.",
+   "impact": "Acties uitvoeren als de gebruiker binnen de webmailsessie.",
+   "importance": "Het aanvalspad is gewone e-mail en er is nog geen definitieve patch.",
+   "unknown": [
+    "Wie de aanvallers zijn en hoeveel organisaties geraakt zijn.",
+    "Wanneer de definitieve update komt.",
+    "Welke interactie precies nodig is."
+   ],
+   "facts": [
+    "Microsoft: misbruik is gedetecteerd.",
+    "Microsoft: Exchange Online is niet getroffen.",
+    "Microsoft: elke update-stand van Exchange SE is getroffen."
+   ],
+   "claims": [
+    "Microsoft: servers die de mitigatie voor CVE-2026-42897 (mei 2026) nog hebben, zijn al beschermd."
+   ],
+   "research": [
+    "Meerdere securitybedrijven melden dat de december-update (KB5133455) dit lek niet verhelpt.",
+    "CVSS 9.3 volgens secundaire bronnen; controleer in de Security Update Guide."
+   ]
+  },
+  "practice": "Een gemeente werkt hybride: de meeste mailboxen staan in Exchange Online, maar een aantal staat nog op een eigen Exchange SE-server met OWA aan internet. Een medewerker met zo'n mailbox opent een nette e-mail in de browser. Daarna kan de aanvaller namens hem mail lezen en versturen, bijvoorbeeld een betaalverzoek aan de financiële afdeling.",
+  "technical": {
+   "vector": "E-mail die in OWA wordt geopend.",
+   "components": "Exchange Server SE, Outlook Web Access, de browser van de gebruiker.",
+   "cause": "Onvoldoende neutraliseren van invoer (XSS). De mitigatie voegt via IIS URL Rewrite een Content Security Policy toe aan OWA-antwoorden.",
+   "chain": [
+    "Aanvaller verstuurt geprepareerde e-mail.",
+    "Gebruiker opent deze in OWA.",
+    "Script draait in de browsercontext.",
+    "Script handelt binnen de sessie: lezen, versturen."
+   ],
+   "systems": "Exchange SE (alle update-standen); 2016 en 2019 zonder ondersteuning.",
+   "iocs": [],
+   "mitre": [
+    {
+     "id": "T1566",
+     "name": "Phishing (eigen inschatting)"
+    },
+    {
+     "id": "T1059.007",
+     "name": "JavaScript (eigen inschatting)"
+    },
+    {
+     "id": "T1114.002",
+     "name": "Remote Email Collection (eigen inschatting)"
+    }
+   ],
+   "cves": [
+    "CVE-2026-145693",
+    "CVE-2026-42897"
+   ],
+   "detection": [
+    "Er zijn geen officiële IOC's gevonden in de gebruikte bronnen.",
+    "Zoek in IIS- en message tracking-logs naar onverwacht verzonden mail vanuit OWA-sessies.",
+    "Controleer nieuwe inboxregels en doorstuurinstellingen van on-premises mailboxen."
+   ],
+   "patches": "Alleen mitigatie M2 (versie M2.1.0). Definitieve update aangekondigd, nog zonder datum."
+  },
+  "measures": [
+   {
+    "phase": "Preventie",
+    "level": "Noodzakelijk",
+    "name": "Mitigatie via de Emergency Mitigation Service",
+    "configure": "EM Service aan en mitigatie M2.1.0 niet geblokkeerd.",
+    "why": "Dit is de snelste bescherming zolang er geen patch is.",
+    "product": "Exchange Server SE",
+    "where": "Exchange Management Shell",
+    "steps": [
+     "Controleer dat de server op de update van juni 2026 of nieuwer staat.",
+     "Controleer dat de EM Service actief is (Set-ExchangeServer -Identity <server> -MitigationsEnabled $true als die uit staat).",
+     "Wacht op de eerstvolgende controle van de service en verifieer het resultaat."
+    ],
+    "recommended": "EM Service aan op alle mailboxservers.",
+    "verify": "Get-ExchangeServer | Format-List Name,MitigationsApplied en daarnaast Health Checker (https://aka.ms/ExchangeHealthChecker).",
+    "license": "Onderdeel van Exchange Server.",
+    "sideEffects": "OWA-agenda afdrukken werkt niet, inline afbeeldingen kunnen wegvallen, gepubliceerde agenda's kunnen fout 500 geven, OWACalendar.Proxy kan 'unhealthy' melden.",
+    "dependsOn": "Server op juni 2026-update of nieuwer.",
+    "docUrl": "https://learn.microsoft.com/exchange/exchange-emergency-mitigation-service",
+    "verified": true
+   },
+   {
+    "phase": "Preventie",
+    "level": "Noodzakelijk",
+    "name": "Handmatige mitigatie met EOMT",
+    "configure": "Voor servers zonder verbinding met de mitigatiedienst.",
+    "why": "Zonder EM Service gebeurt er niets automatisch.",
+    "product": "Exchange On-premises Mitigation Tool",
+    "where": "Verhoogde Exchange Management Shell",
+    "steps": [
+     "Download de nieuwste versie via https://aka.ms/UnifiedEOMT.",
+     "Test het script eerst volgens je wijzigingsproces.",
+     "Voer uit: .\\EOMT.ps1 -CVE \"CVE-2026-145693\""
+    ],
+    "recommended": "Uitvoeren op elke Exchange SE-server (geen Edge in het voorbeeld van Microsoft).",
+    "verify": "Health Checker en de Content Security Policy-header op /owa/.",
+    "license": "Gratis script van Microsoft.",
+    "sideEffects": "Zelfde bekende problemen als hierboven. Internet Explorer en Edge in IE-modus worden niet beschermd.",
+    "dependsOn": "Alleen nodig als de EM Service niet kan werken.",
+    "docUrl": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+    "verified": true
+   },
+   {
+    "phase": "Preventie",
+    "level": "Sterk aanbevolen",
+    "name": "OWA niet onnodig aan internet",
+    "configure": "Externe toegang tot OWA beperken tot waar het nodig is.",
+    "why": "Kleiner aanvalsoppervlak.",
+    "product": "Firewall, reverse proxy of VPN (buiten Exchange)",
+    "where": "Eigen netwerkcomponenten",
+    "steps": [
+     "Breng in kaart wie externe OWA echt gebruikt.",
+     "Beperk of verwijder externe publicatie via het wijzigingsproces.",
+     "Plan migratie van resterende mailboxen."
+    ],
+    "recommended": "Alleen publiceren met aantoonbare noodzaak.",
+    "verify": "Test van buitenaf of /owa nog bereikbaar is.",
+    "license": "Afhankelijk van het netwerkproduct.",
+    "sideEffects": "Gebruikers verliezen mogelijk webmail van buiten.",
+    "dependsOn": "Geen.",
+    "docUrl": "",
+    "verified": false
+   },
+   {
+    "phase": "Detectie",
+    "level": "Sterk aanbevolen",
+    "name": "Misbruik van mailboxen nazoeken",
+    "configure": "Onverwachte verzonden mail, inboxregels en doorsturen controleren.",
+    "why": "Mitigeren zegt niets over wat al gebeurd is.",
+    "product": "Exchange Management Shell, SIEM",
+    "where": "Logbestanden en mailboxinstellingen",
+    "steps": [
+     "Bepaal de periode vanaf vóór 6 december 2026.",
+     "Controleer inboxregels en doorstuuradressen.",
+     "Vraag gebruikers naar vreemde verzonden berichten."
+    ],
+    "recommended": "Gericht onderzoek voor mailboxen met extern OWA-gebruik.",
+    "verify": "Bevindingen vastgelegd, ook als er niets is gevonden.",
+    "license": "Geen extra licentie voor de basiscontrole.",
+    "sideEffects": "Kost tijd; let op privacy bij inzien van mail.",
+    "dependsOn": "Logging moet aanstaan en lang genoeg bewaard zijn.",
+    "docUrl": "",
+    "verified": false
+   },
+   {
+    "phase": "Respons",
+    "level": "Noodzakelijk",
+    "name": "Bij verdenking: account en sessie veiligstellen",
+    "configure": "Wachtwoord resetten, sessies beëindigen, regels verwijderen, logs bewaren.",
+    "why": "Stopt lopend misbruik.",
+    "product": "Active Directory, Exchange, Entra ID (hybride)",
+    "where": "Volgens het incidentresponsplan",
+    "steps": [
+     "Bewaar eerst logs en kopie van de verdachte e-mail.",
+     "Reset het wachtwoord en trek sessies in.",
+     "Verwijder onbekende regels en doorsturingen.",
+     "Meld bij de CISO; beoordeel met de FG of het een datalek is (AVG: melden binnen 72 uur)."
+    ],
+    "recommended": "Incident Response Team leidt.",
+    "verify": "Geen nieuwe verdachte activiteit na de ingreep.",
+    "license": "Geen.",
+    "sideEffects": "Gebruiker moet opnieuw aanmelden.",
+    "dependsOn": "Geen.",
+    "docUrl": "",
+    "verified": false
+   },
+   {
+    "phase": "Herstel",
+    "level": "Noodzakelijk",
+    "name": "Definitieve update installeren en mitigatie opruimen",
+    "configure": "De komende Exchange SE-update installeren en daarna Microsofts instructie over M2 volgen.",
+    "why": "Een mitigatie is tijdelijk.",
+    "product": "Exchange Server SE",
+    "where": "Exchange Team Blog en Windows-/Exchange-updateproces",
+    "steps": [
+     "Volg de Exchange Team Blog.",
+     "Test en installeer de update.",
+     "Verwijder of blokkeer M2 alleen als Microsoft dat aangeeft."
+    ],
+    "recommended": "Binnen de patchtermijn voor kritieke lekken.",
+    "verify": "Buildnummer controleren met Health Checker.",
+    "license": "Onderhoudsrecht op Exchange SE.",
+    "sideEffects": "Onderhoudsvenster nodig.",
+    "dependsOn": "Mitigatie blijft actief tot de update staat.",
+    "docUrl": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+    "verified": true
+   }
+  ],
+  "role": {
+   "outcome": "Direct actie ondernemen",
+   "reason": "Actief misbruik zonder definitieve patch.",
+   "actions": [
+    "Inventariseer of er nog een Exchange Server draait, ook een 'alleen beheer'-server in een hybride opstelling.",
+    "Controleer versie, build en of OWA bereikbaar is.",
+    "Controleer of mitigatie M2.1.0 is toegepast.",
+    "Leg risico en status vast.",
+    "Bespreek met de beheerder en CISO, zeker bij Exchange 2016/2019.",
+    "Controleer na de definitieve update opnieuw."
+   ],
+   "ownRole": "Inventariseren, controleren, adviseren en na akkoord de mitigatie toepassen.",
+   "escalate": [
+    {
+     "to": "CISO",
+     "what": "Risicobesluit over niet-ondersteunde servers en externe OWA."
+    },
+    {
+     "to": "Incident Response Team",
+     "what": "Elke aanwijzing van misbruik."
+    },
+    {
+     "to": "Functionaris Gegevensbescherming",
+     "what": "Beoordeling meldplicht bij meegelezen mail."
+    }
+   ]
+  },
+  "learning": [
+   {
+    "topic": "Cross-site scripting en Content Security Policy",
+    "detail": "Waarom een CSP-header script kan blokkeren.",
+    "url": ""
+   },
+   {
+    "topic": "Exchange Emergency Mitigation Service",
+    "detail": "Hoe automatische mitigaties werken.",
+    "url": "https://learn.microsoft.com/exchange/exchange-emergency-mitigation-service"
+   }
+  ],
+  "docs": [
+   {
+    "url": "https://learn.microsoft.com/exchange/exchange-emergency-mitigation-service",
+    "title": "Exchange Emergency Mitigation Service (Microsoft Learn)"
+   }
+  ]
+ }
+}

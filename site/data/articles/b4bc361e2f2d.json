@@ -1,0 +1,246 @@
+{
+ "id": "b4bc361e2f2d",
+ "sources": [
+  {
+   "name": "BIO-overheid",
+   "url": "https://www.bio-overheid.nl/nieuws/eerste-kamer-stemt-in-met-cyberbeveiligingswet/",
+   "title": "Eerste Kamer stemt in met Cyberbeveiligingswet",
+   "published": "2026-07-08T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  },
+  {
+   "name": "NCSC-NL",
+   "url": "https://www.ncsc.nl/nieuws/de-cyberbeveiligingswet-in-laatste-fase-van-vaststelling",
+   "title": "De Cyberbeveiligingswet in laatste fase van vaststelling",
+   "published": "2026-07-01T12:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "ICT&health",
+   "url": "https://www.icthealth.nl/nieuws/eerste-kamer-stemt-in-met-nieuwe-wetten-voor-digitale-weerbaarheid",
+   "title": "Eerste Kamer stemt in met nieuwe wetten",
+   "published": "2026-07-08T12:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "firstSeen": "2026-12-16T23:00:00Z",
+ "analysisType": "handmatig",
+ "updates": [],
+ "eventDate": "2026-08-15",
+ "legalStatus": "in werking",
+ "severity": {},
+ "cves": [],
+ "likelihood": {
+  "kev": false
+ },
+ "region": "NL",
+ "title": "Dossier: de Cyberbeveiligingswet (NIS2) geldt sinds 15 augustus 2026",
+ "summary": "De Cyberbeveiligingswet is op 7 juli 2026 aangenomen en geldt sinds 15 augustus 2026. Zij zet de Europese NIS2-richtlijn om en vervangt de Wbni. Organisaties die eronder vallen hebben een zorgplicht, registratieplicht en meldplicht, en bestuurders dragen verantwoordelijkheid. Voor overheden is de BIO2 de invulling van de zorgplicht.",
+ "categories": [
+  "wet-nl",
+  "wet-eu",
+  "overheid"
+ ],
+ "published": "2026-07-08T12:00:00Z",
+ "updated": "2026-08-15T00:00:00Z",
+ "priority": "Hoog",
+ "priorityReason": "Wettelijke verplichtingen die nu al gelden voor veel overheidsorganisaties.",
+ "relevance": {
+  "score": 5,
+  "reason": "Bepaalt het werk voor gemeentelijke en overheidsklanten.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": true
+ },
+ "impact": "Toezicht, meldplicht en bestuurlijke verantwoordelijkheid.",
+ "actionRequired": true,
+ "analysis": {
+  "eli5": "Stel dat er een nieuwe regel komt voor belangrijke gebouwen: je moet goede sloten hebben, je inschrijven in een register en snel bellen als er is ingebroken. De baas van het gebouw moet weten hoe het zit. Die regel geldt nu ook voor computers van belangrijke organisaties.",
+  "happened": {
+   "what": "Nederland heeft NIS2 omgezet in de Cyberbeveiligingswet.",
+   "who": "Ruim 8.000 organisaties, waaronder veel overheden.",
+   "when": "Aangenomen 7 juli 2026, in werking 15 augustus 2026.",
+   "why": "Europese plicht om digitale weerbaarheid te vergroten.",
+   "how": "Via zorgplicht, registratie, meldplicht en toezicht.",
+   "technique": "Niet van toepassing.",
+   "impact": "Aantoonbare beveiliging wordt wettelijk verplicht.",
+   "importance": "Klanten vragen om gap-analyses en bewijs.",
+   "unknown": [
+    "Hoe streng en wanneer toezichthouders gaan handhaven."
+   ],
+   "facts": [
+    "Gelijktijdig trad de Wet weerbaarheid kritieke entiteiten in werking.",
+    "De BIO2 krijgt via de Cyberbeveiligingsregeling sector Overheid een wettelijke basis."
+   ],
+   "claims": [],
+   "research": []
+  },
+  "practice": "Een gemeente gebruikt Microsoft 365. Een account van een medewerker wordt overgenomen en er is toegang tot inwonergegevens. De gemeente moet beoordelen of dit een significant incident is (Cbw) én een datalek (AVG). Dat zijn twee aparte meldingen met eigen termijnen.",
+  "technical": {
+   "vector": "Niet van toepassing.",
+   "components": "Organisatie, leveranciersketen, netwerk- en informatiesystemen.",
+   "cause": "Niet van toepassing.",
+   "chain": [],
+   "systems": "Alle systemen die de dienstverlening ondersteunen.",
+   "iocs": [],
+   "mitre": [],
+   "cves": [],
+   "detection": [
+    "Zonder werkende monitoring haal je de meldtermijnen niet. NIS2 kent een vroege waarschuwing binnen 24 uur, een melding binnen 72 uur en een eindverslag na een maand."
+   ],
+   "patches": "Niet van toepassing."
+  },
+  "measures": [
+   {
+    "phase": "Preventie",
+    "level": "Noodzakelijk",
+    "name": "Vaststellen of en hoe de organisatie onder de wet valt en registreren",
+    "configure": "Toepasselijkheid en registratie.",
+    "why": "Registratie is een van de eerste verplichtingen.",
+    "product": "Proces; NCSC-portaal",
+    "where": "https://mijn.ncsc.nl",
+    "steps": [
+     "Bepaal sector en omvang.",
+     "Controleer of de registratie is gedaan.",
+     "Wijs een eigenaar aan."
+    ],
+    "recommended": "Vastgelegd besluit.",
+    "verify": "Bevestiging van registratie.",
+    "license": "Geen.",
+    "sideEffects": "Geen.",
+    "dependsOn": "Geen.",
+    "docUrl": "https://www.bio-overheid.nl/nieuws/eerste-kamer-stemt-in-met-cyberbeveiligingswet/",
+    "verified": true
+   },
+   {
+    "phase": "Preventie",
+    "level": "Noodzakelijk",
+    "name": "Risicoanalyse en BIO2-gap-analyse",
+    "configure": "Bestaande maatregelen toetsen aan de BIO2.",
+    "why": "Invulling van de zorgplicht.",
+    "product": "Proces; Microsoft Purview Compliance Manager kan ondersteunen",
+    "where": "Niet geverifieerd - zie documentatie",
+    "steps": [
+     "Doe een baselinetoets.",
+     "Leg maatregelen en bewijs vast.",
+     "Maak een verbeterplan met risico-eigenaren."
+    ],
+    "recommended": "Jaarlijks herhalen.",
+    "verify": "Vastgesteld plan met eigenaren en data.",
+    "license": "Afhankelijk van gebruikte tooling.",
+    "sideEffects": "Vraagt tijd van lijnmanagement.",
+    "dependsOn": "Geen.",
+    "docUrl": "https://www.bio-overheid.nl/nieuws/eerste-kamer-stemt-in-met-cyberbeveiligingswet/",
+    "verified": true
+   },
+   {
+    "phase": "Detectie",
+    "level": "Noodzakelijk",
+    "name": "Logging en detectie op orde voor de meldtermijnen",
+    "configure": "Audit- en aanmeldlogs centraal, met opvolging buiten kantoortijd.",
+    "why": "Binnen 24 uur kunnen waarschuwen.",
+    "product": "Microsoft Sentinel, Defender XDR, Purview Audit",
+    "where": "Defender- en Azure-portal",
+    "steps": [
+     "Bepaal welke bronnen verplicht gelogd worden.",
+     "Controleer bewaartermijnen.",
+     "Test of een melding echt bij iemand aankomt."
+    ],
+    "recommended": "Met vaste piketregeling.",
+    "verify": "Oefening met een gesimuleerd incident.",
+    "license": "Verschilt per product en bewaartermijn.",
+    "sideEffects": "Extra kosten en meer alerts.",
+    "dependsOn": "Geen.",
+    "docUrl": "",
+    "verified": false
+   },
+   {
+    "phase": "Respons",
+    "level": "Noodzakelijk",
+    "name": "Meldprocedure voor Cbw en AVG naast elkaar",
+    "configure": "Wie beslist, wie meldt, binnen welke termijn.",
+    "why": "Dubbele meldplicht gaat anders mis.",
+    "product": "Proces",
+    "where": "Incidentresponsplan",
+    "steps": [
+     "Leg criteria voor significant incident vast.",
+     "Neem contactgegevens op.",
+     "Oefen minstens jaarlijks."
+    ],
+    "recommended": "Met FG en CISO.",
+    "verify": "Oefenverslag.",
+    "license": "Geen.",
+    "sideEffects": "Geen.",
+    "dependsOn": "Geen.",
+    "docUrl": "",
+    "verified": false
+   },
+   {
+    "phase": "Herstel",
+    "level": "Sterk aanbevolen",
+    "name": "Herstel testen en leveranciers meenemen",
+    "configure": "Back-uptests en eisen aan leveranciers.",
+    "why": "Continuïteit en ketenbeheer horen bij de zorgplicht.",
+    "product": "Back-upoplossing; contractmanagement",
+    "where": "Niet van toepassing",
+    "steps": [
+     "Test herstel van kritieke processen.",
+     "Controleer meldafspraken met leveranciers."
+    ],
+    "recommended": "Vaste testkalender.",
+    "verify": "Gemeten hersteltijd.",
+    "license": "Afhankelijk van product.",
+    "sideEffects": "Capaciteit nodig.",
+    "dependsOn": "Geen.",
+    "docUrl": "",
+    "verified": false
+   }
+  ],
+  "role": {
+   "outcome": "Advies uitbrengen",
+   "reason": "Als consultant vertaal je de verplichtingen naar technische maatregelen; juridische duiding ligt bij anderen.",
+   "actions": [
+    "Vraag na of de klant of organisatie is geregistreerd.",
+    "Koppel BIO2-maatregelen aan Microsoft-instellingen.",
+    "Controleer logging en incidentproces.",
+    "Rapporteer gaten met prioriteit.",
+    "Controleer na implementatie met bewijs."
+   ],
+   "ownRole": "Technische gap-analyse en implementatie.",
+   "escalate": [
+    {
+     "to": "CISO",
+     "what": "Zorgplicht, risicoacceptatie en meldbesluiten."
+    },
+    {
+     "to": "Bestuur / IT-management",
+     "what": "Verantwoordelijkheid en training van bestuurders."
+    },
+    {
+     "to": "Privacy Officer / FG",
+     "what": "Samenloop met de AVG."
+    }
+   ]
+  },
+  "learning": [
+   {
+    "topic": "NIS2, Cbw en BIO2",
+    "detail": "Ken het verschil tussen richtlijn, wet en normenkader. Past bij SC-100-onderwerpen.",
+    "url": "https://www.bio-overheid.nl/nieuws/eerste-kamer-stemt-in-met-cyberbeveiligingswet/"
+   }
+  ],
+  "docs": [
+   {
+    "url": "https://www.bio-overheid.nl/nieuws/eerste-kamer-stemt-in-met-cyberbeveiligingswet/",
+    "title": "BIO-overheid over de Cbw"
+   }
+  ]
+ }
+}

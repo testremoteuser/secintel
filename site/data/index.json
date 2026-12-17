@@ -1,0 +1,309 @@
+{
+ "generated": "2026-12-16T23:49:35Z",
+ "archives": [],
+ "articles": [
+  {
+   "id": "445187e72cb0",
+   "sources": [
+    {
+     "name": "Microsoft Exchange Team",
+     "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+     "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693",
+     "published": "2026-12-06T12:00:00Z",
+     "primary": true,
+     "type": "leverancier",
+     "reliability": 5
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+     "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+     "published": "2026-12-07T12:00:00Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    },
+    {
+     "name": "F5 Labs",
+     "url": "https://www.f5.com/labs/security-alerts/cve-2026-145693",
+     "title": "CVE-2026-145693 alert (KEV-datum en deadline)",
+     "published": "2026-12-08T12:00:00Z",
+     "primary": false,
+     "type": "leverancier",
+     "reliability": 4
+    },
+    {
+     "name": "SecPod",
+     "url": "https://www.secpod.com/learn/security-research/cve-2026-145693-mitigating-the-actively-exploited-microsoft-exchange-owa-vulnerability",
+     "title": "Mitigating the actively exploited Exchange OWA vulnerability",
+     "published": "2026-12-07T12:00:00Z",
+     "primary": false,
+     "type": "leverancier",
+     "reliability": 3
+    }
+   ],
+   "firstSeen": "2026-12-16T23:00:00Z",
+   "analysisType": "handmatig",
+   "eventDate": "2026-12-06",
+   "legalStatus": "niet van toepassing",
+   "severity": {
+    "cvss": 9.3,
+    "source": "secundaire bronnen"
+   },
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "likelihood": {
+    "kev": true,
+    "exploitedReported": true
+   },
+   "region": "INT",
+   "title": "Actief misbruikt lek in Exchange Server (OWA), nog zonder definitieve patch",
+   "summary": "Aanvallers misbruiken CVE-2026-145693 in Outlook on the web van Exchange Server Subscription Edition. Een speciaal opgemaakte e-mail kan bij openen in OWA code uitvoeren in de browsersessie van de ontvanger. Microsoft heeft een noodmitigatie, maar nog geen definitieve beveiligingsupdate. Exchange Online is niet geraakt. Exchange 2016 en 2019 zijn niet meer ondersteund en gelden volgens Microsoft als blijvend kwetsbaar.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft",
+    "aanvallen",
+    "overheid"
+   ],
+   "published": "2026-12-06T12:00:00Z",
+   "updated": "2026-12-10T21:37:00Z",
+   "priority": "Kritiek",
+   "priorityReason": "Microsoft meldt misbruik, er is nog geen definitieve patch en OWA staat vaak aan internet.",
+   "relevance": {
+    "score": 5,
+    "reason": "Microsoft-product, actief misbruik en hybride Exchange komt voor bij overheidsorganisaties.",
+    "microsoft": true,
+    "nl": true,
+    "eu": true,
+    "government": true
+   },
+   "impact": "Meelezen en versturen van e-mail vanuit de sessie van het slachtoffer.",
+   "actionRequired": true,
+   "hasAnalysis": true
+  },
+  {
+   "id": "1ce9b282ffc5",
+   "sources": [
+    {
+     "name": "iTnews",
+     "url": "https://www.itnews.com.au/news/microsoft-fixes-by-design-entra-connect-syncjacking-flaw-from-2022-630996",
+     "title": "Microsoft fixes 'by design' Entra Connect SyncJacking flaw from 2022",
+     "published": "2026-12-09T12:00:00Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    },
+    {
+     "name": "Start With Identity",
+     "url": "https://startwithidentity.com/blog/2026-12-08-microsoft-patches-entra-connect-syncjacking-flaw-that-turned-on-premises-write-access-into-cloud-admin/",
+     "title": "Microsoft patches Entra Connect Syncjacking flaw",
+     "published": "2026-12-08T12:00:00Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    },
+    {
+     "name": "Windows Report",
+     "url": "https://windowsreport.com/microsoft-fixed-1541-vulnerabilities-and-four-zero-days-with-december-2026-patch-tuesday-updates/",
+     "title": "December 2026 Patch Tuesday",
+     "published": "2026-12-09T12:00:00Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    },
+    {
+     "name": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-existing-tenant",
+     "title": "Microsoft Entra Connect: when you have an existing tenant",
+     "published": "2026-12-08T12:00:00Z",
+     "primary": true,
+     "type": "documentatie",
+     "reliability": 5
+    }
+   ],
+   "firstSeen": "2026-12-16T23:00:00Z",
+   "analysisType": "handmatig",
+   "eventDate": "2026-12-08",
+   "legalStatus": "niet van toepassing",
+   "severity": {
+    "cvss": 7.2,
+    "source": "secundaire bronnen (Microsoft: Important)"
+   },
+   "cves": [
+    "CVE-2026-20961"
+   ],
+   "likelihood": {
+    "kev": false
+   },
+   "region": "INT",
+   "title": "Syncjacking (CVE-2026-20961): van rechten in Active Directory naar beheerder in Entra ID",
+   "summary": "Via Entra Connect kon iemand met bepaalde rechten in het lokale Active Directory een eigen account koppelen aan een bevoorrecht cloudaccount. Microsoft blokkeert sinds 8 december 2026 zo'n hard match bij accounts met een toegewezen of 'eligible' Entra-rol en bij al gekoppelde accounts. Het lek was vooraf publiek bekend; misbruik is niet gemeld. Controleer op InvalidHardMatch-fouten en sluit matching die je niet nodig hebt.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft",
+    "entra",
+    "overheid"
+   ],
+   "published": "2026-12-08T18:00:00Z",
+   "updated": "2026-12-09T12:00:00Z",
+   "priority": "Hoog",
+   "priorityReason": "Publiek bekende route naar tenantbeheer in hybride omgevingen; CVSS 7.2 en geen bekend misbruik, dus niet Kritiek.",
+   "relevance": {
+    "score": 5,
+    "reason": "Raakt direct Entra ID en hybride identiteit, veel gebruikt bij gemeenten.",
+    "microsoft": true,
+    "nl": true,
+    "eu": true,
+    "government": true
+   },
+   "impact": "Overname van een bevoorrecht cloudaccount.",
+   "actionRequired": true,
+   "hasAnalysis": true
+  },
+  {
+   "id": "f9c7d4fec16a",
+   "sources": [
+    {
+     "name": "Microsoft (Azure Integration Services)",
+     "url": "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+     "title": "Rotating credentials in Azure API Management",
+     "published": "2026-11-21T12:00:00Z",
+     "primary": true,
+     "type": "leverancier",
+     "reliability": 5
+    },
+    {
+     "name": "Cyber Security Agency Singapore",
+     "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-178/",
+     "title": "Active exploitation of Azure API Management and Exchange",
+     "published": "2026-12-09T12:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "Threat Defence",
+     "url": "https://threatdefence.com/article/azure-api-management-cve-2026-139934-secret-rotation-hunting",
+     "title": "CVE-2026-139934: rotation and hunting",
+     "published": "2026-12-04T12:00:00Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    },
+    {
+     "name": "Hive Security",
+     "url": "https://hivesecurity.gitlab.io/blog/azure-apim-cve-2026-139934-secrets-rotation/",
+     "title": "Azure APIM's secrets outlive the patch",
+     "published": "2026-12-05T12:00:00Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "firstSeen": "2026-12-16T23:00:00Z",
+   "analysisType": "handmatig",
+   "eventDate": "2026-11-18",
+   "legalStatus": "niet van toepassing",
+   "severity": {
+    "cvss": 9.8,
+    "source": "secundaire bronnen (MSRC geciteerd)"
+   },
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "likelihood": {
+    "kev": true,
+    "exploitedReported": true
+   },
+   "region": "INT",
+   "title": "Azure API Management: lek in Classic-lagen misbruikt, geheimen zelf vervangen",
+   "summary": "CVE-2026-139934 gaf aanvallers toegang tot beheerfuncties van Azure API Management Classic, waaronder opgeslagen geheimen. Microsoft heeft het platform op 19 november 2026 gerepareerd, maar gestolen sleutels blijven geldig tot je ze vervangt. De v2- en Consumption-lagen zijn volgens de bronnen niet getroffen. Het misbruik wordt in verband gebracht met aanvallen op Noorse energiebedrijven.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft",
+    "azure",
+    "aanvallen"
+   ],
+   "published": "2026-12-03T12:00:00Z",
+   "updated": "2026-12-09T12:00:00Z",
+   "priority": "Kritiek",
+   "priorityReason": "Actief misbruikt en de schade loopt door zolang geheimen niet zijn vervangen. Alleen van toepassing als je de Classic-lagen gebruikt.",
+   "relevance": {
+    "score": 4,
+    "reason": "Azure-beveiliging en secrets management; alleen relevant bij gebruik van API Management.",
+    "microsoft": true,
+    "nl": true,
+    "eu": true,
+    "government": true
+   },
+   "impact": "Diefstal van API-sleutels, client secrets en backendwachtwoorden.",
+   "actionRequired": true,
+   "hasAnalysis": true
+  },
+  {
+   "id": "b4bc361e2f2d",
+   "sources": [
+    {
+     "name": "BIO-overheid",
+     "url": "https://www.bio-overheid.nl/nieuws/eerste-kamer-stemt-in-met-cyberbeveiligingswet/",
+     "title": "Eerste Kamer stemt in met Cyberbeveiligingswet",
+     "published": "2026-07-08T12:00:00Z",
+     "primary": true,
+     "type": "officieel",
+     "reliability": 5
+    },
+    {
+     "name": "NCSC-NL",
+     "url": "https://www.ncsc.nl/nieuws/de-cyberbeveiligingswet-in-laatste-fase-van-vaststelling",
+     "title": "De Cyberbeveiligingswet in laatste fase van vaststelling",
+     "published": "2026-07-01T12:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "ICT&health",
+     "url": "https://www.icthealth.nl/nieuws/eerste-kamer-stemt-in-met-nieuwe-wetten-voor-digitale-weerbaarheid",
+     "title": "Eerste Kamer stemt in met nieuwe wetten",
+     "published": "2026-07-08T12:00:00Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "firstSeen": "2026-12-16T23:00:00Z",
+   "analysisType": "handmatig",
+   "eventDate": "2026-08-15",
+   "legalStatus": "in werking",
+   "severity": {},
+   "cves": [],
+   "likelihood": {
+    "kev": false
+   },
+   "region": "NL",
+   "title": "Dossier: de Cyberbeveiligingswet (NIS2) geldt sinds 15 augustus 2026",
+   "summary": "De Cyberbeveiligingswet is op 7 juli 2026 aangenomen en geldt sinds 15 augustus 2026. Zij zet de Europese NIS2-richtlijn om en vervangt de Wbni. Organisaties die eronder vallen hebben een zorgplicht, registratieplicht en meldplicht, en bestuurders dragen verantwoordelijkheid. Voor overheden is de BIO2 de invulling van de zorgplicht.",
+   "categories": [
+    "wet-nl",
+    "wet-eu",
+    "overheid"
+   ],
+   "published": "2026-07-08T12:00:00Z",
+   "updated": "2026-08-15T00:00:00Z",
+   "priority": "Hoog",
+   "priorityReason": "Wettelijke verplichtingen die nu al gelden voor veel overheidsorganisaties.",
+   "relevance": {
+    "score": 5,
+    "reason": "Bepaalt het werk voor gemeentelijke en overheidsklanten.",
+    "microsoft": false,
+    "nl": true,
+    "eu": true,
+    "government": true
+   },
+   "impact": "Toezicht, meldplicht en bestuurlijke verantwoordelijkheid.",
+   "actionRequired": true,
+   "hasAnalysis": true
+  }
+ ]
+}

@@ -1,0 +1,351 @@
+{
+ "id": "1ce9b282ffc5",
+ "sources": [
+  {
+   "name": "iTnews",
+   "url": "https://www.itnews.com.au/news/microsoft-fixes-by-design-entra-connect-syncjacking-flaw-from-2022-630996",
+   "title": "Microsoft fixes 'by design' Entra Connect SyncJacking flaw from 2022",
+   "published": "2026-12-09T12:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  },
+  {
+   "name": "Start With Identity",
+   "url": "https://startwithidentity.com/blog/2026-12-08-microsoft-patches-entra-connect-syncjacking-flaw-that-turned-on-premises-write-access-into-cloud-admin/",
+   "title": "Microsoft patches Entra Connect Syncjacking flaw",
+   "published": "2026-12-08T12:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  },
+  {
+   "name": "Windows Report",
+   "url": "https://windowsreport.com/microsoft-fixed-1541-vulnerabilities-and-four-zero-days-with-december-2026-patch-tuesday-updates/",
+   "title": "December 2026 Patch Tuesday",
+   "published": "2026-12-09T12:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  },
+  {
+   "name": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-existing-tenant",
+   "title": "Microsoft Entra Connect: when you have an existing tenant",
+   "published": "2026-12-08T12:00:00Z",
+   "primary": true,
+   "type": "documentatie",
+   "reliability": 5
+  }
+ ],
+ "firstSeen": "2026-12-16T23:00:00Z",
+ "analysisType": "handmatig",
+ "updates": [],
+ "eventDate": "2026-12-08",
+ "legalStatus": "niet van toepassing",
+ "severity": {
+  "cvss": 7.2,
+  "source": "secundaire bronnen (Microsoft: Important)"
+ },
+ "cves": [
+  "CVE-2026-20961"
+ ],
+ "likelihood": {
+  "kev": false
+ },
+ "region": "INT",
+ "title": "Syncjacking (CVE-2026-20961): van rechten in Active Directory naar beheerder in Entra ID",
+ "summary": "Via Entra Connect kon iemand met bepaalde rechten in het lokale Active Directory een eigen account koppelen aan een bevoorrecht cloudaccount. Microsoft blokkeert sinds 8 december 2026 zo'n hard match bij accounts met een toegewezen of 'eligible' Entra-rol en bij al gekoppelde accounts. Het lek was vooraf publiek bekend; misbruik is niet gemeld. Controleer op InvalidHardMatch-fouten en sluit matching die je niet nodig hebt.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft",
+  "entra",
+  "overheid"
+ ],
+ "published": "2026-12-08T18:00:00Z",
+ "updated": "2026-12-09T12:00:00Z",
+ "priority": "Hoog",
+ "priorityReason": "Publiek bekende route naar tenantbeheer in hybride omgevingen; CVSS 7.2 en geen bekend misbruik, dus niet Kritiek.",
+ "relevance": {
+  "score": 5,
+  "reason": "Raakt direct Entra ID en hybride identiteit, veel gebruikt bij gemeenten.",
+  "microsoft": true,
+  "nl": true,
+  "eu": true,
+  "government": true
+ },
+ "impact": "Overname van een bevoorrecht cloudaccount.",
+ "actionRequired": true,
+ "analysis": {
+  "eli5": "Stel dat je kantoor twee sleutelboeken heeft: een oud boek in de kelder en een nieuw boek in de cloud. Een postbode zet de namen uit het oude boek over in het nieuwe. Iemand die in het oude boek mag schrijven, kon doen alsof hij de directeur was. Dan kreeg hij de sleutel van de directeur. Nu kijkt de postbode eerst: heeft deze persoon een belangrijke sleutel? Dan zet hij niets over.",
+  "happened": {
+   "what": "Microsoft gaf een CVE uit voor de aanvalstechniek 'Syncjacking' en beperkte hard matching in Entra ID.",
+   "who": "Organisaties die identiteiten synchroniseren met Entra Connect Sync of Cloud Sync. Onderzoeker Tomer Nahum (Semperis) meldde de techniek.",
+   "when": "Gemeld in oktober 2022; verholpen op 8 december 2026.",
+   "why": "Microsoft beschouwde het gedrag eerst als bedoeld ('by design').",
+   "how": "De aanvaller past een niet-gesynchroniseerd AD-account aan en verwijdert een gesynchroniseerd account, waarna hard matching het eigen account aan het cloudaccount koppelt.",
+   "technique": "Misbruik van hard matching (sourceAnchor / ImmutableId).",
+   "impact": "Van schrijfrechten on-premises naar beheerrechten in de tenant.",
+   "importance": "Een gecompromitteerd AD kan zo de cloud meenemen.",
+   "unknown": [
+    "Of de techniek ergens ongemerkt is gebruikt.",
+    "Of een specifieke Entra Connect-versie nodig is; bronnen noemen geen vaste build."
+   ],
+   "facts": [
+    "Entra ID blokkeert hard match bij accounts met toegewezen of eligible rol en bij al gekoppelde accounts.",
+    "Geen misbruik gemeld."
+   ],
+   "claims": [
+    "Microsoft: klantactie nodig; let op InvalidHardMatch-fouten."
+   ],
+   "research": [
+    "Semperis: de eerdere hardeningadviezen hielden de aanval niet tegen.",
+    "Semperis noemt MFA voor alle gesynchroniseerde gebruikers de sterkste extra maatregel."
+   ]
+  },
+  "practice": "Een servicedeskmedewerker bij een organisatie mag in AD gebruikers aanmaken en verwijderen. Zijn account wordt gephisht. De aanvaller gebruikt die rechten om via de synchronisatie bij een beheerder in Entra ID uit te komen, zonder ooit diens wachtwoord te kennen.",
+  "technical": {
+   "vector": "Rechten om gebruikersobjecten in AD te wijzigen en te verwijderen.",
+   "components": "Active Directory, Entra Connect Sync / Cloud Sync, Entra ID.",
+   "cause": "Onvoldoende autorisatiecontrole bij het koppelen van objecten via de sourceAnchor (CWE-863).",
+   "chain": [
+    "Toegang tot AD-account met delegatie.",
+    "Gesynchroniseerd account verwijderen.",
+    "Ander account voorzien van de juiste sourceAnchor.",
+    "Synchronisatie koppelt dit aan het cloudaccount."
+   ],
+   "systems": "Hybride tenants met synchronisatie.",
+   "iocs": [],
+   "mitre": [
+    {
+     "id": "T1078.004",
+     "name": "Cloud Accounts (eigen inschatting)"
+    },
+    {
+     "id": "T1098",
+     "name": "Account Manipulation (eigen inschatting)"
+    }
+   ],
+   "cves": [
+    "CVE-2026-20961"
+   ],
+   "detection": [
+    "InvalidHardMatch in Connect Health kan een poging zijn, maar ook gewoon beheerwerk.",
+    "Let op wijzigingen van ms-DS-ConsistencyGuid door andere accounts dan het synchronisatieaccount.",
+    "Volg verwijderingen van gesynchroniseerde accounts."
+   ],
+   "patches": "Blokkade zit in de Entra ID-dienst. Houd Entra Connect daarnaast actueel."
+  },
+  "measures": [
+   {
+    "phase": "Preventie",
+    "level": "Noodzakelijk",
+    "name": "Beheerrollen alleen op cloud-only accounts",
+    "configure": "Geen gesynchroniseerde accounts in Entra-rollen.",
+    "why": "Dan leidt een AD-compromittering niet direct tot tenantbeheer.",
+    "product": "Entra ID (en PIM)",
+    "where": "Microsoft Entra-beheercentrum",
+    "steps": [
+     "Exporteer alle actieve en eligible roltoewijzingen.",
+     "Markeer accounts die uit AD komen.",
+     "Maak cloud-only beheeraccounts en trek rollen van gesynchroniseerde accounts in.",
+     "Laat noodaccounts buiten beschouwing van wijzigingen tot ze getest zijn."
+    ],
+    "recommended": "Cloud-only beheerders, rollen eligible via PIM.",
+    "verify": "Geen rolhouder heeft on-premises synchronisatie.",
+    "license": "Roltoewijzing gratis; PIM vereist Entra ID P2 of ID Governance.",
+    "sideEffects": "Beheerders krijgen een tweede account.",
+    "dependsOn": "Geen.",
+    "docUrl": "https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-existing-tenant",
+    "verified": true
+   },
+   {
+    "phase": "Preventie",
+    "level": "Sterk aanbevolen",
+    "name": "Hard match en soft match blokkeren",
+    "configure": "Tenantfuncties BlockCloudObjectTakeoverThroughHardMatchEnabled en BlockSoftMatchEnabled.",
+    "why": "Sluit overname van bestaande cloudobjecten als je die koppeling niet meer nodig hebt.",
+    "product": "Microsoft Graph PowerShell",
+    "where": "PowerShell",
+    "steps": [
+     "Connect-MgGraph -Scopes \"OnPremDirectorySynchronization.ReadWrite.All\"",
+     "$OnPremSync = Get-MgDirectoryOnPremiseSynchronization",
+     "$OnPremSync.Features.BlockCloudObjectTakeoverThroughHardMatchEnabled = $true",
+     "$OnPremSync.Features.BlockSoftMatchEnabled = $true",
+     "Update-MgDirectoryOnPremiseSynchronization -OnPremisesDirectorySynchronizationId $OnPremSync.Id -Features $OnPremSync.Features"
+    ],
+    "recommended": "Beide aan nadat de initiële koppeling klaar is.",
+    "verify": "Get-MgDirectoryOnPremiseSynchronization en de Features controleren.",
+    "license": "Geen aparte licentie genoemd.",
+    "sideEffects": "Geldt voor alle objecten: migraties, herstel en overnemen van bestaande cloudaccounts werken dan niet tot je het tijdelijk uitzet.",
+    "dependsOn": "Overleg met de eigenaar van de synchronisatie.",
+    "docUrl": "https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-existing-tenant",
+    "verified": true
+   },
+   {
+    "phase": "Preventie",
+    "level": "Sterk aanbevolen",
+    "name": "Phishing-resistente MFA voor beheerders",
+    "configure": "Conditional Access met authentication strength.",
+    "why": "Beperkt misbruik van gestolen beheeraccounts.",
+    "product": "Entra Conditional Access",
+    "where": "Microsoft Entra-beheercentrum > Entra ID > Conditional Access > Policies",
+    "steps": [
+     "Laat beheerders eerst een FIDO2-sleutel, passkey of certificaat registreren.",
+     "New policy.",
+     "Users: Include > Directory roles; Exclude: noodaccounts.",
+     "Target resources: All resources.",
+     "Grant: Require authentication strength > Phishing-resistant MFA strength.",
+     "Zet op Report-only, beoordeel, daarna On."
+    ],
+    "recommended": "Minimaal de 14 rollen uit de Microsoft-handleiding.",
+    "verify": "Aanmeldlogboek en policy impact in report-only.",
+    "license": "Conditional Access vereist Entra ID P1.",
+    "sideEffects": "Beheerders zonder geregistreerde methode worden buitengesloten.",
+    "dependsOn": "Geteste noodaccounts.",
+    "docUrl": "https://learn.microsoft.com/entra/identity/conditional-access/policy-admin-phish-resistant-mfa",
+    "verified": true
+   },
+   {
+    "phase": "Preventie",
+    "level": "Aanvullend",
+    "name": "AD-delegaties en synchronisatieserver als Tier 0",
+    "configure": "Beperk wie gesynchroniseerde accounts mag wijzigen en verwijderen.",
+    "why": "Dat recht is het startpunt van de aanval.",
+    "product": "Active Directory",
+    "where": "AD-beheer (delegatie op OU's)",
+    "steps": [
+     "Inventariseer gedelegeerde rechten.",
+     "Verwijder overbodige delegaties.",
+     "Behandel de Entra Connect-server als domeincontroller."
+    ],
+    "recommended": "Least privilege.",
+    "verify": "Periodieke controle van ACL's.",
+    "license": "Geen.",
+    "sideEffects": "Servicedeskprocessen kunnen aanpassing nodig hebben.",
+    "dependsOn": "Geen.",
+    "docUrl": "",
+    "verified": false
+   },
+   {
+    "phase": "Detectie",
+    "level": "Noodzakelijk",
+    "name": "InvalidHardMatch-fouten controleren",
+    "configure": "Sync-foutrapport in Connect Health.",
+    "why": "Microsoft vraagt klanten dit te volgen.",
+    "product": "Entra Connect Health",
+    "where": "https://aka.ms/aadconnecthealth > Sync services > kies de service",
+    "steps": [
+     "Open het foutrapport.",
+     "Zoek InvalidHardMatch.",
+     "Controleer per geval welk AD-object hoort bij het cloudaccount.",
+     "Verwijder nooit zomaar de rol om de fout weg te krijgen; dat is precies wat een aanvaller wil."
+    ],
+    "recommended": "Dagelijks in de eerste weken.",
+    "verify": "Geen onverklaarde fouten.",
+    "license": "Vereist de Connect Health-agent; licentie staat niet op de documentatiepagina, controleer dit.",
+    "sideEffects": "Rapport loopt tot 30 minuten achter.",
+    "dependsOn": "Health-agent geïnstalleerd.",
+    "docUrl": "https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-health-sync",
+    "verified": true
+   },
+   {
+    "phase": "Respons",
+    "level": "Noodzakelijk",
+    "name": "Bij verdachte koppeling",
+    "configure": "Synchronisatie van het object stoppen en beide accounts onderzoeken.",
+    "why": "Voorkomt verdere overname.",
+    "product": "Entra ID, Active Directory",
+    "where": "Volgens het incidentresponsplan",
+    "steps": [
+     "Bewaar audit- en aanmeldlogs.",
+     "Blokkeer het verdachte account en trek sessies in.",
+     "Controleer rollen, MFA-methoden en app-registraties.",
+     "Schakel het Incident Response Team in."
+    ],
+    "recommended": "Niet zelfstandig herstellen.",
+    "verify": "Alle wijzigingen verklaard.",
+    "license": "Geen.",
+    "sideEffects": "Account tijdelijk niet bruikbaar.",
+    "dependsOn": "Geen.",
+    "docUrl": "",
+    "verified": false
+   },
+   {
+    "phase": "Herstel",
+    "level": "Sterk aanbevolen",
+    "name": "Koppeling en rechten herstellen",
+    "configure": "Juiste sourceAnchor, schone rollen en nieuwe authenticatiemethoden.",
+    "why": "Voorkomt achterblijvende toegang.",
+    "product": "Entra ID, AD",
+    "where": "Microsoft Learn: troubleshooting van synchronisatiefouten",
+    "steps": [
+     "Herstel het juiste AD-object.",
+     "Vervang wachtwoord en MFA-methoden.",
+     "Herstel rollen pas na controle."
+    ],
+    "recommended": "Vier-ogencontrole.",
+    "verify": "Nieuwe synchronisatie zonder fouten.",
+    "license": "Geen.",
+    "sideEffects": "Tijdrovend.",
+    "dependsOn": "Geen.",
+    "docUrl": "",
+    "verified": false
+   }
+  ],
+  "role": {
+   "outcome": "Onderzoeken binnen de tenant",
+   "reason": "De blokkade is actief, maar foutmeldingen en oude ontwerpkeuzes (gesynchroniseerde beheerders) blijven je eigen verantwoordelijkheid.",
+   "actions": [
+    "Controleer of de organisatie synchroniseert.",
+    "Lijst gesynchroniseerde accounts met rollen op.",
+    "Controleer InvalidHardMatch-fouten.",
+    "Bekijk of matching geblokkeerd kan worden.",
+    "Controleer delegaties in AD.",
+    "Documenteer risico's en bespreek ze.",
+    "Controleer na wijziging de synchronisatie."
+   ],
+   "ownRole": "Analyseren, adviseren en na goedkeuring configureren.",
+   "escalate": [
+    {
+     "to": "Security Architect",
+     "what": "Scheiding tussen on-premises en cloudbeheer."
+    },
+    {
+     "to": "IT-management",
+     "what": "Aanpassing van beheerprocessen."
+    },
+    {
+     "to": "Incident Response Team",
+     "what": "Onverklaarbare koppelpogingen."
+    }
+   ]
+  },
+  "learning": [
+   {
+    "topic": "Hard match en soft match",
+    "detail": "Hoe Entra ID objecten koppelt. Past bij SC-300-onderwerpen.",
+    "url": "https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-existing-tenant"
+   },
+   {
+    "topic": "Phishing-resistente authenticatie",
+    "detail": "Authentication strengths in Conditional Access.",
+    "url": "https://learn.microsoft.com/entra/identity/conditional-access/policy-admin-phish-resistant-mfa"
+   }
+  ],
+  "docs": [
+   {
+    "url": "https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-existing-tenant",
+    "title": "Hard match blokkeren (Microsoft Learn)"
+   },
+   {
+    "url": "https://learn.microsoft.com/entra/identity/conditional-access/policy-admin-phish-resistant-mfa",
+    "title": "Phishing-resistente MFA voor beheerders"
+   },
+   {
+    "url": "https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-health-sync",
+    "title": "Entra Connect Health voor sync"
+   }
+  ]
+ }
+}
