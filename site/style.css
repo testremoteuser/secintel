@@ -76,4 +76,21 @@ dl{display:grid;grid-template-columns:200px 1fr;gap:10px 20px;margin:8px 0}
 dt{color:var(--muted);font-size:15px}dd{margin:0;overflow-wrap:anywhere}
 code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;overflow-wrap:anywhere}
 .warn{border:1px solid var(--line);border-left:4px solid var(--hoog);background:var(--card);border-radius:8px;padding:12px 16px;margin:16px 0;font-size:15px}
-@media (max-width:600px){main{padding:24px 16px 56px}header{position:static;padding:12px 16px}header nav a{padding:4px 8px;font-size:15px}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}.lead,.card{padding:16px}.lead h2{font-size:23px}section.box{padding:4px 16px 16px}}
+.chain{list-style:none;counter-reset:s;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px}
+.chain li{counter-increment:s;margin:0;background:var(--raised);border-radius:8px;padding:12px;font-size:15px;line-height:1.45;position:relative}
+.chain li::before{content:counter(s);display:block;font-weight:600;color:var(--accent)}
+.chain li+li::after{content:"\2192";position:absolute;left:-18px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.rel{list-style:none;padding:0}
+.rel li{display:flex;flex-direction:column;padding:8px 0;border-top:1px solid var(--line);margin:0}
+.map{display:block;font-size:14px;width:100%;min-width:640px;height:auto}
+.map .edge{fill:none;stroke:var(--accent);stroke-width:1.5;opacity:.08}
+.map .edge.on{opacity:.55}
+.map .node{cursor:pointer}
+.map rect{fill:var(--card);stroke:var(--line)}
+.map .Kritiek rect{stroke:var(--krit);stroke-width:2}.map .Hoog rect{stroke:var(--hoog);stroke-width:2}
+.map .theme rect{fill:var(--raised)}
+.map text{fill:var(--ink)}
+.map .dim{opacity:.3}
+.map .node:focus-visible rect{stroke:var(--accent);stroke-width:3}
+@media print{header,.jump,.filters,section.box:not(.brief),.warn,.article>.meta{display:none!important}body{background:#fff}}
+@media (max-width:600px){.chain{grid-template-columns:1fr}.chain li+li::after{content:"\2193";left:50%;top:-22px;transform:none}main{padding:24px 16px 56px}header{position:static;padding:12px 16px}header nav a{padding:4px 8px;font-size:15px}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}.lead,.card{padding:16px}.lead h2{font-size:23px}section.box{padding:4px 16px 16px}}

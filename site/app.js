@@ -183,6 +183,7 @@ async function articlePage(id) {
   <div class="article">${meta(a)}
   <h1>${esc(a.title)}</h1><nav class="jump" id="jump" aria-label="Op deze pagina"></nav>
   ${box("In het kort", list(sentences(a.summary)))}
+  ${insightBoxes(a)}
   <div class="filters">${btn("read", m.read, "Gelezen")}${btn("fav", m.fav, "Opslaan")}${btn("open", m.action === "open", "Actie vereist")}${btn("done", m.action === "done", "Actie afgerond")}</div>
   ${box("Gegevens", dl([["Publicatiedatum", fmt(a.published)], ["Datum gebeurtenis", /^\d{4}-\d{2}-\d{2}$/.test(a.eventDate) ? fmt(a.eventDate) : esc(a.eventDate || "onbekend")], ["Laatste update", fmt(a.updated)], ["Bron", link(a.sources[0].url, a.sources[0].name)],
     ["Status wetgeving", a.legalStatus && a.legalStatus !== "niet van toepassing" ? esc(a.legalStatus) : ""], ["Waarom deze prioriteit", esc(a.priorityReason)],
@@ -196,8 +197,10 @@ async function articlePage(id) {
     + (full.updates?.length ? `<h3>Updates</h3><ul>${full.updates.map(u => `<li>${fmt(u.date)}: ${esc(u.note)}</li>`).join("")}</ul>` : ""))}</div>`;
 }
 
-const SHORT = { "Leg het uit alsof ik 5 jaar oud ben": "Simpel uitgelegd", "Wat is er precies gebeurd?": "Wat gebeurde", "Praktijkvoorbeeld": "Praktijk", "Technische analyse": "Techniek", "Welke maatregelen kan ik treffen?": "Maatregelen", "Wat moet ik hiermee vanuit mijn functie?": "Jouw actie", "Mijn notities": "Notities" };
+const SHORT = { "Leg het uit alsof ik 5 jaar oud ben": "Simpel uitgelegd", "Wat is er precies gebeurd?": "Wat gebeurde", "Praktijkvoorbeeld": "Praktijk", "Technische analyse": "Techniek", "Welke maatregelen kan ik treffen?": "Maatregelen", "Wat moet ik hiermee vanuit mijn functie?": "Jouw actie", "Mijn notities": "Notities", "Uitleg voor management": "Voor management" };
 function bindArticle(id) {
+  const art = articles.find(x => x.id === id);
+  if (art) bindInsights(art);
   document.querySelectorAll(".article section.box").forEach(sec => {
     const title = sec.querySelector("h2").textContent;
     const b = document.createElement("button");
@@ -266,6 +269,7 @@ async function route(keepScroll) {
       shown = 30; results(p);
     });
   } else if (page === "a") { app.innerHTML = await articlePage(id || ""); bindArticle(id); }
+  else if (page === "verbanden") { app.innerHTML = connectionsPage(); bindConnections(); }
   else if (page === "opvolging") { app.innerHTML = followUp(); bindFollowUp(); }
   else if (page === "bronnen") app.innerHTML = sourcesPage();
   else { app.innerHTML = dashboard(); bindTopics(); fillLead(); }
