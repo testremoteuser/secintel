@@ -27,11 +27,24 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      - name: Vertaalmodel uit de cache halen
+        if: github.event_name != 'push'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: opus-mt-en-nl-v1
+      - name: Vertaalsoftware installeren
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "transformers>=4.44,<5" sentencepiece sacremoses
       - name: Nieuws verzamelen en verwerken
         if: github.event_name != 'push'
         continue-on-error: true
         id: collect
         env:
+          TRANSLATE: ${{ vars.TRANSLATE || '1' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MAX_ANALYSES: ${{ vars.MAX_ANALYSES || '3' }}
           ENABLE_SEARCH: ${{ vars.ENABLE_SEARCH || '1' }}
