@@ -1,0 +1,56 @@
+name: Dagelijkse security-update
+on:
+  schedule:
+    - cron: "0 6 * * *"
+      timezone: "Europe/Amsterdam"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["site/**", "pipeline/**", ".github/workflows/**"]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Nieuws verzamelen en verwerken
+        if: github.event_name != 'push'
+        continue-on-error: true
+        id: collect
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MAX_ANALYSES: ${{ vars.MAX_ANALYSES || '3' }}
+          ENABLE_SEARCH: ${{ vars.ENABLE_SEARCH || '1' }}
+        run: python pipeline/run.py
+      - name: Gegevens bewaren
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          git diff --cached --quiet || git commit -m "Dagelijkse update"
+          git pull --rebase
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Markeer mislukte verzameling
+        if: steps.collect.outcome == 'failure'
+        run: exit 1
