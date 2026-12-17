@@ -24,43 +24,64 @@ const json = async p => { const r = await fetch(p, { cache: "no-cache" }); if (!
 const byImportance = (a, b) => ORDER[a.priority] - ORDER[b.priority] || b.relevance.score - a.relevance.score || b.updated.localeCompare(a.updated);
 const byDate = (a, b) => b.updated.localeCompare(a.updated);
 
+// Elk bericht hoort in precies één onderwerp; de volgorde bepaalt welk.
+const GROUPS = [
+  ["wet", "Wet- en regelgeving", ["wet-nl", "wet-eu"]],
+  ["microsoft", "Microsoft Security", ["microsoft", "entra", "defender", "purview", "azure"]],
+  ["aanvallen", "Aanvallen en datalekken", ["aanvallen", "datalekken"]],
+  ["kwetsbaar", "Kwetsbaarheden", ["kwetsbaarheden"]],
+  ["techniek", "Nieuwe technieken", ["technieken"]],
+  ["overig", "Overig", []],
+];
+const groupOf = a => GROUPS.find(g => g[2].some(c => a.categories.includes(c))) || GROUPS.at(-1);
+const label = a => { const g = groupOf(a); return `<span class="tag g-${g[0]}">${g[1]}</span>`; };
 const meta = a => {
   const m = my(a.id);
-  return `<div class="meta"><span class="p ${esc(a.priority)}">${esc(a.priority)}</span><span>Relevantie ${a.relevance.score}/5</span>${actionOpen(a) ? "<span>Actie vereist</span>" : ""}${m.action === "done" ? "<span>Actie afgerond</span>" : ""}${m.fav ? "<span>Opgeslagen</span>" : ""}<span>${esc(a.sources[0].name)}${a.sources.length > 1 ? ` +${a.sources.length - 1}` : ""}</span><span>${fmt(a.published)}</span><span>${a.categories.slice(0, 2).map(c => esc(CATS[c] || c)).join(", ") || "Overig"}</span></div>`;
+  return `<div class="meta">${label(a)}<span class="p ${esc(a.priority)}">${esc(a.priority)}</span>${m.action === "done" ? "<span>Actie afgerond</span>" : actionOpen(a) ? "<span>Actie vereist</span>" : ""}${m.fav ? "<span>Opgeslagen</span>" : ""}</div>`;
 };
-const card = a => `<article class="card${my(a.id).read ? " read" : ""}">${meta(a)}<a class="t" href="#/a/${esc(a.id)}">${esc(a.title)}</a><p>${esc(a.summary)}</p></article>`;
+const foot = a => `<div class="foot">${esc(a.sources[0].name)}${a.sources.length > 1 ? ` en ${a.sources.length - 1} andere` : ""} · ${fmt(a.published)} · relevantie ${a.relevance.score}/5</div>`;
+const card = a => `<article class="card g-${groupOf(a)[0]}${my(a.id).read ? " read" : ""}">${meta(a)}<a class="t" href="#/a/${esc(a.id)}">${esc(a.title)}</a><p>${esc(a.summary)}</p>${foot(a)}</article>`;
 const grid = (items, empty = "Niets gevonden.") => items.length ? `<div class="list">${items.map(card).join("")}</div>` : `<p class="muted">${empty}</p>`;
 
-let leadId = null;
+let leadId = null, tab = "alles";
+const TABS = [["alles", "Alles", () => true], ["actie", "Actie vereist", actionOpen],
+  ...GROUPS.map(g => [g[0], g[1], a => groupOf(a) === g]),
+  ["nleu", "Nederland en Europa", a => a.region !== "INT" || a.categories.some(c => c.startsWith("wet-"))]];
+
+function topics() {
+  const open = GROUPS.map(g => [g, articles.filter(a => groupOf(a) === g).sort(byDate)]).filter(x => x[1].length);
+  const chosen = TABS.find(t => t[0] === tab);
+  const body = tab === "alles"
+    ? open.map(([g, list]) => `<h3 class="group g-${g[0]}">${g[1]} <span>${list.length}</span></h3>${grid(list.slice(0, 4))}${list.length > 4 ? `<p class="more"><button data-tab="${g[0]}">Toon alle ${list.length}</button></p>` : ""}`).join("")
+    : grid(articles.filter(chosen[2]).sort(byImportance).slice(0, 50), "Geen berichten in dit onderwerp.");
+  return `<div class="chips" role="group" aria-label="Onderwerp">${TABS.map(([k, name, fn]) => [k, name, articles.filter(fn).length]).filter(t => t[2] || t[0] === tab).map(([k, name, n]) => `<button data-tab="${k}" aria-pressed="${k === tab}">${name} <span>${n}</span></button>`).join("")}</div>${body}`;
+}
+function bindTopics() {
+  document.querySelectorAll("[data-tab]").forEach(b => b.addEventListener("click", () => {
+    tab = b.dataset.tab;
+    $("#topics").innerHTML = topics();
+    bindTopics();
+  }));
+}
+
 function dashboard() {
   const last = status.lastSuccess, ref = last ? new Date(last) - 864e5 : 0;
   const fresh = last ? articles.filter(a => new Date(a.firstSeen) > ref && a.analysisType !== "handmatig") : [];
-  const actions = articles.filter(actionOpen).sort(byImportance);
   const stale = !last || Date.now() - new Date(last) > 30 * 36e5;
-  const top = [...articles].filter(a => Date.now() - new Date(a.updated) < 14 * 864e5).sort(byImportance).slice(0, 5);
-  const [lead, ...rest] = top;
+  const [lead, ...rest] = [...articles].filter(a => Date.now() - new Date(a.updated) < 14 * 864e5).sort(byImportance).slice(0, 3);
   leadId = lead?.id || null;
-  const shownIds = new Set(top.map(a => a.id));
-  const sec = (title, filter, q) => `<h2>${title}</h2>${grid(articles.filter(a => !shownIds.has(a.id) && filter(a)).sort(byDate).slice(0, 4), "Geen andere berichten dan hierboven.")}<p class="more"><a href="#/feed?${q}">Alles in ${title}</a></p>`;
-  const has = (...c) => a => c.some(x => a.categories.includes(x));
   const feeds = (status.ok || 0) + (status.failed || 0);
-  return `<h1>${new Intl.DateTimeFormat("nl-NL", { timeZone: "Europe/Amsterdam", weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(new Date())}</h1>
+  return `<p class="date">${new Intl.DateTimeFormat("nl-NL", { timeZone: "Europe/Amsterdam", weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(new Date())}</p>
+  <h1>Vandaag eerst lezen</h1>
   <p class="log"><span>${last ? `Gecontroleerd <b>${fmt(last, true)}</b>` : "<b>Nog niet automatisch gecontroleerd</b>"}</span>
     <a href="#/bronnen">${feeds ? `<b>${status.ok || 0}</b> van ${feeds} feeds bereikbaar` : "Bronstatus volgt na de eerste update"}</a>
     <span><b>${fresh.length}</b> nieuw</span>
     <a href="#/feed?prio=Kritiek"><b>${articles.filter(a => a.priority === "Kritiek").length}</b> kritiek</a>
-    <a href="#/feed?actie=1"><b>${actions.length}</b> met actie</a></p>
-  ${stale ? `<div class="warn">${last ? "De gegevens zijn ouder dan 30 uur. Controleer de workflow in GitHub." : "Je ziet alleen de handmatig geschreven startartikelen (stand 17 december 2026). Na de eerste automatische update verschijnt hier actueel nieuws."}</div>` : ""}
-  <div class="today"><div>
-    ${lead ? `<section class="lead">${meta(lead)}<h2><a href="#/a/${esc(lead.id)}">${esc(lead.title)}</a></h2><p>${esc(lead.summary)}</p><div id="lead-actions"></div></section>` : '<p class="muted">Geen berichten van de laatste 14 dagen.</p>'}
-    ${rest.length ? grid(rest) : ""}
-  </div><aside><h2>Actie vereist</h2>${actions.length ? `<ul class="todo">${actions.slice(0, 8).map(a => `<li><span class="meta"><span class="p ${esc(a.priority)}">${esc(a.priority)}</span></span><a href="#/a/${esc(a.id)}">${esc(a.title)}</a></li>`).join("")}</ul><p class="more"><a href="#/feed?actie=1">Alle actiepunten</a></p>` : '<p class="muted">Geen openstaande acties.</p>'}</aside></div>
-  ${sec("Nederland & Europa", a => a.region !== "INT" || has("wet-nl", "wet-eu")(a), "regio=eu")}
-  ${sec("Cyberaanvallen & datalekken", has("aanvallen", "datalekken"), "cat=aanvallen")}
-  ${sec("Kwetsbaarheden", has("kwetsbaarheden"), "cat=kwetsbaarheden")}
-  ${sec("Microsoft Security", has("microsoft"), "cat=microsoft")}
-  ${sec("Nieuwe securitytechnieken", has("technieken"), "cat=technieken")}
-  ${sec("Wet- en regelgeving", has("wet-nl", "wet-eu"), "cat=wet-nl")}`;
+    <a href="#/feed?actie=1"><b>${articles.filter(actionOpen).length}</b> met actie</a></p>
+  ${stale ? `<div class="warn">${last ? "De gegevens zijn ouder dan 30 uur. Controleer de workflow in GitHub." : "Er is nog geen nieuws verzameld: je ziet alleen de startartikelen. Start in GitHub: Actions, Dagelijkse security-update, Run workflow."}</div>` : ""}
+  ${lead ? `<section class="lead g-${groupOf(lead)[0]}">${meta(lead)}<h2><a href="#/a/${esc(lead.id)}">${esc(lead.title)}</a></h2><p>${esc(lead.summary)}</p><div id="lead-actions"></div>${foot(lead)}</section>` : '<p class="muted">Geen berichten van de laatste 14 dagen.</p>'}
+  ${rest.length ? `<div class="pair">${rest.map(card).join("")}</div>` : ""}
+  <h2>Per onderwerp</h2><div id="topics">${topics()}</div>`;
 }
 
 // Eerste stappen uit het actieplan van het belangrijkste bericht.
@@ -79,7 +100,7 @@ let shown = 30, archiveLoaded = false;
 function feed(params) {
   const opt = (v, t, cur) => `<option value="${v}"${v === cur ? " selected" : ""}>${t}</option>`;
   const f = k => params.get(k) || "";
-  return `<h1>Nieuws</h1><form class="filters" id="filters">
+  return `<h1>Nieuws</h1><nav class="chips" aria-label="Onderwerp"><a href="#/feed"${f("groep") ? "" : ' class="on"'}>Alles</a>${GROUPS.map(g => `<a href="#/feed?groep=${g[0]}"${f("groep") === g[0] ? ' class="on"' : ""}>${g[1]}</a>`).join("")}</nav><form class="filters" id="filters"><input type="hidden" name="groep" value="${esc(f("groep"))}">
   <input type="search" name="q" placeholder="Zoek in titel, samenvatting, CVE of bron" value="${esc(f("q"))}">
   <select name="cat" aria-label="Categorie">${opt("", "Alle categorieën", f("cat"))}${Object.entries(CATS).map(([k, v]) => opt(k, v, f("cat"))).join("")}</select>
   <select name="prio" aria-label="Prioriteit">${opt("", "Alle prioriteiten", f("prio"))}${Object.keys(ORDER).map(k => opt(k, k, f("prio"))).join("")}</select>
@@ -98,6 +119,7 @@ function results(params) {
     const day = a.published.slice(0, 10);
     return words.every(w => hay.includes(w))
       && (!f("cat") || a.categories.includes(f("cat")))
+      && (!f("groep") || groupOf(a)[0] === f("groep"))
       && (f("regio") !== "eu" || a.region !== "INT" || a.categories.some(c => c.startsWith("wet-")))
       && (!f("prio") || a.priority === f("prio"))
       && (!f("rel") || a.relevance.score >= +f("rel"))
@@ -124,6 +146,7 @@ async function loadArchive() {
 const list = (items, ordered) => items?.length ? `<${ordered ? "ol" : "ul"}>${items.map(i => `<li>${esc(i)}</li>`).join("")}</${ordered ? "ol" : "ul"}>` : '<p class="muted">Niet bekend.</p>';
 const dl = pairs => `<dl>${pairs.filter(p => p[1]).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>`;
 const box = (title, body, cls = "") => `<section class="box ${cls}"><h2>${title}</h2>${body}</section>`;
+const sentences = t => String(t || "").split(/(?<=[.!?])\s+(?=[A-Z0-9])/).filter(Boolean);
 
 function analysisHtml(x) {
   const h = x.happened, t = x.technical;
@@ -157,22 +180,31 @@ async function articlePage(id) {
   const yes = v => v ? "ja" : "nee";
   const origin = { handmatig: "Deze analyse is door Claude geschreven bij het bouwen van het platform, op basis van de bronnen onderaan. Controleer configuratiestappen vóór gebruik.", ai: "Deze analyse is automatisch door AI gemaakt en niet door een mens gecontroleerd. Verifieer configuratiestappen met de documentatie.", automatisch: "Alleen automatisch verzameld en gecategoriseerd. Voor dit bericht is nog geen uitgebreide analyse gemaakt." };
   return `<p><a href="#/feed">Terug naar nieuws</a></p>
-  <div class="meta"><span class="p ${esc(a.priority)}">${esc(a.priority)}</span><span>Relevantie ${r.score}/5</span><span>${a.categories.map(c => esc(CATS[c] || c)).join(", ")}</span></div>
-  <h1>${esc(a.title)}</h1><p>${esc(a.summary)}</p>
+  <div class="article">${meta(a)}
+  <h1>${esc(a.title)}</h1><nav class="jump" id="jump" aria-label="Op deze pagina"></nav>
+  ${box("In het kort", list(sentences(a.summary)))}
   <div class="filters">${btn("read", m.read, "Gelezen")}${btn("fav", m.fav, "Opslaan")}${btn("open", m.action === "open", "Actie vereist")}${btn("done", m.action === "done", "Actie afgerond")}</div>
-  ${dl([["Publicatiedatum", fmt(a.published)], ["Datum gebeurtenis", /^\d{4}-\d{2}-\d{2}$/.test(a.eventDate) ? fmt(a.eventDate) : esc(a.eventDate || "onbekend")], ["Laatste update", fmt(a.updated)], ["Bron", link(a.sources[0].url, a.sources[0].name)],
+  ${box("Gegevens", dl([["Publicatiedatum", fmt(a.published)], ["Datum gebeurtenis", /^\d{4}-\d{2}-\d{2}$/.test(a.eventDate) ? fmt(a.eventDate) : esc(a.eventDate || "onbekend")], ["Laatste update", fmt(a.updated)], ["Bron", link(a.sources[0].url, a.sources[0].name)],
     ["Status wetgeving", a.legalStatus && a.legalStatus !== "niet van toepassing" ? esc(a.legalStatus) : ""], ["Waarom deze prioriteit", esc(a.priorityReason)],
     ["Ernst (CVSS)", a.severity?.cvss ? `${esc(a.severity.cvss)} (${esc(a.severity.source)})` : "onbekend"],
     ["Kans op misbruik", [a.likelihood?.kev ? "staat in CISA KEV" : "", a.likelihood?.exploitedReported ? "misbruik gemeld" : "", a.likelihood?.epss != null ? `EPSS ${(a.likelihood.epss * 100).toFixed(1)}%` : ""].filter(Boolean).join(", ") || "geen misbruik gemeld in de bronnen"],
-    ["Impact", esc(a.impact)], ["Relevantie", `${esc(r.reason)}<br><span class="muted">Microsoft: ${yes(r.microsoft)} · NL: ${yes(r.nl)} · EU: ${yes(r.eu)} · Overheid: ${yes(r.government)}</span>`]])}
+    ["Impact", esc(a.impact)], ["Relevantie", `${esc(r.reason)}<br><span class="muted">Microsoft: ${yes(r.microsoft)} · NL: ${yes(r.nl)} · EU: ${yes(r.eu)} · Overheid: ${yes(r.government)}</span>`], ["Categorieën", a.categories.map(c => esc(CATS[c] || c)).join(", ")]]))}
   <div class="warn">${origin[a.analysisType] || ""}</div>
   ${full.analysis ? analysisHtml(full.analysis) : ""}
   ${box("Mijn notities", `<textarea id="note" aria-label="Notities" placeholder="Geen klant- of tenantgevoelige gegevens">${esc(m.note)}</textarea><span class="muted">Wordt bewaard in deze browser.</span>`)}
   ${box("Bronnen", `<ul>${a.sources.map((s, i) => `<li>${link(s.url, s.title)}<br><span class="muted">${esc(s.name)} · ${fmt(s.published)} · ${s.primary ? "primaire" : "secundaire"} bron · betrouwbaarheid ${esc(s.reliability)}/5${i === 0 ? " · basis van dit bericht" : ""}</span></li>`).join("")}${(full.analysis?.docs || []).map(d => `<li>${link(d.url, d.title)}<br><span class="muted">Technische documentatie</span></li>`).join("")}</ul>`
-    + (full.updates?.length ? `<h3>Updates</h3><ul>${full.updates.map(u => `<li>${fmt(u.date)}: ${esc(u.note)}</li>`).join("")}</ul>` : ""))}`;
+    + (full.updates?.length ? `<h3>Updates</h3><ul>${full.updates.map(u => `<li>${fmt(u.date)}: ${esc(u.note)}</li>`).join("")}</ul>` : ""))}</div>`;
 }
 
+const SHORT = { "Leg het uit alsof ik 5 jaar oud ben": "Simpel uitgelegd", "Wat is er precies gebeurd?": "Wat gebeurde", "Praktijkvoorbeeld": "Praktijk", "Technische analyse": "Techniek", "Welke maatregelen kan ik treffen?": "Maatregelen", "Wat moet ik hiermee vanuit mijn functie?": "Jouw actie", "Mijn notities": "Notities" };
 function bindArticle(id) {
+  document.querySelectorAll(".article section.box").forEach(sec => {
+    const title = sec.querySelector("h2").textContent;
+    const b = document.createElement("button");
+    b.textContent = SHORT[title] || title;
+    b.addEventListener("click", () => sec.scrollIntoView({ block: "start" }));
+    $("#jump")?.append(b);
+  });
   document.querySelectorAll("[data-toggle]").forEach(b => b.addEventListener("click", () => {
     const k = b.dataset.toggle, m = my(id);
     if (k === "read" || k === "fav") setMine(id, { [k]: !m[k] });
@@ -221,7 +253,7 @@ function sourcesPage() {
 async function route(keepScroll) {
   const [path, query] = location.hash.replace(/^#\/?/, "").split("?");
   const params = new URLSearchParams(query), [page, id] = path.split("/");
-  document.querySelectorAll("nav a").forEach(n => n.classList.toggle("on", n.dataset.nav === page));
+  document.querySelectorAll("header nav a").forEach(n => n.classList.toggle("on", n.dataset.nav === page));
   const y = scrollY;
   if (page === "feed") {
     app.innerHTML = feed(params);
@@ -236,7 +268,7 @@ async function route(keepScroll) {
   } else if (page === "a") { app.innerHTML = await articlePage(id || ""); bindArticle(id); }
   else if (page === "opvolging") { app.innerHTML = followUp(); bindFollowUp(); }
   else if (page === "bronnen") app.innerHTML = sourcesPage();
-  else { app.innerHTML = dashboard(); fillLead(); }
+  else { app.innerHTML = dashboard(); bindTopics(); fillLead(); }
   if (!storageOk) app.insertAdjacentHTML("afterbegin", '<div class="warn">Deze browser blokkeert opslag: je opvolging wordt niet bewaard.</div>');
   scrollTo(0, keepScroll === true ? y : 0);
 }
