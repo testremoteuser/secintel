@@ -8,7 +8,7 @@
  ],
  "region": "INT",
  "published": "2026-12-17T12:00:00Z",
- "updated": "2026-12-17T13:39:02Z",
+ "updated": "2026-12-18T09:12:30Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -47,6 +47,33 @@
    "primary": true,
    "type": "CERT",
    "reliability": 5
+  },
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589",
+   "title": "NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM",
+   "published": "2026-12-18T08:08:29Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+   "published": "2026-12-18T09:12:30Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  },
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "published": "2026-12-18T08:56:08Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
   }
  ],
  "cves": [
@@ -54,15 +81,30 @@
   "CVE-2026-133146",
   "CVE-2026-154269"
  ],
- "severity": {},
+ "severity": {
+  "cvss": 9.5,
+  "source": "NVD"
+ },
  "likelihood": {
   "kev": true,
   "epss": 0.01145,
   "exploitedReported": true
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
+ "priority": "Hoog",
+ "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: actief misbruik.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ },
+ "hasAnalysis": false,
+ "analysis": null,
  "updates": [
   {
    "date": "2026-12-17T12:00:00Z",
@@ -75,17 +117,18 @@
   {
    "date": "2026-12-17T13:39:02Z",
    "note": "Aanvullende berichtgeving: NCSC-NL nieuws"
+  },
+  {
+   "date": "2026-12-18T08:08:29Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL beveiligingsadviezen"
+  },
+  {
+   "date": "2026-12-18T09:12:30Z",
+   "note": "Aanvullende berichtgeving: SecurityWeek"
+  },
+  {
+   "date": "2026-12-18T08:56:08Z",
+   "note": "Aanvullende berichtgeving: The Hacker News"
   }
- ],
- "priority": "Hoog",
- "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
- "actionRequired": false,
- "relevance": {
-  "score": 2,
-  "reason": "Geraakt: actief misbruik.",
-  "microsoft": false,
-  "nl": false,
-  "eu": false,
-  "government": false
- }
+ ]
 }

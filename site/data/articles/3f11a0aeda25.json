@@ -1,0 +1,52 @@
+{
+ "id": "3f11a0aeda25",
+ "title": "CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability",
+ "summary": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft",
+  "entra"
+ ],
+ "region": "INT",
+ "published": "2026-12-17T16:00:00Z",
+ "updated": "2026-12-17T16:00:00Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft Security Update Guide",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489",
+   "title": "CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability",
+   "published": "2026-12-17T16:00:00Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [
+  "CVE-2026-109489"
+ ],
+ "severity": {
+  "cvss": 8.1,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

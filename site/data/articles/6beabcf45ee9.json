@@ -71,8 +71,20 @@
   "exploitedReported": false
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ },
+ "hasAnalysis": false,
+ "analysis": null,
  "updates": [
   {
    "date": "2026-12-17T12:30:48Z",
@@ -94,16 +106,5 @@
    "date": "2026-12-17T12:31:14Z",
    "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
   }
- ],
- "priority": "Laag",
- "priorityReason": "Geen directe actie herkend. (automatische regel)",
- "actionRequired": false,
- "relevance": {
-  "score": 2,
-  "reason": "Geraakt: Europa.",
-  "microsoft": false,
-  "nl": false,
-  "eu": true,
-  "government": false
- }
+ ]
 }

@@ -1,0 +1,57 @@
+{
+ "id": "42b3f02fb819",
+ "title": "[UPDATE] [hoch] Internet Systems Consortium BIND: Mehrere Schwachstellen",
+ "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Internet Systems Consortium BIND ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren, vertrauliche Informationen offenzulegen oder einen Denial-of-Service-Zustand auszulösen.",
+ "categories": [],
+ "region": "EU",
+ "published": "2026-12-18T09:04:24Z",
+ "updated": "2026-12-18T09:06:43Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2484",
+   "title": "[UPDATE] [hoch] Internet Systems Consortium BIND: Mehrere Schwachstellen",
+   "published": "2026-12-18T09:04:24Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3420",
+   "title": "[UPDATE] [mittel] Internet Systems Consortium BIND: Mehrere Schwachstellen",
+   "published": "2026-12-18T09:06:43Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [
+  {
+   "date": "2026-12-18T09:06:43Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  }
+ ],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

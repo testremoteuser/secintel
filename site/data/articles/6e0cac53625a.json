@@ -1,0 +1,46 @@
+{
+ "id": "6e0cac53625a",
+ "title": "Drupal waarschuwt voor actief misbruik van kritiek beveiligingslek",
+ "summary": "De makers van het contentmanagementsysteem (CMS) Drupal waarschuwen dat aanvallers actief misbruik van een kritieke ...",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-18T10:01:26Z",
+ "updated": "2026-12-18T10:01:26Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966489/Drupal+waarschuwt+voor+actief+misbruik+van+kritiek+beveiligingslek?channel=rss",
+   "title": "Drupal waarschuwt voor actief misbruik van kritiek beveiligingslek",
+   "published": "2026-12-18T10:01:26Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Nederland, actief misbruik.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "id": "039f4c6032dd",
+ "title": "NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
+ "summary": "VMware heeft meerdere kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter. Van de twaalf kwetsbaarheden in de reeks CVE-2026-149556 tot en met CVE-2026-149567 geeft Broadcom er drie de hoogste CVSS 3.1-basisscore van 9.3. Bij elk van deze drie kan een aanvaller met lokale beheerdersrechten in een…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-18T09:03:47Z",
+ "updated": "2026-12-18T10:34:34Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590",
+   "title": "NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
+   "published": "2026-12-18T09:03:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "NCSC-NL nieuws",
+   "url": "https://www.ncsc.nl/nieuws/kwetsbaarheden-in-vmware-workstation-fusion-en-vcenter",
+   "title": "Kwetsbaarheden in VMware Workstation, Fusion en vCenter",
+   "published": "2026-12-18T10:34:34Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-149556",
+  "CVE-2026-149557",
+  "CVE-2026-149558",
+  "CVE-2026-149567"
+ ],
+ "severity": {
+  "cvss": 9.3,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [
+  {
+   "date": "2026-12-18T10:34:34Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL nieuws"
+  }
+ ],
+ "priority": "Hoog",
+ "priorityReason": "CVSS 9.3 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

@@ -5,7 +5,7 @@
  "categories": [],
  "region": "EU",
  "published": "2026-12-17T10:05:46Z",
- "updated": "2026-12-17T12:31:36Z",
+ "updated": "2026-12-18T09:04:50Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -53,6 +53,15 @@
    "primary": true,
    "type": "CERT",
    "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2707",
+   "title": "[UPDATE] [mittel] OpenVPN: Mehrere Schwachstellen ermöglichen Umgehen von Sicherheitsvorkehrungen",
+   "published": "2026-12-18T09:04:50Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
   }
  ],
  "cves": [],
@@ -62,8 +71,20 @@
   "exploitedReported": false
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ },
+ "hasAnalysis": false,
+ "analysis": null,
  "updates": [
   {
    "date": "2026-12-17T12:10:47Z",
@@ -80,17 +101,10 @@
   {
    "date": "2026-12-17T12:31:36Z",
    "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-18T09:04:50Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
   }
- ],
- "priority": "Laag",
- "priorityReason": "Geen directe actie herkend. (automatische regel)",
- "actionRequired": false,
- "relevance": {
-  "score": 2,
-  "reason": "Geraakt: Europa.",
-  "microsoft": false,
-  "nl": false,
-  "eu": true,
-  "government": false
- }
+ ]
 }

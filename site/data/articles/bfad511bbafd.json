@@ -1,0 +1,45 @@
+{
+ "id": "bfad511bbafd",
+ "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+ "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "INT",
+ "published": "2026-12-18T00:00:00Z",
+ "updated": "2026-12-18T00:00:00Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "The Record",
+   "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+   "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+   "published": "2026-12-18T00:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

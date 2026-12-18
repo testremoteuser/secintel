@@ -1,0 +1,46 @@
+{
+ "id": "370d820c1838",
+ "title": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon",
+ "summary": "Earlier this year, we announced the upcoming change to Basic authentication for SMTP AUTH in Exchange Online: Updated Exchange Online SMTP AUTH Basic Authentication Deprecation Timeline . We are sharing this reminder to help customers prepare before enforcement begins. The change will begin rolling out toward the end…",
+ "categories": [
+  "aanvallen",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T20:56:26Z",
+ "updated": "2026-12-16T20:56:26Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Exchange Team Blog",
+   "url": "https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078",
+   "title": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon",
+   "published": "2026-12-16T20:56:26Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

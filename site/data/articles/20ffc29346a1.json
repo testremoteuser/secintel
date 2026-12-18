@@ -1,0 +1,45 @@
+{
+ "id": "20ffc29346a1",
+ "title": "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
+ "summary": "Node.js Foundation heeft een kwetsbaarheid verholpen in Node.js versies 26.x en 27.x. De kwetsbaarheid betreft een use-after-free in de JSON parser van de V8 JavaScript-engine. Een niet-geauthenticeerde aanvaller kan de kwetsbaarheid op afstand misbruiken door speciaal geprepareerde, ongeldig gevormde JSON-data aan…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-18T10:36:59Z",
+ "updated": "2026-12-18T10:36:59Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0592",
+   "title": "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
+   "published": "2026-12-18T10:36:59Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

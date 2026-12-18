@@ -40,9 +40,7 @@
   "exploitedReported": false
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [],
  "priority": "Gemiddeld",
  "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
  "actionRequired": false,
@@ -53,5 +51,8 @@
   "nl": true,
   "eu": true,
   "government": false
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": []
 }

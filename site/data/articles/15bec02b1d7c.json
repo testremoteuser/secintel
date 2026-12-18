@@ -8,7 +8,7 @@
  ],
  "region": "EU",
  "published": "2026-12-17T10:05:46Z",
- "updated": "2026-12-17T13:15:47Z",
+ "updated": "2026-12-18T09:10:48Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -1082,6 +1082,78 @@
    "primary": true,
    "type": "CERT",
    "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2365",
+   "title": "[UPDATE] [mittel] Red Hat OpenShift (OpenStack Services): Mehrere Schwachstellen ermöglichen Offenlegung von Informationen",
+   "published": "2026-12-18T09:04:18Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2453",
+   "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (acl): Mehrere Schwachstellen ermöglichen Privilegieneskalation und Manipulation von Dateien",
+   "published": "2026-12-18T09:04:23Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3419",
+   "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (corosync, libevent, libsoup): Mehrere Schwachstellen",
+   "published": "2026-12-18T09:06:43Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4532",
+   "title": "[UPDATE] [hoch] Red Hat Ansible Automation Platform (GitPython): Mehrere Schwachstellen",
+   "published": "2026-12-18T09:09:14Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4817",
+   "title": "[UPDATE] [hoch] Red Hat Satellite (python3.12, openvox-agent: ruby): Mehrere Schwachstellen",
+   "published": "2026-12-18T09:09:40Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5203",
+   "title": "[UPDATE] [hoch] Microsoft Windows (Server) und Internet Information Services: Mehrere Schwachstellen",
+   "published": "2026-12-18T09:10:26Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5208",
+   "title": "[UPDATE] [hoch] Red Hat Satellite (websocket-driver, mosquitto, ansible-core, djangorestframework): Mehrere Schwachstellen",
+   "published": "2026-12-18T09:10:27Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5332",
+   "title": "[UPDATE] [hoch] IBM WebSphere Application Server Liberty: Mehrere Schwachstellen",
+   "published": "2026-12-18T09:10:48Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
   }
  ],
  "cves": [],
@@ -1091,8 +1163,20 @@
   "exploitedReported": false
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, Europa.",
+  "microsoft": true,
+  "nl": false,
+  "eu": true,
+  "government": false
+ },
+ "hasAnalysis": false,
+ "analysis": null,
  "updates": [
   {
    "date": "2026-12-17T10:20:46Z",
@@ -1565,17 +1649,38 @@
   {
    "date": "2026-12-17T13:15:47Z",
    "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-18T09:04:18Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-18T09:04:23Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-18T09:06:43Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-18T09:09:14Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-18T09:09:40Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-18T09:10:26Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-18T09:10:27Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-18T09:10:48Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
   }
- ],
- "priority": "Hoog",
- "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
- "actionRequired": true,
- "relevance": {
-  "score": 4,
-  "reason": "Geraakt: Microsoft-ecosysteem, Europa.",
-  "microsoft": true,
-  "nl": false,
-  "eu": true,
-  "government": false
- }
+ ]
 }

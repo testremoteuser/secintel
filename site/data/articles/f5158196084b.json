@@ -51,18 +51,7 @@
   "exploitedReported": true
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [
-  {
-   "date": "2026-12-15T12:00:00Z",
-   "note": "Aanvullende berichtgeving: CISA advisories"
-  },
-  {
-   "date": "2026-12-16T05:46:48Z",
-   "note": "Aanvullende berichtgeving: The Hacker News"
-  }
- ],
  "priority": "Kritiek",
  "priorityReason": "Actief misbruik van veelgebruikte bedrijfssoftware. (automatische regel)",
  "actionRequired": true,
@@ -73,5 +62,17 @@
   "nl": false,
   "eu": false,
   "government": false
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": [
+  {
+   "date": "2026-12-15T12:00:00Z",
+   "note": "Aanvullende berichtgeving: CISA advisories"
+  },
+  {
+   "date": "2026-12-16T05:46:48Z",
+   "note": "Aanvullende berichtgeving: The Hacker News"
+  }
+ ]
 }

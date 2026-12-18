@@ -1,0 +1,52 @@
+{
+ "id": "2ae5c33204ca",
+ "title": "CVE-2026-125148 Microsoft Purview Elevation of Privilege Vulnerability",
+ "summary": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft",
+  "purview"
+ ],
+ "region": "INT",
+ "published": "2026-12-17T16:00:00Z",
+ "updated": "2026-12-17T16:00:00Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft Security Update Guide",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
+   "title": "CVE-2026-125148 Microsoft Purview Elevation of Privilege Vulnerability",
+   "published": "2026-12-17T16:00:00Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [
+  "CVE-2026-125148"
+ ],
+ "severity": {
+  "cvss": 9.8,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "CVSS 9.8 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

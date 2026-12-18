@@ -1,0 +1,43 @@
+{
+ "id": "108a1a2f5129",
+ "title": "Three controls to consider for third-party vendor risk",
+ "summary": "In this Help Net Security video, Phil Greenwood, founder of CodeIntero, looks at three incidents and what they show about third-party vendor risk. Greenwood says a questionnaire records what a vendor says on one day, but the software keeps changing after that. He covers three controls. The first is monitoring, which…",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-18T06:00:16Z",
+ "updated": "2026-12-18T06:00:16Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/third-party-vendor-risk-video/",
+   "title": "Three controls to consider for third-party vendor risk",
+   "published": "2026-12-18T06:00:16Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -30,9 +30,7 @@
   "exploitedReported": true
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [],
  "priority": "Kritiek",
  "priorityReason": "Actief misbruik van veelgebruikte bedrijfssoftware. (automatische regel)",
  "actionRequired": true,
@@ -43,5 +41,8 @@
   "nl": true,
   "eu": true,
   "government": false
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": []
 }

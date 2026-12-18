@@ -1,0 +1,43 @@
+{
+ "id": "13d7bb9e70a7",
+ "title": "Vpn-provider Windscribe verlaat Canada wegens omstreden wet",
+ "summary": "Vpn-provider Windscribe heeft besloten om Canada wegens een omstreden wet te verlaten. Volgens het bedrijf kan het de privacy ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-18T10:23:29Z",
+ "updated": "2026-12-18T10:23:29Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966493/Vpn-provider+Windscribe+verlaat+Canada+wegens+omstreden+wet?channel=rss",
+   "title": "Vpn-provider Windscribe verlaat Canada wegens omstreden wet",
+   "published": "2026-12-18T10:23:29Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

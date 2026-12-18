@@ -1,0 +1,52 @@
+{
+ "id": "86e697f51644",
+ "title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
+ "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows an unauthorized attacker to perform spoofing over a network.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft",
+  "azure"
+ ],
+ "region": "INT",
+ "published": "2026-12-17T16:00:00Z",
+ "updated": "2026-12-17T16:00:00Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft Security Update Guide",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560",
+   "title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
+   "published": "2026-12-17T16:00:00Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [
+  "CVE-2026-136560"
+ ],
+ "severity": {
+  "cvss": 7.4,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

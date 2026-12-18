@@ -58,8 +58,20 @@
   "exploitedReported": true
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
+ "priority": "Kritiek",
+ "priorityReason": "Actief misbruik van veelgebruikte bedrijfssoftware. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: actief misbruik.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ },
+ "hasAnalysis": false,
+ "analysis": null,
  "updates": [
   {
    "date": "2026-12-17T10:37:49Z",
@@ -73,16 +85,5 @@
    "date": "2026-12-17T12:30:04Z",
    "note": "Aanvullende berichtgeving: Help Net Security"
   }
- ],
- "priority": "Kritiek",
- "priorityReason": "Actief misbruik van veelgebruikte bedrijfssoftware. (automatische regel)",
- "actionRequired": true,
- "relevance": {
-  "score": 2,
-  "reason": "Geraakt: actief misbruik.",
-  "microsoft": false,
-  "nl": false,
-  "eu": false,
-  "government": false
- }
+ ]
 }

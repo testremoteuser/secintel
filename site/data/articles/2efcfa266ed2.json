@@ -1,0 +1,46 @@
+{
+ "id": "2efcfa266ed2",
+ "title": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
+ "summary": "A 31-year-old Russian man was sentenced to 100 months in prison for conspiring with a Russian government-sponsored hacking group to attack oil and gas infrastructure in the United States and Europe, and for a scheme that used stolen credit card numbers and identities to book hotel rooms. Artem Vladimirovich Revenskii…",
+ "categories": [
+  "aanvallen",
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-17T23:20:14Z",
+ "updated": "2026-12-17T23:20:14Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/",
+   "title": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
+   "published": "2026-12-17T23:20:14Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: identity, data of detectie, Europa, overheid.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": true
+ }
+}

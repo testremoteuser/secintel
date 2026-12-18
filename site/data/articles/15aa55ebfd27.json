@@ -1,0 +1,43 @@
+{
+ "id": "15aa55ebfd27",
+ "title": "Belastingdienst: volledige digitale autonomie niet in alle gevallen haalbaar",
+ "summary": "Volledige digitale autonomie is geen doel op zichzelf en ook niet in alle gevallen haalbaar, zo stelt de Belastingdienst. De ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-18T09:16:57Z",
+ "updated": "2026-12-18T09:16:57Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966480/Belastingdienst%3A+volledige+digitale+autonomie+niet+in+alle+gevallen+haalbaar?channel=rss",
+   "title": "Belastingdienst: volledige digitale autonomie niet in alle gevallen haalbaar",
+   "published": "2026-12-18T09:16:57Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

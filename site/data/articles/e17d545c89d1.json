@@ -1,0 +1,45 @@
+{
+ "id": "e17d545c89d1",
+ "title": "Upwind positions itself for the next phase of AI security as the market consolidates",
+ "summary": "The proposed acquisitions of Zenity and Noma are raising an important question for CISOs: As AI security becomes a priority for enterprises, which platforms can keep pace with the technology’s rapid development? While established technology companies are acquiring specialized vendors to strengthen their AI security…",
+ "categories": [
+  "technieken"
+ ],
+ "region": "INT",
+ "published": "2026-12-18T09:50:34Z",
+ "updated": "2026-12-18T09:50:34Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/",
+   "title": "Upwind positions itself for the next phase of AI security as the market consolidates",
+   "published": "2026-12-18T09:50:34Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

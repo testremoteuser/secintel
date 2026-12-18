@@ -50,18 +50,7 @@
   "exploitedReported": true
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [
-  {
-   "date": "2026-12-16T14:22:28Z",
-   "note": "Aanvullende berichtgeving: SecurityWeek"
-  },
-  {
-   "date": "2026-12-17T05:16:22Z",
-   "note": "Aanvullende berichtgeving: The Hacker News"
-  }
- ],
  "priority": "Kritiek",
  "priorityReason": "Actief misbruik van veelgebruikte bedrijfssoftware. (automatische regel)",
  "actionRequired": true,
@@ -72,5 +61,17 @@
   "nl": false,
   "eu": false,
   "government": false
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": [
+  {
+   "date": "2026-12-16T14:22:28Z",
+   "note": "Aanvullende berichtgeving: SecurityWeek"
+  },
+  {
+   "date": "2026-12-17T05:16:22Z",
+   "note": "Aanvullende berichtgeving: The Hacker News"
+  }
+ ]
 }

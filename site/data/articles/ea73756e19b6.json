@@ -1,0 +1,50 @@
+{
+ "id": "ea73756e19b6",
+ "title": "Expanding Microsoft Sentinel CCF Support to Azure Government (Public Preview)",
+ "summary": "Microsoft Sentinel continues to expand its data integration capabilities to help organizations access the security solutions and telemetry they need across their environments. For government and public-sector organizations, that means making more of the Microsoft Sentinel connector ecosystem available where they…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden",
+  "microsoft",
+  "azure",
+  "overheid",
+  "technieken"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T18:00:00Z",
+ "updated": "2026-12-16T18:00:00Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft Sentinel Blog",
+   "url": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/expanding-microsoft-sentinel-ccf-support-to-azure-government/ba-p/4580104",
+   "title": "Expanding Microsoft Sentinel CCF Support to Azure Government (Public Preview)",
+   "published": "2026-12-16T18:00:00Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 5,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie, overheid.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

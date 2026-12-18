@@ -41,14 +41,7 @@
   "exploitedReported": false
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [
-  {
-   "date": "2026-12-16T14:09:49Z",
-   "note": "Aanvullende berichtgeving: NCSC-NL nieuws"
-  }
- ],
  "priority": "Gemiddeld",
  "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
  "actionRequired": false,
@@ -59,5 +52,13 @@
   "nl": true,
   "eu": true,
   "government": false
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": [
+  {
+   "date": "2026-12-16T14:09:49Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL nieuws"
+  }
+ ]
 }

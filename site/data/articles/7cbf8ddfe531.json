@@ -1,0 +1,43 @@
+{
+ "id": "7cbf8ddfe531",
+ "title": "GitLab 19.7 adds safeguards for agent-driven software development",
+ "summary": "GitLab has announced GitLab 19.7, which delivers more than 270 new capabilities that improve how teams build, secure, and release software at agent scale. New capabilities let teams govern the skills coding agents follow, catch breaking changes before they merge, find more leaked secrets with a new detection engine,…",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-18T10:40:22Z",
+ "updated": "2026-12-18T10:40:22Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/",
+   "title": "GitLab 19.7 adds safeguards for agent-driven software development",
+   "published": "2026-12-18T10:40:22Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

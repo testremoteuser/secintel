@@ -35,14 +35,7 @@
   "exploitedReported": false
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [
-  {
-   "date": "2026-12-17T11:30:39Z",
-   "note": "Aanvullende berichtgeving: The Hacker News"
-  }
- ],
  "priority": "Laag",
  "priorityReason": "Geen directe actie herkend. (automatische regel)",
  "actionRequired": false,
@@ -53,5 +46,13 @@
   "nl": false,
   "eu": false,
   "government": false
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": [
+  {
+   "date": "2026-12-17T11:30:39Z",
+   "note": "Aanvullende berichtgeving: The Hacker News"
+  }
+ ]
 }

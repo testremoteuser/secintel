@@ -45,14 +45,7 @@
   "exploitedReported": false
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [
-  {
-   "date": "2026-12-16T17:31:30Z",
-   "note": "Aanvullende berichtgeving: Rapid7"
-  }
- ],
  "priority": "Hoog",
  "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
  "actionRequired": false,
@@ -63,5 +56,13 @@
   "nl": false,
   "eu": true,
   "government": false
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": [
+  {
+   "date": "2026-12-16T17:31:30Z",
+   "note": "Aanvullende berichtgeving: Rapid7"
+  }
+ ]
 }

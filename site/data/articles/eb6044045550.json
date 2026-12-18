@@ -111,8 +111,20 @@
   "exploitedReported": true
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
+ "priority": "Kritiek",
+ "priorityReason": "Actief misbruik van veelgebruikte bedrijfssoftware. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 5,
+  "reason": "Geraakt: Microsoft-ecosysteem, Europa, actief misbruik.",
+  "microsoft": true,
+  "nl": false,
+  "eu": true,
+  "government": false
+ },
+ "hasAnalysis": false,
+ "analysis": null,
  "updates": [
   {
    "date": "2026-12-11T08:30:14Z",
@@ -146,16 +158,5 @@
    "date": "2026-12-15T09:27:30Z",
    "note": "Aanvullende berichtgeving: The Hacker News"
   }
- ],
- "priority": "Kritiek",
- "priorityReason": "Actief misbruik van veelgebruikte bedrijfssoftware. (automatische regel)",
- "actionRequired": true,
- "relevance": {
-  "score": 5,
-  "reason": "Geraakt: Microsoft-ecosysteem, Europa, actief misbruik.",
-  "microsoft": true,
-  "nl": false,
-  "eu": true,
-  "government": false
- }
+ ]
 }

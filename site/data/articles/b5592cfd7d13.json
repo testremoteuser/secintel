@@ -1,0 +1,52 @@
+{
+ "id": "b5592cfd7d13",
+ "title": "CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability",
+ "summary": "Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft",
+  "azure"
+ ],
+ "region": "INT",
+ "published": "2026-12-17T16:00:00Z",
+ "updated": "2026-12-17T16:00:00Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft Security Update Guide",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716",
+   "title": "CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability",
+   "published": "2026-12-17T16:00:00Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [
+  "CVE-2026-116716"
+ ],
+ "severity": {
+  "cvss": 8.6,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

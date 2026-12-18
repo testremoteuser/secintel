@@ -53,18 +53,7 @@
   "exploitedReported": false
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [
-  {
-   "date": "2026-12-16T14:08:07Z",
-   "note": "Aanvullende berichtgeving: NCSC-NL beveiligingsadviezen"
-  },
-  {
-   "date": "2026-12-16T14:57:04Z",
-   "note": "Aanvullende berichtgeving: NCSC-NL beveiligingsadviezen"
-  }
- ],
  "priority": "Gemiddeld",
  "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
  "actionRequired": false,
@@ -75,5 +64,17 @@
   "nl": false,
   "eu": false,
   "government": false
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": [
+  {
+   "date": "2026-12-16T14:08:07Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL beveiligingsadviezen"
+  },
+  {
+   "date": "2026-12-16T14:57:04Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL beveiligingsadviezen"
+  }
+ ]
 }

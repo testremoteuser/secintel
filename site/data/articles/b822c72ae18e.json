@@ -1,0 +1,45 @@
+{
+ "id": "b822c72ae18e",
+ "title": "Kritiek lek in SonicWall SMA1000-gateways mogelijk misbruikt bij aanvallen",
+ "summary": "Een kritieke kwetsbaarheid in SMA1000-gateways van cybersecuritybedrijf SonicWall maakt het mogelijk voor ongeauthenticeerde ...",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-18T08:51:12Z",
+ "updated": "2026-12-18T08:51:12Z",
+ "firstSeen": "2026-12-18T10:59:50Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966475/Kritiek+lek+in+SonicWall+SMA1000-gateways+mogelijk+misbruikt+bij+aanvallen?channel=rss",
+   "title": "Kritiek lek in SonicWall SMA1000-gateways mogelijk misbruikt bij aanvallen",
+   "published": "2026-12-18T08:51:12Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

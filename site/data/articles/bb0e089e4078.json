@@ -73,6 +73,24 @@
    "primary": true,
    "type": "CERT",
    "reliability": 5
+  },
+  {
+   "name": "CERT-FR",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
+   "title": "Vulnérabilité dans Keycloak (17 décembre 2026)",
+   "published": "2026-12-17T00:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "CERT-FR",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
+   "title": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
+   "published": "2026-12-17T00:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
   }
  ],
  "cves": [
@@ -82,15 +100,30 @@
   "CVE-2026-131527",
   "CVE-2026-131529"
  ],
- "severity": {},
+ "severity": {
+  "cvss": 10.0,
+  "source": "NVD"
+ },
  "likelihood": {
   "kev": false,
   "epss": 0.09441,
   "exploitedReported": false
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ },
+ "hasAnalysis": false,
+ "analysis": null,
  "updates": [
   {
    "date": "2026-12-16T00:00:00Z",
@@ -115,17 +148,14 @@
   {
    "date": "2026-12-17T14:12:53Z",
    "note": "Aanvullende berichtgeving: NCSC-NL beveiligingsadviezen"
+  },
+  {
+   "date": "2026-12-17T00:00:00Z",
+   "note": "Aanvullende berichtgeving: CERT-FR"
+  },
+  {
+   "date": "2026-12-17T00:00:00Z",
+   "note": "Aanvullende berichtgeving: CERT-FR"
   }
- ],
- "priority": "Gemiddeld",
- "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
- "actionRequired": false,
- "relevance": {
-  "score": 2,
-  "reason": "Geraakt: Europa.",
-  "microsoft": false,
-  "nl": false,
-  "eu": true,
-  "government": false
- }
+ ]
 }
