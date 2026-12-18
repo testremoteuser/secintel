@@ -120,7 +120,7 @@ def main():
         try:
             translated = translate.translate_articles(articles)
         except Exception as exc:
-            errors.append(f"Vertaling: {str(exc)[:200]}")
+            errors.append(f"Vertaling: {str(exc)[:1500]}")
     print(f"Vertaald: {translated}")
     save_all(articles)
 
