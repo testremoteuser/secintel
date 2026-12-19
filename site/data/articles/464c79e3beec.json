@@ -1,0 +1,43 @@
+{
+ "id": "464c79e3beec",
+ "title": "Cadeaukaarten ook tijdens laatste weekend voor kerst niet te gebruiken",
+ "summary": "Cadeaukaarten van honderden bedrijven zijn ook in het laatste weekend voor kerst niet te gebruiken of aan te schaffen. Dat laat ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-18T13:15:27Z",
+ "updated": "2026-12-18T13:15:27Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966539/Cadeaukaarten+ook+tijdens+laatste+weekend+voor+kerst+niet+te+gebruiken?channel=rss",
+   "title": "Cadeaukaarten ook tijdens laatste weekend voor kerst niet te gebruiken",
+   "published": "2026-12-18T13:15:27Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

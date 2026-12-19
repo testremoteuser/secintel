@@ -1,0 +1,50 @@
+{
+ "id": "a2c40dd824dc",
+ "title": "CVE-2026-146879: actief misbruikt - Mitel MiCollab",
+ "summary": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability. Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-18T12:00:00Z",
+ "updated": "2026-12-18T12:00:00Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA Known Exploited Vulnerabilities",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+   "title": "CVE-2026-146879: actief misbruikt - Mitel MiCollab",
+   "published": "2026-12-18T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-146879"
+ ],
+ "severity": {
+  "cvss": 6.5,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": true,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: actief misbruik.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

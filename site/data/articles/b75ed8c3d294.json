@@ -6,8 +6,8 @@
   "kwetsbaarheden"
  ],
  "region": "NL",
- "published": "2026-12-18T05:21:26Z",
- "updated": "2026-12-18T10:31:53Z",
+ "published": "2026-12-18T00:00:00Z",
+ "updated": "2026-12-18T10:51:58Z",
  "firstSeen": "2026-12-18T10:59:50Z",
  "eventDate": "",
  "sources": [
@@ -28,6 +28,24 @@
    "primary": false,
    "type": "media",
    "reliability": 3
+  },
+  {
+   "name": "CERT-FR",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+   "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+   "published": "2026-12-18T00:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "NCSC-NL nieuws",
+   "url": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-sonicwall-sma-1000-series-met-risico-op-misbruik",
+   "title": "Kwetsbaarheid in SonicWall SMA 1000 Series met risico op misbruik",
+   "published": "2026-12-18T10:51:58Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
   }
  ],
  "cves": [
@@ -36,17 +54,11 @@
  "severity": {},
  "likelihood": {
   "kev": false,
-  "exploitedReported": false
+  "exploitedReported": false,
+  "epss": 0.00361
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [
-  {
-   "date": "2026-12-18T05:21:26Z",
-   "note": "Aanvullende berichtgeving: The Hacker News"
-  }
- ],
  "priority": "Gemiddeld",
  "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
  "actionRequired": false,
@@ -57,5 +69,21 @@
   "nl": true,
   "eu": true,
   "government": false
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": [
+  {
+   "date": "2026-12-18T05:21:26Z",
+   "note": "Aanvullende berichtgeving: The Hacker News"
+  },
+  {
+   "date": "2026-12-18T00:00:00Z",
+   "note": "Aanvullende berichtgeving: CERT-FR"
+  },
+  {
+   "date": "2026-12-18T10:51:58Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL nieuws"
+  }
+ ]
 }

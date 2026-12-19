@@ -8,7 +8,7 @@
  ],
  "region": "EU",
  "published": "2026-12-17T10:05:46Z",
- "updated": "2026-12-18T09:10:48Z",
+ "updated": "2026-12-18T12:25:47Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -1154,6 +1154,15 @@
    "primary": true,
    "type": "CERT",
    "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5417",
+   "title": "[NEU] [mittel] SuiteCRM: Mehrere Schwachstellen ermöglichen Offenlegung von Informationen",
+   "published": "2026-12-18T12:25:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
   }
  ],
  "cves": [],
@@ -1680,6 +1689,10 @@
   },
   {
    "date": "2026-12-18T09:10:48Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-18T12:25:47Z",
    "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
   }
  ]

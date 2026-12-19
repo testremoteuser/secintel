@@ -1,0 +1,43 @@
+{
+ "id": "43f92c0cf6b9",
+ "title": "FreshBooks takes accounting platform offline after security threat",
+ "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-18T21:11:31Z",
+ "updated": "2026-12-18T21:11:31Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "published": "2026-12-18T21:11:31Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": "605f971e09a9",
+ "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
+ "summary": "Red Hat heeft een kwetsbaarheid verholpen in Keycloak. De kwetsbaarheid bevindt zich in de afhandeling van de identity provider broker login flow, waarbij Keycloak niet bijhoudt welke gebruiker de flow heeft afgerond. De kwetsbaarheid treft omgevingen die gebruikmaken van externe identity brokering. Het gaat om…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-18T13:11:17Z",
+ "updated": "2026-12-18T13:11:17Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593",
+   "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
+   "published": "2026-12-18T13:11:17Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-127227"
+ ],
+ "severity": {
+  "cvss": 9.6,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "epss": 0.01479,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: identity, data of detectie, Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

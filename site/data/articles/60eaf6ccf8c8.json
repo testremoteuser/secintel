@@ -1,0 +1,45 @@
+{
+ "id": "60eaf6ccf8c8",
+ "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+ "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-18T18:38:26Z",
+ "updated": "2026-12-18T18:38:26Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Dark Reading",
+   "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+   "published": "2026-12-18T18:38:26Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": "4c6312377439",
+ "title": "CVE-2026-146868: actief misbruikt - Mitel MiCollab and MiVoice",
+ "summary": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability. Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-18T12:00:00Z",
+ "updated": "2026-12-18T12:00:00Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA Known Exploited Vulnerabilities",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+   "title": "CVE-2026-146868: actief misbruikt - Mitel MiCollab and MiVoice",
+   "published": "2026-12-18T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-146868"
+ ],
+ "severity": {
+  "cvss": 9.9,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": true,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: actief misbruik.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

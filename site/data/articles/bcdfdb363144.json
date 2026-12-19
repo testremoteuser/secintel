@@ -1,0 +1,47 @@
+{
+ "id": "bcdfdb363144",
+ "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
+ "summary": "Microsoft announced Friday it is accelerating its timeline to shift critical products and services to post-quantum cryptography to the end of 2027, citing discoveries by frontier AI companies that artificial intelligence can find new attacks on the mathematics underlying today’s encryption. Mark Russinovich, Microsoft…",
+ "categories": [
+  "microsoft",
+  "azure",
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-18T17:00:00Z",
+ "updated": "2026-12-18T17:00:00Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+   "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
+   "published": "2026-12-18T17:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, overheid.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

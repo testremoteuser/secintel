@@ -1,0 +1,46 @@
+{
+ "id": "14dba36193e8",
+ "title": "Microsoft Security Scan Triggered Major Azure Outage",
+ "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
+ "categories": [
+  "microsoft",
+  "azure"
+ ],
+ "region": "INT",
+ "published": "2026-12-18T12:53:57Z",
+ "updated": "2026-12-18T12:53:57Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+   "title": "Microsoft Security Scan Triggered Major Azure Outage",
+   "published": "2026-12-18T12:53:57Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

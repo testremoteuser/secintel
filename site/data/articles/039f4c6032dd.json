@@ -28,6 +28,15 @@
    "primary": true,
    "type": "CERT",
    "reliability": 5
+  },
+  {
+   "name": "NCSC-NL nieuws",
+   "url": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-vmware-workstation-fusion-en-vcenter",
+   "title": "Kwetsbaarheden in VMware Workstation, Fusion en vCenter",
+   "published": "2026-12-18T10:34:34Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
   }
  ],
  "cves": [
@@ -42,17 +51,11 @@
  },
  "likelihood": {
   "kev": false,
-  "exploitedReported": false
+  "exploitedReported": false,
+  "epss": 0.00192
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [
-  {
-   "date": "2026-12-18T10:34:34Z",
-   "note": "Aanvullende berichtgeving: NCSC-NL nieuws"
-  }
- ],
  "priority": "Hoog",
  "priorityReason": "CVSS 9.3 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
  "actionRequired": false,
@@ -63,5 +66,17 @@
   "nl": true,
   "eu": true,
   "government": false
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": [
+  {
+   "date": "2026-12-18T10:34:34Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL nieuws"
+  },
+  {
+   "date": "2026-12-18T10:34:34Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL nieuws"
+  }
+ ]
 }

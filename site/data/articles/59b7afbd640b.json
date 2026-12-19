@@ -1,0 +1,49 @@
+{
+ "id": "59b7afbd640b",
+ "title": "Chromium CVE-2026-153311: Information leak in Paint in Google Chrome",
+ "summary": "Information published.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-19T05:53:15Z",
+ "updated": "2026-12-19T05:53:15Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft Security Update Guide",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153311",
+   "title": "Chromium CVE-2026-153311: Information leak in Paint in Google Chrome",
+   "published": "2026-12-19T05:53:15Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [
+  "CVE-2026-153311"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "epss": 0.00348,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

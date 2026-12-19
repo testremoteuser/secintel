@@ -1,0 +1,43 @@
+{
+ "id": "842f889b3c36",
+ "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+ "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-18T18:32:00Z",
+ "updated": "2026-12-18T18:32:00Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "The Record",
+   "url": "https://therecord.media/italy-social-media-ban-children",
+   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+   "published": "2026-12-18T18:32:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

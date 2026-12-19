@@ -1,0 +1,48 @@
+{
+ "id": "cd6ee4f63cb4",
+ "title": "CVE-2026-152070: actief misbruikt - Acronis Acronis Backup",
+ "summary": "Acronis Backup Improper Authorization Vulnerability. Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation. Vereiste actie volgens CISA: Apply mitigations in accordance with vendor instructions, ensuring…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-18T12:00:00Z",
+ "updated": "2026-12-18T12:00:00Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA Known Exploited Vulnerabilities",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+   "title": "CVE-2026-152070: actief misbruikt - Acronis Acronis Backup",
+   "published": "2026-12-18T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-152070"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": true,
+  "epss": 0.0014,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: actief misbruik.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

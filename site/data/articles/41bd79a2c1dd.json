@@ -1,0 +1,45 @@
+{
+ "id": "41bd79a2c1dd",
+ "title": "Australië adviseert bedrijven om systemen tijdens feestdagen offline te halen",
+ "summary": "De Australische overheid heeft bedrijven in het land geadviseerd om systemen tijdens de feestdagen offline te halen als ze niet ...",
+ "categories": [
+  "overheid"
+ ],
+ "region": "NL",
+ "published": "2026-12-18T15:02:36Z",
+ "updated": "2026-12-18T15:02:36Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966574/Australi%C3%AB+adviseert+bedrijven+om+systemen+tijdens+feestdagen+offline+te+halen?channel=rss",
+   "title": "Australië adviseert bedrijven om systemen tijdens feestdagen offline te halen",
+   "published": "2026-12-18T15:02:36Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Nederland, overheid.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": true
+ }
+}

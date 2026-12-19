@@ -1,0 +1,46 @@
+{
+ "id": "7174ad189a40",
+ "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+ "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+ "categories": [
+  "aanvallen",
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-18T21:36:22Z",
+ "updated": "2026-12-18T21:36:22Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "published": "2026-12-18T21:36:22Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: overheid.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

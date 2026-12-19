@@ -1,0 +1,65 @@
+{
+ "id": "a228ddf7f386",
+ "title": "CVE-2026-146888: actief misbruikt - Mitel MiCollab",
+ "summary": "Mitel MiCollab OS Command Injection Vulnerability. Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input. Vereiste actie volgens CISA: Apply…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-18T12:00:00Z",
+ "updated": "2026-12-18T17:44:35Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA Known Exploited Vulnerabilities",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+   "title": "CVE-2026-146888: actief misbruikt - Mitel MiCollab",
+   "published": "2026-12-18T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  },
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "published": "2026-12-18T17:44:35Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [
+  "CVE-2026-146888"
+ ],
+ "severity": {
+  "cvss": 9.0,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": true,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [
+  {
+   "date": "2026-12-18T17:44:35Z",
+   "note": "Aanvullende berichtgeving: The Hacker News"
+  }
+ ],
+ "priority": "Hoog",
+ "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: actief misbruik.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

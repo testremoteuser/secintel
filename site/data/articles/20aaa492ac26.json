@@ -1,0 +1,43 @@
+{
+ "id": "20aaa492ac26",
+ "title": "NCSC ziet toename van aantal cyberincidenten in Nederland door AI-tools",
+ "summary": "Het Nationaal Cyber Security Centrum (NCSC) ziet een toename van het aantal cyberincidenten in Nederland waarbij AI-tools zijn ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-18T15:42:03Z",
+ "updated": "2026-12-18T15:42:03Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966597/NCSC+ziet+toename+van+aantal+cyberincidenten+in+Nederland+door+AI-tools?channel=rss",
+   "title": "NCSC ziet toename van aantal cyberincidenten in Nederland door AI-tools",
+   "published": "2026-12-18T15:42:03Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

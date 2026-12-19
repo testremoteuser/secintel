@@ -1,0 +1,51 @@
+{
+ "id": "bacafe334e27",
+ "title": "Kwetsbaarheid in Node.js JSON-parser met risico op misbruik",
+ "summary": "Er is een kwetsbaarheid gevonden in Node.js, specifiek in de JSON-parser van de V8 JavaScript-engine. Deze kwetsbaarheid heeft het nummer CVE-2026-143945 en wordt beoordeeld met een 'middelmatige' kans op misbruik en een 'hoge' mogelijke schade. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt dit als een…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-18T10:53:14Z",
+ "updated": "2026-12-18T10:53:14Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL nieuws",
+   "url": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-nodejs-json-parser-met-risico-op-misbruik",
+   "title": "Kwetsbaarheid in Node.js JSON-parser met risico op misbruik",
+   "published": "2026-12-18T10:53:14Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-143945"
+ ],
+ "severity": {
+  "cvss": 9.8,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "epss": 0.01224,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

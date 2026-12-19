@@ -1,0 +1,45 @@
+{
+ "id": "99151cf4f861",
+ "title": "Kamervragen over landelijke richtlijn voor AI-functie Google in het onderwijs",
+ "summary": "In de Tweede Kamer zijn vragen gesteld aan staatssecretaris Tielen van Onderwijs of er niet voor scholen een landelijke ...",
+ "categories": [
+  "wet-nl"
+ ],
+ "region": "NL",
+ "published": "2026-12-18T11:28:00Z",
+ "updated": "2026-12-18T11:28:00Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966509/Kamervragen+over+landelijke+richtlijn+voor+AI-functie+Google+in+het+onderwijs?channel=rss",
+   "title": "Kamervragen over landelijke richtlijn voor AI-functie Google in het onderwijs",
+   "published": "2026-12-18T11:28:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

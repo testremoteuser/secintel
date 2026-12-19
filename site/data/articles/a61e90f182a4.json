@@ -1,0 +1,43 @@
+{
+ "id": "a61e90f182a4",
+ "title": "[NEU] [kritisch] ServiceNow AI Platform: Mehrere Schwachstellen",
+ "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in ServiceNow AI Platform ausnutzen, um beliebigen Programmcode auszuführen, Sicherheitsvorkehrungen zu umgehen oder Daten zu manipulieren.",
+ "categories": [],
+ "region": "EU",
+ "published": "2026-12-18T12:20:47Z",
+ "updated": "2026-12-18T12:20:47Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5413",
+   "title": "[NEU] [kritisch] ServiceNow AI Platform: Mehrere Schwachstellen",
+   "published": "2026-12-18T12:20:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "5822d51fb85c",
+ "title": "Nederland wil Europees onderzoek naar extra eisen voor camerabrillen",
+ "summary": "Nederland heeft in de EU gepleit voor Europees onderzoek naar extra eisen voor camerabrillen. Eerder deze maand vond in Brussel ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-18T15:23:48Z",
+ "updated": "2026-12-18T15:23:48Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966587/Nederland+wil+Europees+onderzoek+naar+extra+eisen+voor+camerabrillen?channel=rss",
+   "title": "Nederland wil Europees onderzoek naar extra eisen voor camerabrillen",
+   "published": "2026-12-18T15:23:48Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

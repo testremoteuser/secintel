@@ -1,0 +1,43 @@
+{
+ "id": "dbae491f86d5",
+ "title": "Duitsland voert bewaarplicht in voor ip-adressen internetgebruikers",
+ "summary": "De Duitse Bondsdag is vandaag akkoord gegaan met de invoering van een bewaarplicht voor Duitse internetproviders, die voortaan ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-18T12:44:54Z",
+ "updated": "2026-12-18T12:44:54Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966529/Duitsland+voert+bewaarplicht+in+voor+ip-adressen+internetgebruikers?channel=rss",
+   "title": "Duitsland voert bewaarplicht in voor ip-adressen internetgebruikers",
+   "published": "2026-12-18T12:44:54Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

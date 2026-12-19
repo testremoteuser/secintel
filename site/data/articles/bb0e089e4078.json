@@ -7,7 +7,7 @@
  ],
  "region": "EU",
  "published": "2026-12-15T00:00:00Z",
- "updated": "2026-12-17T14:12:53Z",
+ "updated": "2026-12-18T00:00:00Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -91,6 +91,24 @@
    "primary": true,
    "type": "CERT",
    "reliability": 5
+  },
+  {
+   "name": "CERT-FR",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+   "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+   "published": "2026-12-18T00:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "CERT-FR",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+   "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
+   "published": "2026-12-18T00:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
   }
  ],
  "cves": [
@@ -106,7 +124,7 @@
  },
  "likelihood": {
   "kev": false,
-  "epss": 0.09441,
+  "epss": 0.09849,
   "exploitedReported": false
  },
  "legalStatus": "",
@@ -155,6 +173,14 @@
   },
   {
    "date": "2026-12-17T00:00:00Z",
+   "note": "Aanvullende berichtgeving: CERT-FR"
+  },
+  {
+   "date": "2026-12-18T00:00:00Z",
+   "note": "Aanvullende berichtgeving: CERT-FR"
+  },
+  {
+   "date": "2026-12-18T00:00:00Z",
    "note": "Aanvullende berichtgeving: CERT-FR"
   }
  ]

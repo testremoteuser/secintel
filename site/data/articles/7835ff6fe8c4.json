@@ -1,0 +1,45 @@
+{
+ "id": "7835ff6fe8c4",
+ "title": "AP adviseert school over AI in de klas: 'Mag, maar niet op deze manier'",
+ "summary": "De Autoriteit Persoonsgegevens (AP) heeft een school advies gegevens over het gebruik van AI in de klas en aangeraden de ...",
+ "categories": [
+  "wet-nl"
+ ],
+ "region": "NL",
+ "published": "2026-12-18T13:46:22Z",
+ "updated": "2026-12-18T13:46:22Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966540/AP+adviseert+school+over+AI+in+de+klas%3A+%27Mag%2C+maar+niet+op+deze+manier%27?channel=rss",
+   "title": "AP adviseert school over AI in de klas: 'Mag, maar niet op deze manier'",
+   "published": "2026-12-18T13:46:22Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "dac175a1f2c9",
+ "title": "Cybercriminelen werken door tijdens de feestdagen: zo sluit je het jaar digitaal veilig af",
+ "summary": "Feestdagen zijn voor cybercriminelen altijd een extra geliefd moment om toe te slaan. Bij SOC's en IT-afdelingen zijn deze dagen vaak minder mensen aan het werk, hierdoor worden verdachte activiteiten mogelijk minder snel opgemerkt. In dit bericht adviseren we over hoe jij cybercriminelen zo goed mogelijk buiten de…",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-18T14:23:30Z",
+ "updated": "2026-12-18T14:23:30Z",
+ "firstSeen": "2026-12-19T10:32:40Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL nieuws",
+   "url": "https://www.ncsc.nl/nieuws/cybercriminelen-werken-door-tijdens-de-feestdagen-zo-sluit-je-het-jaar-digitaal-veilig-af",
+   "title": "Cybercriminelen werken door tijdens de feestdagen: zo sluit je het jaar digitaal veilig af",
+   "published": "2026-12-18T14:23:30Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

@@ -35,14 +35,7 @@
   "exploitedReported": false
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [
-  {
-   "date": "2026-12-18T09:06:43Z",
-   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
-  }
- ],
  "priority": "Laag",
  "priorityReason": "Geen directe actie herkend. (automatische regel)",
  "actionRequired": false,
@@ -53,5 +46,13 @@
   "nl": false,
   "eu": true,
   "government": false
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": [
+  {
+   "date": "2026-12-18T09:06:43Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  }
+ ]
 }

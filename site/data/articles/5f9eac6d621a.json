@@ -8,7 +8,7 @@
  ],
  "region": "INT",
  "published": "2026-12-17T12:00:00Z",
- "updated": "2026-12-18T09:12:30Z",
+ "updated": "2026-12-18T13:02:58Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -74,6 +74,24 @@
    "primary": false,
    "type": "media",
    "reliability": 3
+  },
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+   "published": "2026-12-18T11:04:15Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  },
+  {
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+   "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+   "published": "2026-12-18T13:02:58Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
   }
  ],
  "cves": [
@@ -87,7 +105,7 @@
  },
  "likelihood": {
   "kev": true,
-  "epss": 0.01145,
+  "epss": 0.02296,
   "exploitedReported": true
  },
  "legalStatus": "",
@@ -129,6 +147,14 @@
   {
    "date": "2026-12-18T08:56:08Z",
    "note": "Aanvullende berichtgeving: The Hacker News"
+  },
+  {
+   "date": "2026-12-18T11:04:15Z",
+   "note": "Aanvullende berichtgeving: SecurityWeek"
+  },
+  {
+   "date": "2026-12-18T13:02:58Z",
+   "note": "Aanvullende berichtgeving: Help Net Security"
   }
  ]
 }
