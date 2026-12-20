@@ -1,41 +1,40 @@
 {
- "lastRun": "2026-12-19T10:35:05Z",
- "lastSuccess": "2026-12-19T10:35:05Z",
- "ok": 41,
- "failed": 23,
- "new": 286,
- "updated": 48,
+ "lastRun": "2026-12-20T10:39:04Z",
+ "lastSuccess": "2026-12-20T10:39:04Z",
+ "ok": 42,
+ "failed": 22,
+ "new": 7,
+ "updated": 0,
  "analyzed": 0,
  "aiEnabled": false,
  "errors": [
-  "NVD CVE-2026-149558: HTTPSConnectionPool(host='services.nvd.nist.gov', port=443): Read timed out. (read timeout=25)",
   "Vertaling: Unable to load weights from pytorch checkpoint file for '/home/runner/.cache/huggingface/hub/models--Helsinki-NLP--opus-mt-en-nl/snapshots/8aad73b34ff36c090e7fc8a2eb7e2e7cca235d31/pytorch_model.bin' at '/home/runner/.cache/huggingface/hub/models--Helsinki-NLP--opus-mt-en-nl/snapshots/8aad73b34ff36c090e7fc8a2eb7e2e7cca235d31/pytorch_model.bin'. If you tried to load a PyTorch model from a TF 2.0 checkpoint, please set from_tf=True."
  ],
  "sources": [
   {
    "id": "ncsc-adv",
    "name": "NCSC-NL beveiligingsadviezen",
-   "checked": "2026-12-19T10:31:07Z",
+   "checked": "2026-12-20T10:37:59Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:31:07Z",
-   "items": 25,
+   "lastSuccess": "2026-12-20T10:37:59Z",
+   "items": 10,
    "feed": "https://advisories.ncsc.nl/rss/advisories",
    "note": ""
   },
   {
    "id": "ncsc-news",
    "name": "NCSC-NL nieuws",
-   "checked": "2026-12-19T10:31:08Z",
+   "checked": "2026-12-20T10:38:00Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:31:08Z",
-   "items": 13,
+   "lastSuccess": "2026-12-20T10:38:00Z",
+   "items": 14,
    "feed": "https://feeds.ncsc.nl/nieuws.rss",
    "note": ""
   },
   {
    "id": "dtc",
    "name": "Digital Trust Center",
-   "checked": "2026-12-19T10:31:08Z",
+   "checked": "2026-12-20T10:38:01Z",
    "state": "fout",
    "note": "website kondigt geen feed aan",
    "lastSuccess": null
@@ -43,7 +42,7 @@
   {
    "id": "rijk",
    "name": "Rijksoverheid",
-   "checked": "2026-12-19T10:31:10Z",
+   "checked": "2026-12-20T10:38:03Z",
    "state": "fout",
    "note": "geen werkende feed (HTTPSConnectionPool(host='feeds.rijksoverheid.nl', port=443): Max retries exceeded with url: /nieuws.rss (Caused by NameResolutionError(\"HTTPSConnection(host='feeds.rijksoverheid.n",
    "lastSuccess": null
@@ -51,7 +50,7 @@
   {
    "id": "ap",
    "name": "Autoriteit Persoonsgegevens",
-   "checked": "2026-12-19T10:31:10Z",
+   "checked": "2026-12-20T10:38:04Z",
    "state": "fout",
    "note": "website kondigt geen feed aan",
    "lastSuccess": null
@@ -59,7 +58,7 @@
   {
    "id": "ibd",
    "name": "Informatiebeveiligingsdienst (IBD)",
-   "checked": "2026-12-19T10:31:10Z",
+   "checked": "2026-12-20T10:38:04Z",
    "state": "fout",
    "note": "403 Client Error: Forbidden for url: https://www.informatiebeveiligingsdienst.nl/",
    "lastSuccess": null
@@ -67,15 +66,15 @@
   {
    "id": "vng",
    "name": "VNG",
-   "checked": "2026-12-19T10:31:11Z",
+   "checked": "2026-12-20T10:38:04Z",
    "state": "fout",
-   "note": "HTTPSConnectionPool(host='vng.nl', port=443): Max retries exceeded with url: /nieuws (Caused by NewConnectionError(\"HTTPSConnection(host='vng.nl', port=443): Failed to establish a new connection: [Err",
+   "note": "website kondigt geen feed aan",
    "lastSuccess": null
   },
   {
    "id": "bio",
    "name": "BIO-overheid",
-   "checked": "2026-12-19T10:31:46Z",
+   "checked": "2026-12-20T10:38:05Z",
    "state": "fout",
    "note": "403 Client Error: Forbidden for url: https://www.bio-overheid.nl/nieuws/",
    "lastSuccess": null
@@ -83,7 +82,7 @@
   {
    "id": "rdi",
    "name": "Rijksinspectie Digitale Infrastructuur",
-   "checked": "2026-12-19T10:31:46Z",
+   "checked": "2026-12-20T10:38:06Z",
    "state": "fout",
    "note": "website kondigt geen feed aan",
    "lastSuccess": null
@@ -91,7 +90,7 @@
   {
    "id": "nen",
    "name": "NEN",
-   "checked": "2026-12-19T10:31:47Z",
+   "checked": "2026-12-20T10:38:07Z",
    "state": "fout",
    "note": "website kondigt geen feed aan",
    "lastSuccess": null
@@ -99,7 +98,7 @@
   {
    "id": "nctv",
    "name": "NCTV (o.a. Cybersecuritystrategie)",
-   "checked": "2026-12-19T10:31:47Z",
+   "checked": "2026-12-20T10:38:07Z",
    "state": "fout",
    "note": "website kondigt geen feed aan",
    "lastSuccess": null
@@ -107,19 +106,19 @@
   {
    "id": "security-nl",
    "name": "Security.nl",
-   "checked": "2026-12-19T10:31:47Z",
+   "checked": "2026-12-20T10:38:08Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:31:47Z",
-   "items": 41,
+   "lastSuccess": "2026-12-20T10:38:08Z",
+   "items": 25,
    "feed": "https://www.security.nl/rss/headlines.xml",
    "note": ""
   },
   {
    "id": "tweakers",
    "name": "Tweakers",
-   "checked": "2026-12-19T10:31:48Z",
+   "checked": "2026-12-20T10:38:09Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:31:48Z",
+   "lastSuccess": "2026-12-20T10:38:09Z",
    "items": 0,
    "feed": "https://feeds.feedburner.com/tweakers/mixed",
    "note": ""
@@ -127,7 +126,7 @@
   {
    "id": "enisa",
    "name": "ENISA",
-   "checked": "2026-12-19T10:31:48Z",
+   "checked": "2026-12-20T10:38:09Z",
    "state": "fout",
    "note": "website kondigt geen feed aan",
    "lastSuccess": null
@@ -135,15 +134,17 @@
   {
    "id": "cert-eu",
    "name": "CERT-EU advisories",
-   "checked": "2026-12-19T10:31:48Z",
-   "state": "fout",
-   "note": "502 Server Error: Bad Gateway for url: https://cert.europa.eu/",
-   "lastSuccess": "2026-12-18T10:58:52Z"
+   "checked": "2026-12-20T10:38:10Z",
+   "state": "ok",
+   "lastSuccess": "2026-12-20T10:38:10Z",
+   "items": 2,
+   "feed": "https://cert.europa.eu/publications/security-advisories-rss",
+   "note": ""
   },
   {
    "id": "ec",
    "name": "European Commission - Digital Strategy",
-   "checked": "2026-12-19T10:31:49Z",
+   "checked": "2026-12-20T10:38:11Z",
    "state": "fout",
    "note": "website kondigt geen feed aan",
    "lastSuccess": null
@@ -151,7 +152,7 @@
   {
    "id": "eurlex",
    "name": "EUR-Lex",
-   "checked": "2026-12-19T10:31:49Z",
+   "checked": "2026-12-20T10:38:11Z",
    "state": "zoekactie",
    "note": "Geen algemene feed; via aanvullende zoekactie EU-wetgeving.",
    "lastSuccess": null
@@ -159,7 +160,7 @@
   {
    "id": "edpb",
    "name": "European Data Protection Board",
-   "checked": "2026-12-19T10:31:49Z",
+   "checked": "2026-12-20T10:38:11Z",
    "state": "fout",
    "note": "website kondigt geen feed aan",
    "lastSuccess": null
@@ -167,7 +168,7 @@
   {
    "id": "europol",
    "name": "Europol",
-   "checked": "2026-12-19T10:31:49Z",
+   "checked": "2026-12-20T10:38:12Z",
    "state": "fout",
    "note": "website kondigt geen feed aan",
    "lastSuccess": null
@@ -175,7 +176,7 @@
   {
    "id": "eccg",
    "name": "European Cybersecurity Certification Group",
-   "checked": "2026-12-19T10:31:50Z",
+   "checked": "2026-12-20T10:38:13Z",
    "state": "zoekactie",
    "note": "Via aanvullende zoekactie.",
    "lastSuccess": null
@@ -183,19 +184,19 @@
   {
    "id": "cert-fr",
    "name": "CERT-FR",
-   "checked": "2026-12-19T10:31:50Z",
+   "checked": "2026-12-20T10:38:13Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:31:50Z",
-   "items": 9,
+   "lastSuccess": "2026-12-20T10:38:13Z",
+   "items": 3,
    "feed": "https://www.cert.ssi.gouv.fr/feed/",
    "note": ""
   },
   {
    "id": "bsi",
    "name": "BSI / CERT-Bund",
-   "checked": "2026-12-19T10:31:50Z",
+   "checked": "2026-12-20T10:38:13Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:31:50Z",
+   "lastSuccess": "2026-12-20T10:38:13Z",
    "items": 250,
    "feed": "https://wid.cert-bund.de/content/public/securityAdvisory/rss",
    "note": ""
@@ -203,7 +204,7 @@
   {
    "id": "cert-be",
    "name": "CCB België",
-   "checked": "2026-12-19T10:31:51Z",
+   "checked": "2026-12-20T10:38:14Z",
    "state": "fout",
    "note": "403 Client Error: Forbidden for url: https://ccb.belgium.be/",
    "lastSuccess": null
@@ -211,47 +212,47 @@
   {
    "id": "cisa-kev",
    "name": "CISA Known Exploited Vulnerabilities",
-   "checked": "2026-12-19T10:31:51Z",
+   "checked": "2026-12-20T10:38:14Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:31:51Z",
-   "items": 35,
+   "lastSuccess": "2026-12-20T10:38:14Z",
+   "items": 13,
    "feed": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
    "note": ""
   },
   {
    "id": "cisa",
    "name": "CISA advisories",
-   "checked": "2026-12-19T10:31:51Z",
+   "checked": "2026-12-20T10:38:15Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:31:51Z",
-   "items": 14,
+   "lastSuccess": "2026-12-20T10:38:15Z",
+   "items": 13,
    "feed": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
    "note": ""
   },
   {
    "id": "ncsc-uk",
    "name": "UK NCSC",
-   "checked": "2026-12-19T10:31:52Z",
+   "checked": "2026-12-20T10:38:16Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:31:52Z",
-   "items": 1,
+   "lastSuccess": "2026-12-20T10:38:16Z",
+   "items": 0,
    "feed": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
    "note": ""
   },
   {
    "id": "acsc",
    "name": "Australian Cyber Security Centre",
-   "checked": "2026-12-19T10:31:52Z",
+   "checked": "2026-12-20T10:38:16Z",
    "state": "fout",
-   "note": "HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)",
+   "note": "403 Client Error: Forbidden for url: https://www.cyber.gov.au/",
    "lastSuccess": null
   },
   {
    "id": "nist",
    "name": "NIST cybersecurity",
-   "checked": "2026-12-19T10:32:27Z",
+   "checked": "2026-12-20T10:38:16Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:27Z",
+   "lastSuccess": "2026-12-20T10:38:16Z",
    "items": 1,
    "feed": "https://www.nist.gov/blogs/cybersecurity-insights/rss.xml",
    "note": ""
@@ -259,9 +260,9 @@
   {
    "id": "mitre",
    "name": "MITRE (ATT&CK en CVE)",
-   "checked": "2026-12-19T10:32:27Z",
+   "checked": "2026-12-20T10:38:16Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:27Z",
+   "lastSuccess": "2026-12-20T10:38:16Z",
    "items": 0,
    "feed": "https://medium.com/feed/mitre-attack",
    "note": ""
@@ -269,7 +270,7 @@
   {
    "id": "first",
    "name": "FIRST",
-   "checked": "2026-12-19T10:32:27Z",
+   "checked": "2026-12-20T10:38:17Z",
    "state": "fout",
    "note": "website kondigt geen feed aan",
    "lastSuccess": null
@@ -277,19 +278,19 @@
   {
    "id": "sans",
    "name": "SANS Internet Storm Center",
-   "checked": "2026-12-19T10:32:28Z",
+   "checked": "2026-12-20T10:38:17Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:28Z",
-   "items": 5,
+   "lastSuccess": "2026-12-20T10:38:17Z",
+   "items": 3,
    "feed": "https://isc.sans.edu/rssfeed_full.xml",
    "note": ""
   },
   {
    "id": "fbi",
    "name": "FBI Cyber",
-   "checked": "2026-12-19T10:32:28Z",
+   "checked": "2026-12-20T10:38:18Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:28Z",
+   "lastSuccess": "2026-12-20T10:38:18Z",
    "items": 1,
    "feed": "https://www.ic3.gov/PSA/rss",
    "note": "feed automatisch gevonden"
@@ -297,7 +298,7 @@
   {
    "id": "nsa",
    "name": "NSA Cybersecurity",
-   "checked": "2026-12-19T10:32:29Z",
+   "checked": "2026-12-20T10:38:18Z",
    "state": "fout",
    "note": "403 Client Error: Forbidden for url: https://www.nsa.gov/Press-Room/Cybersecurity-Advisories-Guidance/",
    "lastSuccess": null
@@ -305,9 +306,9 @@
   {
    "id": "google-ti",
    "name": "Google Threat Intelligence / Mandiant",
-   "checked": "2026-12-19T10:32:29Z",
+   "checked": "2026-12-20T10:38:18Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:29Z",
+   "lastSuccess": "2026-12-20T10:38:18Z",
    "items": 0,
    "feed": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
    "note": ""
@@ -315,17 +316,17 @@
   {
    "id": "talos",
    "name": "Cisco Talos",
-   "checked": "2026-12-19T10:32:31Z",
+   "checked": "2026-12-20T10:38:20Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:31Z",
-   "items": 2,
+   "lastSuccess": "2026-12-20T10:38:20Z",
+   "items": 1,
    "feed": "https://blog.talosintelligence.com/rss/",
    "note": ""
   },
   {
    "id": "crowdstrike",
    "name": "CrowdStrike",
-   "checked": "2026-12-19T10:32:31Z",
+   "checked": "2026-12-20T10:38:20Z",
    "state": "fout",
    "note": "website kondigt geen feed aan",
    "lastSuccess": null
@@ -333,17 +334,17 @@
   {
    "id": "unit42",
    "name": "Palo Alto Unit 42",
-   "checked": "2026-12-19T10:32:31Z",
+   "checked": "2026-12-20T10:38:21Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:31Z",
-   "items": 2,
+   "lastSuccess": "2026-12-20T10:38:21Z",
+   "items": 1,
    "feed": "https://unit42.paloaltonetworks.com/feed/",
    "note": ""
   },
   {
    "id": "semperis",
    "name": "Semperis (identity-onderzoek)",
-   "checked": "2026-12-19T10:32:31Z",
+   "checked": "2026-12-20T10:38:21Z",
    "state": "fout",
    "note": "website kondigt geen feed aan",
    "lastSuccess": null
@@ -351,9 +352,9 @@
   {
    "id": "specterops",
    "name": "SpecterOps",
-   "checked": "2026-12-19T10:32:31Z",
+   "checked": "2026-12-20T10:38:21Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:31Z",
+   "lastSuccess": "2026-12-20T10:38:21Z",
    "items": 0,
    "feed": "https://specterops.io/feed/podcast",
    "note": "feed automatisch gevonden"
@@ -361,9 +362,9 @@
   {
    "id": "watchtowr",
    "name": "watchTowr Labs",
-   "checked": "2026-12-19T10:32:32Z",
+   "checked": "2026-12-20T10:38:22Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:32Z",
+   "lastSuccess": "2026-12-20T10:38:22Z",
    "items": 0,
    "feed": "https://labs.watchtowr.com/rss/",
    "note": ""
@@ -371,19 +372,19 @@
   {
    "id": "rapid7",
    "name": "Rapid7",
-   "checked": "2026-12-19T10:32:32Z",
+   "checked": "2026-12-20T10:38:22Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:32Z",
-   "items": 6,
+   "lastSuccess": "2026-12-20T10:38:22Z",
+   "items": 3,
    "feed": "https://www.rapid7.com/rss.xml",
    "note": "feed automatisch gevonden"
   },
   {
    "id": "bleeping",
    "name": "BleepingComputer",
-   "checked": "2026-12-19T10:32:33Z",
+   "checked": "2026-12-20T10:38:24Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:33Z",
+   "lastSuccess": "2026-12-20T10:38:24Z",
    "items": 15,
    "feed": "https://www.bleepingcomputer.com/feed/",
    "note": ""
@@ -391,19 +392,19 @@
   {
    "id": "thn",
    "name": "The Hacker News",
-   "checked": "2026-12-19T10:32:33Z",
+   "checked": "2026-12-20T10:38:24Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:33Z",
-   "items": 38,
+   "lastSuccess": "2026-12-20T10:38:24Z",
+   "items": 24,
    "feed": "https://feeds.feedburner.com/TheHackersNews",
    "note": ""
   },
   {
    "id": "secweek",
    "name": "SecurityWeek",
-   "checked": "2026-12-19T10:32:33Z",
+   "checked": "2026-12-20T10:38:24Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:33Z",
+   "lastSuccess": "2026-12-20T10:38:24Z",
    "items": 10,
    "feed": "https://www.securityweek.com/feed/",
    "note": ""
@@ -411,19 +412,19 @@
   {
    "id": "darkreading",
    "name": "Dark Reading",
-   "checked": "2026-12-19T10:32:33Z",
+   "checked": "2026-12-20T10:38:24Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:33Z",
-   "items": 12,
+   "lastSuccess": "2026-12-20T10:38:24Z",
+   "items": 7,
    "feed": "https://www.darkreading.com/rss.xml",
    "note": ""
   },
   {
    "id": "record",
    "name": "The Record",
-   "checked": "2026-12-19T10:32:34Z",
+   "checked": "2026-12-20T10:38:24Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:34Z",
+   "lastSuccess": "2026-12-20T10:38:24Z",
    "items": 5,
    "feed": "https://therecord.media/feed",
    "note": ""
@@ -431,9 +432,9 @@
   {
    "id": "krebs",
    "name": "Krebs on Security",
-   "checked": "2026-12-19T10:32:34Z",
+   "checked": "2026-12-20T10:38:25Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:34Z",
+   "lastSuccess": "2026-12-20T10:38:25Z",
    "items": 0,
    "feed": "https://krebsonsecurity.com/feed/",
    "note": ""
@@ -441,9 +442,9 @@
   {
    "id": "ars",
    "name": "Ars Technica Security",
-   "checked": "2026-12-19T10:32:34Z",
+   "checked": "2026-12-20T10:38:25Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:34Z",
+   "lastSuccess": "2026-12-20T10:38:25Z",
    "items": 2,
    "feed": "https://arstechnica.com/security/feed/",
    "note": ""
@@ -451,19 +452,19 @@
   {
    "id": "cyberscoop",
    "name": "CyberScoop",
-   "checked": "2026-12-19T10:32:34Z",
+   "checked": "2026-12-20T10:38:25Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:34Z",
-   "items": 10,
+   "lastSuccess": "2026-12-20T10:38:25Z",
+   "items": 5,
    "feed": "https://cyberscoop.com/feed/",
    "note": ""
   },
   {
    "id": "helpnet",
    "name": "Help Net Security",
-   "checked": "2026-12-19T10:32:34Z",
+   "checked": "2026-12-20T10:38:25Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:34Z",
+   "lastSuccess": "2026-12-20T10:38:25Z",
    "items": 10,
    "feed": "https://www.helpnetsecurity.com/feed/",
    "note": ""
@@ -471,7 +472,7 @@
   {
    "id": "scmedia",
    "name": "SC Media",
-   "checked": "2026-12-19T10:32:34Z",
+   "checked": "2026-12-20T10:38:25Z",
    "state": "fout",
    "note": "website kondigt geen feed aan",
    "lastSuccess": null
@@ -479,7 +480,7 @@
   {
    "id": "cybernews",
    "name": "Cybernews",
-   "checked": "2026-12-19T10:32:35Z",
+   "checked": "2026-12-20T10:38:26Z",
    "state": "fout",
    "note": "403 Client Error: Forbidden for url: https://cybernews.com/",
    "lastSuccess": null
@@ -487,19 +488,19 @@
   {
    "id": "infosec",
    "name": "Infosecurity Magazine",
-   "checked": "2026-12-19T10:32:35Z",
+   "checked": "2026-12-20T10:38:26Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:35Z",
-   "items": 14,
+   "lastSuccess": "2026-12-20T10:38:26Z",
+   "items": 9,
    "feed": "https://www.infosecurity-magazine.com/rss/news/",
    "note": ""
   },
   {
    "id": "ms-secblog",
    "name": "Microsoft Security Blog",
-   "checked": "2026-12-19T10:32:35Z",
+   "checked": "2026-12-20T10:38:26Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:35Z",
+   "lastSuccess": "2026-12-20T10:38:26Z",
    "items": 5,
    "feed": "https://www.microsoft.com/en-us/security/blog/feed/",
    "note": ""
@@ -507,7 +508,7 @@
   {
    "id": "msrc-blog",
    "name": "MSRC blog",
-   "checked": "2026-12-19T10:32:35Z",
+   "checked": "2026-12-20T10:38:27Z",
    "state": "fout",
    "note": "website kondigt geen feed aan",
    "lastSuccess": null
@@ -515,19 +516,19 @@
   {
    "id": "msrc-sug",
    "name": "Microsoft Security Update Guide",
-   "checked": "2026-12-19T10:32:35Z",
+   "checked": "2026-12-20T10:38:27Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:35Z",
-   "items": 244,
+   "lastSuccess": "2026-12-20T10:38:27Z",
+   "items": 241,
    "feed": "https://api.msrc.microsoft.com/update-guide/rss",
    "note": ""
   },
   {
    "id": "m365-roadmap",
    "name": "Microsoft 365 Roadmap",
-   "checked": "2026-12-19T10:32:38Z",
+   "checked": "2026-12-20T10:38:28Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:38Z",
+   "lastSuccess": "2026-12-20T10:38:28Z",
    "items": 0,
    "feed": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss",
    "note": ""
@@ -535,9 +536,9 @@
   {
    "id": "azure-updates",
    "name": "Azure updates",
-   "checked": "2026-12-19T10:32:39Z",
+   "checked": "2026-12-20T10:38:30Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:39Z",
+   "lastSuccess": "2026-12-20T10:38:30Z",
    "items": 1,
    "feed": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
    "note": ""
@@ -545,9 +546,9 @@
   {
    "id": "tc-entra",
    "name": "Microsoft Entra Blog",
-   "checked": "2026-12-19T10:32:39Z",
+   "checked": "2026-12-20T10:38:30Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:39Z",
+   "lastSuccess": "2026-12-20T10:38:30Z",
    "items": 0,
    "feed": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Identity",
    "note": ""
@@ -555,9 +556,9 @@
   {
    "id": "tc-defender",
    "name": "Microsoft Defender XDR Blog",
-   "checked": "2026-12-19T10:32:39Z",
+   "checked": "2026-12-20T10:38:30Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:39Z",
+   "lastSuccess": "2026-12-20T10:38:30Z",
    "items": 2,
    "feed": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftThreatProtectionBlog",
    "note": ""
@@ -565,9 +566,9 @@
   {
    "id": "tc-sentinel",
    "name": "Microsoft Sentinel Blog",
-   "checked": "2026-12-19T10:32:39Z",
+   "checked": "2026-12-20T10:38:30Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:39Z",
+   "lastSuccess": "2026-12-20T10:38:30Z",
    "items": 2,
    "feed": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftSentinelBlog",
    "note": ""
@@ -575,9 +576,9 @@
   {
    "id": "tc-intune",
    "name": "Microsoft Intune Blog",
-   "checked": "2026-12-19T10:32:39Z",
+   "checked": "2026-12-20T10:38:30Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:39Z",
+   "lastSuccess": "2026-12-20T10:38:30Z",
    "items": 1,
    "feed": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=IntuneCustomerSuccess",
    "note": ""
@@ -585,9 +586,9 @@
   {
    "id": "tc-purview",
    "name": "Microsoft Purview Blog",
-   "checked": "2026-12-19T10:32:39Z",
+   "checked": "2026-12-20T10:38:30Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:39Z",
+   "lastSuccess": "2026-12-20T10:38:30Z",
    "items": 0,
    "feed": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftSecurityandCompliance",
    "note": ""
@@ -595,9 +596,9 @@
   {
    "id": "tc-community",
    "name": "Microsoft Security Community Blog",
-   "checked": "2026-12-19T10:32:39Z",
+   "checked": "2026-12-20T10:38:31Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:39Z",
+   "lastSuccess": "2026-12-20T10:38:31Z",
    "items": 2,
    "feed": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-security-blog",
    "note": ""
@@ -605,9 +606,9 @@
   {
    "id": "tc-copilot",
    "name": "Security Copilot Blog",
-   "checked": "2026-12-19T10:32:39Z",
+   "checked": "2026-12-20T10:38:31Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:39Z",
+   "lastSuccess": "2026-12-20T10:38:31Z",
    "items": 0,
    "feed": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SecurityCopilotBlog",
    "note": ""
@@ -615,9 +616,9 @@
   {
    "id": "tc-exchange",
    "name": "Exchange Team Blog",
-   "checked": "2026-12-19T10:32:40Z",
+   "checked": "2026-12-20T10:38:32Z",
    "state": "ok",
-   "lastSuccess": "2026-12-19T10:32:40Z",
+   "lastSuccess": "2026-12-20T10:38:32Z",
    "items": 4,
    "feed": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Exchange",
    "note": ""
@@ -625,7 +626,7 @@
   {
    "id": "ms-learn",
    "name": "Microsoft Learn (What's new)",
-   "checked": "2026-12-19T10:32:40Z",
+   "checked": "2026-12-20T10:38:32Z",
    "state": "zoekactie",
    "note": "Via aanvullende zoekactie en als documentatiebron bij analyses.",
    "lastSuccess": null
@@ -633,7 +634,7 @@
   {
    "id": "m365-mc",
    "name": "Microsoft 365 Message Center",
-   "checked": "2026-12-19T10:32:40Z",
+   "checked": "2026-12-20T10:38:32Z",
    "state": "handmatig",
    "note": "Alleen zichtbaar binnen een tenant. Bewust niet gekoppeld: tenantgegevens horen niet op een publieke site.",
    "lastSuccess": null

@@ -1,0 +1,45 @@
+{
+ "id": "606c3f1ddd0d",
+ "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+ "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+ "categories": [
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-19T12:24:27Z",
+ "updated": "2026-12-19T12:24:27Z",
+ "firstSeen": "2026-12-20T10:38:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "published": "2026-12-19T12:24:27Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: overheid.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

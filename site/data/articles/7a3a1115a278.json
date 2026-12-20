@@ -1,0 +1,52 @@
+{
+ "id": "7a3a1115a278",
+ "title": "Kwetsbaarheden in Mitel MiCollab met actief misbruik",
+ "summary": "Er zijn meerdere kwetsbaarheden gevonden in Mitel MiCollab.De belangrijkste kwetsbaarheden zijn CVE-2026-155120 en CVE-2026-155121 met een maximale risicoscore van 10.0. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik en de mogelijke schade als hoog. Er is ook actief misbruik van enkele…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-19T15:33:26Z",
+ "updated": "2026-12-19T15:33:26Z",
+ "firstSeen": "2026-12-20T10:38:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL nieuws",
+   "url": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-mitel-micollab-met-actief-misbruik",
+   "title": "Kwetsbaarheden in Mitel MiCollab met actief misbruik",
+   "published": "2026-12-19T15:33:26Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-155120",
+  "CVE-2026-155121"
+ ],
+ "severity": {
+  "cvss": 10.0,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "epss": 0.05255,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Nederland, actief misbruik.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

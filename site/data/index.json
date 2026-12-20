@@ -1,7 +1,331 @@
 {
- "generated": "2026-12-19T10:35:05Z",
+ "generated": "2026-12-20T10:39:04Z",
  "archives": [],
  "articles": [
+  {
+   "id": "80f459e14f1e",
+   "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+   "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet credentials, researchers show Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes.…",
+   "categories": [
+    "aanvallen"
+   ],
+   "region": "INT",
+   "published": "2026-12-20T09:00:32Z",
+   "updated": "2026-12-20T09:00:32Z",
+   "firstSeen": "2026-12-20T10:38:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
+     "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+     "published": "2026-12-20T09:00:32Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: identity, data of detectie, Europa.",
+    "microsoft": false,
+    "nl": false,
+    "eu": true,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "7a3a1115a278",
+   "title": "Kwetsbaarheden in Mitel MiCollab met actief misbruik",
+   "summary": "Er zijn meerdere kwetsbaarheden gevonden in Mitel MiCollab.De belangrijkste kwetsbaarheden zijn CVE-2026-155120 en CVE-2026-155121 met een maximale risicoscore van 10.0. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik en de mogelijke schade als hoog. Er is ook actief misbruik van enkele…",
+   "categories": [
+    "kwetsbaarheden"
+   ],
+   "region": "NL",
+   "published": "2026-12-19T15:33:26Z",
+   "updated": "2026-12-19T15:33:26Z",
+   "firstSeen": "2026-12-20T10:38:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "NCSC-NL nieuws",
+     "url": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-mitel-micollab-met-actief-misbruik",
+     "title": "Kwetsbaarheden in Mitel MiCollab met actief misbruik",
+     "published": "2026-12-19T15:33:26Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    }
+   ],
+   "cves": [
+    "CVE-2026-155120",
+    "CVE-2026-155121"
+   ],
+   "severity": {
+    "cvss": 10.0,
+    "source": "NVD"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.05255,
+    "exploitedReported": true
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Nederland, actief misbruik.",
+    "microsoft": false,
+    "nl": true,
+    "eu": true,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "7624aa623a6f",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+   "categories": [
+    "aanvallen"
+   ],
+   "region": "INT",
+   "published": "2026-12-19T15:26:32Z",
+   "updated": "2026-12-19T15:26:32Z",
+   "firstSeen": "2026-12-20T10:38:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+     "published": "2026-12-19T15:26:32Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "8fe4104e19fd",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+   "categories": [
+    "aanvallen"
+   ],
+   "region": "INT",
+   "published": "2026-12-19T15:17:34Z",
+   "updated": "2026-12-19T15:17:34Z",
+   "firstSeen": "2026-12-20T10:38:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+     "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+     "published": "2026-12-19T15:17:34Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "e21482f6ad30",
+   "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
+   "summary": "Mitel heeft meerdere kwetsbaarheden verholpen in Mitel MiCollab, specifiek in de componenten: NuPoint Unified Messaging; Audio; Web; Video Conferencing (AWV) en de MiCollab Client Service Van de vijftien kwetsbaarheden in Mitel MiCollab hebben CVE-2026-155120 en CVE-2026-155121 de hoogste CVSS 3.1-score van 10.0. Via…",
+   "categories": [
+    "kwetsbaarheden"
+   ],
+   "region": "NL",
+   "published": "2026-12-19T14:56:24Z",
+   "updated": "2026-12-19T14:56:24Z",
+   "firstSeen": "2026-12-20T10:38:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "NCSC-NL beveiligingsadviezen",
+     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
+     "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
+     "published": "2026-12-19T14:56:24Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    }
+   ],
+   "cves": [
+    "CVE-2026-146868",
+    "CVE-2026-146888",
+    "CVE-2026-155120",
+    "CVE-2026-155121"
+   ],
+   "severity": {
+    "cvss": 10.0,
+    "source": "NVD"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.05255,
+    "exploitedReported": true
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Nederland, actief misbruik.",
+    "microsoft": false,
+    "nl": true,
+    "eu": true,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "856d5093ec9e",
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
+   "categories": [
+    "kwetsbaarheden"
+   ],
+   "region": "INT",
+   "published": "2026-12-19T12:58:06Z",
+   "updated": "2026-12-19T12:58:06Z",
+   "firstSeen": "2026-12-20T10:38:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "published": "2026-12-19T12:58:06Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": true
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 2,
+    "reason": "Geraakt: actief misbruik.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "606c3f1ddd0d",
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+   "categories": [
+    "overheid"
+   ],
+   "region": "INT",
+   "published": "2026-12-19T12:24:27Z",
+   "updated": "2026-12-19T12:24:27Z",
+   "firstSeen": "2026-12-20T10:38:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+     "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+     "published": "2026-12-19T12:24:27Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Laag",
+   "priorityReason": "Geen directe actie herkend. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 2,
+    "reason": "Geraakt: overheid.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": true
+   },
+   "hasAnalysis": false
+  },
   {
    "id": "a325a7c33da2",
    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
