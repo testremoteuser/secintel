@@ -1,0 +1,98 @@
+{
+ "_uitleg": "Instellingen voor het bundelen van de Microsoft Security Update Guide. Elke run wordt elke gebundelde kwetsbaarheid opnieuw beoordeeld: komt er actief misbruik, een KEV-vermelding, kritieke prioriteit of een hoge score bij, dan wordt de kwetsbaarheid alsnog een los bericht. Een kwetsbaarheid is een los bericht als EEN van de regels hieronder geldt; de rest gaat in een bundel per dag en productgroep. Losse berichten staan ook als verwijzing in de bundel.",
+ "enabled": true,
+ "urlPrefix": "https://msrc.microsoft.com/update-guide/vulnerability/",
+ "standalone": {
+  "_actiefMisbruik": "Staat in CISA KEV of er is actief misbruik gemeld: altijd los.",
+  "exploited": true,
+  "_prioriteit": "Berichten met deze prioriteit blijven los.",
+  "priorities": [
+   "Kritiek",
+   "Hoog"
+  ],
+  "_minCvss": "Los vanaf deze CVSS-score (alleen als de score bekend is). Zet op null om uit te schakelen.",
+  "minCvss": 9.0,
+  "_minEpss": "Los vanaf deze kans op misbruik (EPSS, 0 tot 1). Zet op null om uit te schakelen.",
+  "minEpss": 0.1,
+  "_producten": "Los als de titel een van deze productnamen bevat (hoofdletterongevoelig). Verwijder een regel om dat product te bundelen.",
+  "products": [
+   "Microsoft 365",
+   "M365",
+   "Microsoft Office",
+   "Office",
+   "Word",
+   "Excel",
+   "Outlook",
+   "PowerPoint",
+   "Teams",
+   "OneDrive",
+   "SharePoint",
+   "Exchange",
+   "Windows",
+   "Entra",
+   "Intune",
+   "Defender",
+   "Purview"
+  ],
+  "_altijdBundelen": "Producten die gebundeld blijven, behalve bij misbruik, hoge prioriteit, hoge CVSS of hoge EPSS.",
+  "alwaysBundle": [
+   "Chromium"
+  ],
+  "_cves": "Handmatige lijst CVE-nummers die altijd los blijven.",
+  "cves": []
+ },
+ "_families": "Groepering binnen een bundel: [zoekwoord (regex), naam van de groep]. De eerste die past wint.",
+ "families": [
+  [
+   "^Chromium",
+   "Microsoft Edge (Chromium)"
+  ],
+  [
+   "Windows|HTTP\\.sys|NTLM|Hyper-V|NetBIOS",
+   "Windows"
+  ],
+  [
+   "Office|Word|Excel|Outlook|PowerPoint|SharePoint|Exchange|Teams|OneDrive|M365|Microsoft 365",
+   "Microsoft 365 en Office"
+  ],
+  [
+   "Entra",
+   "Entra ID"
+  ],
+  [
+   "Intune",
+   "Intune"
+  ],
+  [
+   "Defender",
+   "Defender"
+  ],
+  [
+   "Purview",
+   "Purview"
+  ],
+  [
+   "Copilot",
+   "Copilot"
+  ],
+  [
+   "Azure|Synapse|Dataverse|Aspire",
+   "Azure en clouddiensten"
+  ],
+  [
+   "\\.NET|Visual Studio|PowerShell",
+   "Ontwikkelaarstools"
+  ],
+  [
+   "Linux",
+   "Linux"
+  ]
+ ],
+ "fallbackFamily": "Overige Microsoft-producten",
+ "maxPerBundle": 30,
+ "_maxPerBundle": "Maximaal aantal kwetsbaarheden (gebundeld en los) in één bundelbericht.",
+ "refreshDays": 30,
+ "_refreshDays": "Zo ver terug worden EPSS-scores van gebundelde kwetsbaarheden elke run ververst.",
+ "nvdPerRun": 10,
+ "_nvdPerRun": "Maximaal aantal NVD-aanvragen per run voor gebundelde kwetsbaarheden zonder CVSS (NVD beperkt aanvragen zonder sleutel)."
+}

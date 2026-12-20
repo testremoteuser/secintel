@@ -83,7 +83,14 @@ EU_RX = rx(r"europe", r"european", r"europa", r"eu\b", r"enisa", r"cert-eu", r"e
 IDENTITY_DATA_RX = rx(r"entra", r"conditional access", r"mfa\b", r"oauth", r"token", r"identity", r"active directory", r"purview", r"data loss", r"sentinel", r"intune", r"defender")
 EXPLOITED_RX = rx(r"actively exploited", r"exploited in (?:the wild|attacks|zero)", r"under active (?:attack|exploitation)", r"actief misbruik", r"actief (?:wordt )?misbruikt", r"zero.?day.{0,30}exploit")
 COMMON_PRODUCT_RX = rx(r"microsoft", r"windows", r"exchange", r"azure", r"entra", r"sharepoint", r"office", r"fortinet", r"fortigate", r"cisco", r"citrix", r"netscaler", r"ivanti", r"vmware", r"palo alto", r"chrome", r"apple", r"linux", r"sap\b")
-SECURITY_RX = rx(r"secur", r"cyber", r"beveilig", r"privacy", r"hack", r"ransomware", r"phish", r"vulnerab", r"kwetsbaar", r"datalek", r"breach", r"malware", r"exploit", r"cve-\d")
+SECURITY_RX = rx(r"secur", r"cyber", r"beveilig", r"privacy", r"hack", r"ransomware", r"phish", r"vulnerab", r"kwetsbaar", r"datalek", r"breach", r"malware", r"exploit", r"cve-\d",
+                 r"gdpr", r"avg\b", r"persoonsgegevens", r"personal data", r"data protection", r"gegevensbescherming", r"nis ?2", r"ddos", r"supply.chain",
+                 r"zero.?day", r"botnet", r"spyware", r"identiteitsfraude", r"online fraud", r"encryptie", r"encryption", r"\bAI[- ](?:security|beveiliging)", r"prompt injection",
+                 r"oauth", r"\bentra\b", r"conditional access", r"microsoft defender", r"defender for", r"purview", r"backdoor", r"inloggegevens", r"credential", r"infostealer", r"threat actor",
+                 r"aanval(?:len)? op (?:de |een |het )?(?:ict|it-|systemen|netwerk|server|leverancier|software|cloud|dienstverlener)", r"cyberaanval", r"cyberincident", r"gehackt", r"gestolen gegevens", r"stolen data", r"identity theft", r"identiteitsdiefstal")
+# Grensgevallen: geen harde treffer, maar mogelijk wel relevant. Deze komen niet als artikel binnen maar in review-queue.json.
+REVIEW_RX = rx(r"storing", r"uitval", r"outage", r"offline", r"plat\b", r"boete", r"fine[sd]?\b", r"toezichthouder", r"regulator", r"wachtwoord", r"password", r"tweefactor", r"two-factor", r"\b2fa\b", r"\bmfa\b",
+               r"authenticat", r"digid", r"misconfigur", r"bucket", r"lekt?\b", r"leak", r"jailbreak", r"\bllm\b", r"chatbot", r"algoritme", r"\bict\b", r"cloud", r"gegevens", r"patiënt", r"identity", r"identiteit")
 CVE_RX = re.compile(r"CVE-\d{4}-\d{4,7}", re.I)
 
 
@@ -158,9 +165,11 @@ def find_duplicate(item, articles):
     when = parse_iso(item.get("published")) or now()
     cves = set(item.get("cves", []))
     for art in articles:
-        if any(canonical_url(s["url"]) == url for s in art["sources"]):
+        if art.get("kind") != "bundel" and any(canonical_url(s["url"]) == url for s in art["sources"]):
             return art
     for art in articles:
+        if art.get("kind") == "bundel":
+            continue  # bundels zijn nooit de basis van een ontdubbeling
         other = parse_iso(art.get("updated") or art.get("published")) or now()
         if abs((when - other).days) > 7:
             continue
@@ -188,6 +197,9 @@ def load_all():
         full = load(DATA / "articles" / f"{a['id']}.json", {})
         for k in LIGHT_DROP:
             a[k] = full.get(k) if full.get(k) is not None else ([] if k == "updates" else None)
+        a.pop("bundleCount", None)
+        if full.get("bundle"):
+            a["bundle"] = full["bundle"]
     return items
 
 
@@ -197,7 +209,9 @@ def save_all(articles):
     recent, archive = [], {}
     for a in articles:
         dump(DATA / "articles" / f"{a['id']}.json", a)
-        light = {k: v for k, v in a.items() if k not in LIGHT_DROP}
+        light = {k: v for k, v in a.items() if k not in LIGHT_DROP and k != "bundle"}
+        if a.get("bundle"):
+            light["bundleCount"] = sum(not i.get("standalone") for i in a["bundle"]["items"])
         light["hasAnalysis"] = bool(a.get("analysis"))
         stamp = a.get("updated") or a.get("published") or iso(now())
         if stamp >= cutoff or a.get("analysisType") == "handmatig":

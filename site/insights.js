@@ -52,6 +52,8 @@ const BRIEFS = {
 };
 
 const PRODUCTS = ["Exchange", "Entra", "SharePoint", "Windows", "Azure", "Defender", "Intune", "Fortinet", "Cisco", "Citrix", "Ivanti", "VMware", "Chrome", "Linux"];
+// Bundels van MSRC-kwetsbaarheden zijn geen incidenten: ze doen niet mee aan verbanden en onderwerpen.
+const plain = () => articles.filter(a => a.kind !== "bundel");
 const haystack = a => `${a.title} ${a.summary} ${a.original?.title || ""} ${a.original?.summary || ""}`;
 const productsOf = a => PRODUCTS.filter(p => new RegExp(`\\b${p}`, "i").test(haystack(a)));
 const themesOf = a => BRIEFS[a.id]?.themes || THEMES.filter(t => t.re.test(haystack(a))
@@ -67,7 +69,7 @@ const lawLink = (a, b) => (a.id === LAW) !== (b.id === LAW) && [a.id, b.id].incl
 // Waarom horen twee berichten bij elkaar? Sterkste reden eerst.
 function relations(a) {
   const mineThemes = themesOf(a), mineProducts = productsOf(a);
-  return articles.filter(b => b.id !== a.id).map(b => {
+  return plain().filter(b => b.id !== a.id).map(b => {
     const cve = a.cves.filter(c => b.cves.includes(c)), prod = mineProducts.filter(p => productsOf(b).includes(p)), th = mineThemes.filter(t => themesOf(b).includes(t));
     const why = [];
     if (cve.length) why.push(`Zelfde kwetsbaarheid: ${cve.join(", ")}`);
@@ -111,9 +113,9 @@ function bindInsights(a) {
 
 // ---- pagina Verbanden ----
 function storyline() {
-  const top = [...articles].sort(byImportance).filter(a => a.actionRequired).slice(0, 3);
+  const top = [...plain()].sort(byImportance).filter(a => a.actionRequired).slice(0, 3);
   if (!top.length) return null;
-  const common = THEMES.map(t => ({ t, n: articles.filter(a => themesOf(a).includes(t.key)).length })).filter(x => x.n > 1).sort((a, b) => b.n - a.n).slice(0, 2);
+  const common = THEMES.map(t => ({ t, n: plain().filter(a => themesOf(a).includes(t.key)).length })).filter(x => x.n > 1).sort((a, b) => b.n - a.n).slice(0, 2);
   return { common, top: top.map(a => ({ a, ask: briefOf(a).ask })) };
 }
 const storyText = s => ["De rode draad", ...s.common.map(c => `- ${c.t.name}: ${c.n} berichten. ${c.t.lesson}`), "", "Wat we vragen", ...s.top.map((x, i) => `${i + 1}. ${shortName(x.a)} (${x.a.priority}): ${x.ask}`)].join("\n");
@@ -127,7 +129,7 @@ function storyBox() {
 }
 let focus = null;
 function connectionsPage() {
-  const items = [...articles].sort(byImportance).slice(0, 12);
+  const items = [...plain()].sort(byImportance).slice(0, 12);
   const used = THEMES.filter(t => items.some(a => themesOf(a).includes(t.key)));
   const row = 52, height = Math.max(items.length, used.length) * row + 8;
   const y = (i, n) => (height - n * row) / 2 + i * row + row / 2;
@@ -141,7 +143,7 @@ function connectionsPage() {
   const themeActive = t => !focus || t.key === focus || items.some(a => a.id === focus && themesOf(a).includes(t.key));
   const picked = items.find(a => a.id === focus);
   const cards = used.filter(themeActive).map(t => {
-    const list = articles.filter(a => themesOf(a).includes(t.key)).sort(byImportance);
+    const list = plain().filter(a => themesOf(a).includes(t.key)).sort(byImportance);
     return `<section class="box"><h2>${t.name} <span class="muted">${list.length} ${list.length === 1 ? "bericht" : "berichten"}</span></h2><p>${t.plain}</p>
       <dl><dt>De les</dt><dd>${t.lesson}</dd><dt>Zo zeg je het</dt><dd>"${t.say}"</dd></dl>
       <ul class="rel">${list.slice(0, 6).map(a => `<li><a href="#/a/${esc(a.id)}">${esc(a.title)}</a><span class="muted">${esc(a.priority)}</span></li>`).join("")}</ul></section>`;

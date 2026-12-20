@@ -37,7 +37,7 @@ const groupOf = a => GROUPS.find(g => g[2].some(c => a.categories.includes(c))) 
 const label = a => { const g = groupOf(a); return `<span class="tag g-${g[0]}">${g[1]}</span>`; };
 const meta = a => {
   const m = my(a.id);
-  return `<div class="meta">${label(a)}<span class="p ${esc(a.priority)}">${esc(a.priority)}</span>${m.action === "done" ? "<span>Actie afgerond</span>" : actionOpen(a) ? "<span>Actie vereist</span>" : ""}${m.fav ? "<span>Opgeslagen</span>" : ""}</div>`;
+  return `<div class="meta">${label(a)}${a.kind === "bundel" ? `<span class="tag">Bundel · ${esc(a.bundleCount ?? "")} kwetsbaarheden</span>` : ""}<span class="tag" title="Afgeleid uit het soort bronnen; geen oordeel over de inhoud">${esc(certainty(a))}</span><span class="p ${esc(a.priority)}">${esc(a.priority)}</span>${m.action === "done" ? "<span>Actie afgerond</span>" : actionOpen(a) ? "<span>Actie vereist</span>" : ""}${m.fav ? "<span>Opgeslagen</span>" : ""}</div>`;
 };
 const foot = a => `<div class="foot">${esc(a.sources[0].name)}${a.sources.length > 1 ? ` en ${a.sources.length - 1} andere` : ""} · ${fmt(a.published)} · relevantie ${a.relevance.score}/5</div>`;
 const card = a => `<article class="card g-${groupOf(a)[0]}${my(a.id).read ? " read" : ""}">${meta(a)}<a class="t" href="#/a/${esc(a.id)}">${esc(a.title)}</a><p>${esc(a.summary)}</p>${foot(a)}</article>`;
@@ -148,6 +148,49 @@ const dl = pairs => `<dl>${pairs.filter(p => p[1]).map(([k, v]) => `<dt>${k}</dt
 const box = (title, body, cls = "") => `<section class="box ${cls}"><h2>${title}</h2>${body}</section>`;
 const sentences = t => String(t || "").split(/(?<=[.!?])\s+(?=[A-Z0-9])/).filter(Boolean);
 
+function certainty(a) {
+  if (a.kind === "bundel") return "Officiële bron (MSRC)";
+  if (a.analysisType === "handmatig" || a.analysisType === "ai") return "Analyse";
+  const src = a.sources || [];
+  if (src.some(s => s.primary && ["officieel", "CERT"].includes(s.type))) return "Bevestigd door officiële bron";
+  return src.length >= 2 ? "Door meerdere bronnen gemeld" : "Voorlopig: één bron";
+}
+
+function bundleHtml(b) {
+  const bundled = b.items.filter(i => !i.standalone).length;
+  const products = [...new Set(b.items.flatMap(i => i.products?.length ? i.products : []))].sort();
+  const num = (v, f) => v == null ? "niet beschikbaar" : f(v);
+  const row = i => `<li data-q="${esc([i.cve, i.title, ...(i.products || []), ...(i.kb || [])].join(" ").toLowerCase())}" data-prio="${esc(i.priority)}" data-prod="${esc((i.products || []).join("|"))}">
+    <div class="meta"><a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.cve)}</a><span class="p ${esc(i.priority)}">${esc(i.priority)}</span>${i.kev ? '<span class="tag">CISA KEV</span>' : ""}${i.exploited && !i.kev ? '<span class="tag">Misbruik gemeld</span>' : ""}</div>
+    <div>${esc(i.title)}</div>
+    <p class="muted">Gepubliceerd ${esc(fmt(i.published))}. Producten: ${i.products?.length ? esc(i.products.join(", ")) : "niet in de feed"}. KB: ${i.kb?.length ? esc(i.kb.join(", ")) : "niet in de feed"}.
+    CVSS: ${num(i.cvss, v => esc(v) + (i.cvssVector ? " (" + esc(i.cvssVector) + ")" : ""))}. EPSS: ${num(i.epss, v => (v * 100).toFixed(1) + "%")}. Relevantie ${esc(i.relevance?.score ?? "?")}/5: ${esc((i.relevance?.reason || "").replace(/^Geraakt: /, ""))}</p>
+    ${i.assessment ? `<details><summary>Beoordeling per as</summary><ul><li>Ernst: ${esc(i.assessment.severity)}</li><li>Misbruik: ${esc(i.assessment.exploitation)}</li><li>Kans: ${esc(i.assessment.likelihood)}</li><li>Relevantie: ${esc(i.assessment.relevance)}</li><li>Prioriteit: ${esc(i.assessment.priority)}</li></ul></details>` : ""}
+    <p class="muted">${i.articleId ? `<a href="#/a/${esc(i.articleId)}">Los bericht${i.standalone ? " (" + esc(i.standalone) + ")" : ""}</a> · ` : "Alleen in deze bundel · "}<a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">Officiële MSRC-pagina</a> · <a href="https://nvd.nist.gov/vuln/detail/${esc(i.cve)}" target="_blank" rel="noopener noreferrer">NVD</a></p></li>`;
+  return box("Kwetsbaarheden in deze bundel", `<p>Deze bundel bevat ${b.items.length} kwetsbaarheden (${bundled} alleen hier, ${b.items.length - bundled} ook als los bericht), gepubliceerd op ${esc(fmt(b.day))}${b.patchTuesday ? " (Patch Tuesday)" : ""}, categorie ${esc(b.group)}${b.parts > 1 ? `, deel ${b.part} van ${b.parts}` : ""}. Wat niet in de feed staat, laten we leeg in plaats van het te schatten.</p>
+    <div class="filters"><label>Zoek <input type="search" id="bq" placeholder="CVE, product of KB"></label>
+    <label>Prioriteit <select id="bprio"><option value="">Alle</option>${["Kritiek", "Hoog", "Gemiddeld", "Laag"].map(p => `<option>${p}</option>`).join("")}</select></label>
+    <label>Product <select id="bprod"><option value="">Alle</option>${products.map(p => `<option>${esc(p)}</option>`).join("")}</select></label>
+    <span class="muted" id="bcount" aria-live="polite"></span></div><ul class="rel" id="blist">${b.items.map(row).join("")}</ul>`);
+}
+
+function bindBundle() {
+  const list = $("#blist");
+  if (!list) return;
+  const apply = () => {
+    const q = $("#bq").value.trim().toLowerCase(), prio = $("#bprio").value, prod = $("#bprod").value;
+    let n = 0;
+    list.querySelectorAll(":scope > li").forEach(li => {
+      const show = (!q || li.dataset.q.includes(q)) && (!prio || li.dataset.prio === prio) && (!prod || li.dataset.prod.split("|").includes(prod));
+      li.hidden = !show;
+      n += show;
+    });
+    $("#bcount").textContent = `${n} van ${list.children.length} zichtbaar`;
+  };
+  ["input", "change"].forEach(ev => ["#bq", "#bprio", "#bprod"].forEach(id => $(id).addEventListener(ev, apply)));
+  apply();
+}
+
 function analysisHtml(x) {
   const h = x.happened, t = x.technical;
   const measures = ["Preventie", "Detectie", "Respons", "Herstel"].map(p => {
@@ -178,13 +221,13 @@ async function articlePage(id) {
   const m = my(id), r = a.relevance;
   const btn = (k, on, label) => `<button data-toggle="${k}" aria-pressed="${!!on}">${label}</button>`;
   const yes = v => v ? "ja" : "nee";
-  const origin = { handmatig: "Deze analyse is door Claude geschreven bij het bouwen van het platform, op basis van de bronnen onderaan. Controleer configuratiestappen vóór gebruik.", ai: "Deze analyse is automatisch door AI gemaakt en niet door een mens gecontroleerd. Verifieer configuratiestappen met de documentatie.", automatisch: "Alleen automatisch verzameld en gecategoriseerd. Voor dit bericht is nog geen uitgebreide analyse gemaakt." };
+  const origin = { handmatig: "Deze analyse is door Claude geschreven bij het bouwen van het platform, op basis van de bronnen onderaan. Controleer configuratiestappen vóór gebruik.", ai: "Deze analyse is automatisch door AI gemaakt en niet door een mens gecontroleerd. Verifieer configuratiestappen met de documentatie.", automatisch: a.kind === "bundel" ? "Dit is een automatisch samengestelde bundel van kwetsbaarheden uit de Microsoft Security Update Guide, geen los incident. Er is geen analyse gemaakt." : "Alleen automatisch verzameld en gecategoriseerd. Voor dit bericht is nog geen uitgebreide analyse gemaakt." };
   return `<p><a href="#/feed">Terug naar nieuws</a></p>
   <div class="article">${meta(a)}
   <h1>${esc(a.title)}</h1><nav class="jump" id="jump" aria-label="Op deze pagina"></nav>
   ${box("In het kort", list(sentences(a.summary)))}
   ${a.original ? `<p class="warn">Automatisch vertaald uit het Engels, dit kan fouten bevatten. Oorspronkelijke titel: ${esc(a.original.title)}</p>` : ""}
-  ${insightBoxes(a)}
+  ${a.kind === "bundel" ? "" : insightBoxes(a)}
   <div class="filters">${btn("read", m.read, "Gelezen")}${btn("fav", m.fav, "Opslaan")}${btn("open", m.action === "open", "Actie vereist")}${btn("done", m.action === "done", "Actie afgerond")}</div>
   ${box("Gegevens", dl([["Publicatiedatum", fmt(a.published)], ["Datum gebeurtenis", /^\d{4}-\d{2}-\d{2}$/.test(a.eventDate) ? fmt(a.eventDate) : esc(a.eventDate || "onbekend")], ["Laatste update", fmt(a.updated)], ["Bron", link(a.sources[0].url, a.sources[0].name)],
     ["Status wetgeving", a.legalStatus && a.legalStatus !== "niet van toepassing" ? esc(a.legalStatus) : ""], ["Waarom deze prioriteit", esc(a.priorityReason)],
@@ -192,16 +235,17 @@ async function articlePage(id) {
     ["Kans op misbruik", [a.likelihood?.kev ? "staat in CISA KEV" : "", a.likelihood?.exploitedReported ? "misbruik gemeld" : "", a.likelihood?.epss != null ? `EPSS ${(a.likelihood.epss * 100).toFixed(1)}%` : ""].filter(Boolean).join(", ") || "geen misbruik gemeld in de bronnen"],
     ["Impact", esc(a.impact)], ["Relevantie", `${esc(r.reason)}<br><span class="muted">Microsoft: ${yes(r.microsoft)} · NL: ${yes(r.nl)} · EU: ${yes(r.eu)} · Overheid: ${yes(r.government)}</span>`], ["Categorieën", a.categories.map(c => esc(CATS[c] || c)).join(", ")]]))}
   <div class="warn">${origin[a.analysisType] || ""}</div>
+  ${full.bundle ? bundleHtml(full.bundle) : ""}
   ${full.analysis ? analysisHtml(full.analysis) : ""}
   ${box("Mijn notities", `<textarea id="note" aria-label="Notities" placeholder="Geen klant- of tenantgevoelige gegevens">${esc(m.note)}</textarea><span class="muted">Wordt bewaard in deze browser.</span>`)}
   ${box("Bronnen", `<ul>${a.sources.map((s, i) => `<li>${link(s.url, s.title)}<br><span class="muted">${esc(s.name)} · ${fmt(s.published)} · ${s.primary ? "primaire" : "secundaire"} bron · betrouwbaarheid ${esc(s.reliability)}/5${i === 0 ? " · basis van dit bericht" : ""}</span></li>`).join("")}${(full.analysis?.docs || []).map(d => `<li>${link(d.url, d.title)}<br><span class="muted">Technische documentatie</span></li>`).join("")}</ul>`
     + (full.updates?.length ? `<h3>Updates</h3><ul>${full.updates.map(u => `<li>${fmt(u.date)}: ${esc(u.note)}</li>`).join("")}</ul>` : ""))}</div>`;
 }
 
-const SHORT = { "Leg het uit alsof ik 5 jaar oud ben": "Simpel uitgelegd", "Wat is er precies gebeurd?": "Wat gebeurde", "Praktijkvoorbeeld": "Praktijk", "Technische analyse": "Techniek", "Welke maatregelen kan ik treffen?": "Maatregelen", "Wat moet ik hiermee vanuit mijn functie?": "Jouw actie", "Mijn notities": "Notities", "Uitleg voor management": "Voor management" };
+const SHORT = { "Leg het uit alsof ik 5 jaar oud ben": "Simpel uitgelegd", "Wat is er precies gebeurd?": "Wat gebeurde", "Praktijkvoorbeeld": "Praktijk", "Technische analyse": "Techniek", "Welke maatregelen kan ik treffen?": "Maatregelen", "Wat moet ik hiermee vanuit mijn functie?": "Jouw actie", "Kwetsbaarheden in deze bundel": "Kwetsbaarheden", "Mijn notities": "Notities", "Uitleg voor management": "Voor management" };
 function bindArticle(id) {
   const art = articles.find(x => x.id === id);
-  if (art) bindInsights(art);
+  if (art) { bindInsights(art); bindBundle(); }
   document.querySelectorAll(".article section.box").forEach(sec => {
     const title = sec.querySelector("h2").textContent;
     const b = document.createElement("button");
@@ -244,14 +288,19 @@ function bindFollowUp() {
   });
 }
 
+let health = {};
+let review = [];
+const VALID = { bewezen: "feed gelezen en geldig", "bewezen-door-run": "werkt in dagelijkse run", indirect: "indirect aannemelijk, nog niet bevestigd", "geen-feed": "geen feed beschikbaar", "niet-werkend": "werkt niet", geblokkeerd: "geblokkeerd (403), niet omzeild" };
+
 function sourcesPage() {
   const st = Object.fromEntries((status.sources || []).map(s => [s.id, s]));
   return `<h1>Bronnen</h1>
   <p>Dit overzicht laat zien wat bij de laatste run echt is gecontroleerd. Volledige dekking van al het securitynieuws is niet mogelijk.</p>
   <p class="muted">Laatste run: ${status.lastRun ? fmt(status.lastRun, true) : "nog niet uitgevoerd"} · AI-analyse: ${status.aiEnabled ? "aan" : "uit"} · Toevoegen, uitschakelen of verwijderen: bewerk <code>pipeline/sources.json</code> in je repository ("enabled": false schakelt uit).</p>
   ${status.errors?.length ? `<details><summary>${status.errors.length} meldingen bij de laatste run</summary>${list(status.errors)}</details>` : ""}
-  <div class="tw"><table><tr><th>Bron</th><th>Regio</th><th>Type</th><th>Onderwerp</th><th>Betrouwb.</th><th>Primair</th><th>Status</th><th>Laatste succes</th></tr>
-  ${sources.map(s => { const x = st[s.id] || {}; return `<tr><td>${link(s.url, s.name)}</td><td>${esc(s.region)}</td><td>${esc(s.sourceType)}</td><td>${esc(CATS[s.topic] || "algemeen")}</td><td>${s.reliability}/5</td><td>${s.primary ? "ja" : "nee"}</td><td>${esc(!s.enabled ? "uit" : x.state || "nog niet gecontroleerd")}${x.note ? `<br><span class="muted">${esc(x.note)}</span>` : ""}</td><td>${x.lastSuccess ? fmt(x.lastSuccess, true) : "–"}</td></tr>`; }).join("")}</table></div>`;
+  ${review.length ? `<details id="review"><summary>${review.length} grensgevallen handmatig te beoordelen (geen artikel geworden)</summary><p class="muted">Berichten van gefilterde bronnen zonder harde securityterm maar met een zwak signaal. Ze staan niet in de nieuwslijst. Beoordeel ze zelf; wil je zulke berichten van een bron altijd opnemen, zet dan <code>"filter": false</code> bij die bron.</p><ul class="rel">${review.slice(0, 50).map(i => `<li>${link(i.url, i.title)} <span class="muted">· ${esc(i.source)} · ${esc(i.region)} · ${i.published ? fmt(i.published) : ""}</span></li>`).join("")}</ul></details>` : ""}
+  <div class="tw"><table><tr><th>Bron</th><th>Regio</th><th>Type</th><th>Onderwerp</th><th>Betrouwb.</th><th>Primair</th><th>Status</th><th>Laatste run</th><th>Beschikbaarheid en activiteit</th><th>Laatste succes</th></tr>
+  ${sources.map(s => { const x = st[s.id] || {}; return `<tr><td>${link(s.url, s.name)}</td><td>${esc(s.region)}</td><td>${esc(s.sourceType)}</td><td>${esc(CATS[s.topic] || "algemeen")}</td><td>${s.reliability}/5</td><td>${s.primary ? "ja" : "nee"}</td><td>${esc(!s.enabled ? "uit" : x.state || "nog niet gecontroleerd")}${x.note ? `<br><span class="muted">${esc(x.note)}</span>` : ""}${s.validation ? `<br><span class="muted">Validatie: ${esc(VALID[s.validation] || s.validation)}${s.validationNote ? ". " + esc(s.validationNote) : ""}</span>` : ""}</td><td>${x.counts ? `${x.counts.found} gevonden, ${x.counts.kept} in venster, ${x.new ?? 0} nieuw, ${x.merged ?? 0} dubbel${x.newestItem ? `<br><span class="muted">nieuwste bericht ${fmt(x.newestItem)}</span>` : ""}` : "–"}</td><td>${health[s.id] ? `Beschikbaarheid: ${esc(health[s.id].availability || "–")}<br>Activiteit: ${esc(health[s.id].activity || "–")}<br><span class="muted">${health[s.id].newTotal} nieuw in ${health[s.id].runs} runs</span>` : "–"}</td><td>${x.lastSuccess ? fmt(x.lastSuccess, true) : "–"}</td></tr>`; }).join("")}</table></div>`;
 }
 
 async function route(keepScroll) {
@@ -287,6 +336,8 @@ async function route(keepScroll) {
     if (Object.keys(mine).some(id => !have.has(id)) && archives.length) await loadArchive();
     addEventListener("hashchange", () => { shown = 30; route(); });
     route();
+    json("data/source-health.json").then(h => { health = h.sources || {}; if (location.hash.startsWith("#/bronnen")) route(true); }).catch(() => {});  // optioneel: bestaat pas na de eerste run met monitoring
+    json("data/review-queue.json").then(r => { review = r.items || []; if (location.hash.startsWith("#/bronnen")) route(true); }).catch(() => {});
   } catch (e) {
     app.textContent = "De gegevens konden niet worden geladen: " + e.message;
   }
