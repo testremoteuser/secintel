@@ -1,0 +1,270 @@
+{
+ "id": "9251a3cdfb52",
+ "kind": "bundel",
+ "title": "Microsoft Security Update Guide 15 december 2026: Ontwikkelaarstools (6 kwetsbaarheden)",
+ "summary": "Dit is een bundel, geen los incident. Op 15 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Ontwikkelaarstools. Deze bundel bevat er 6: 6 alleen hier (6x Gemiddeld) . Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-15T16:00:00Z",
+ "updated": "2026-12-15T16:00:00Z",
+ "firstSeen": "2026-12-20T19:42:00Z",
+ "eventDate": "2026-12-15",
+ "sources": [
+  {
+   "name": "Microsoft Security Update Guide",
+   "type": "leverancier",
+   "reliability": 4,
+   "primary": true,
+   "url": "https://msrc.microsoft.com/update-guide",
+   "title": "Microsoft Security Update Guide",
+   "published": "2026-12-15T16:00:00Z"
+  }
+ ],
+ "cves": [
+  "CVE-2026-119975",
+  "CVE-2026-121669",
+  "CVE-2026-121674",
+  "CVE-2026-62801",
+  "CVE-2026-96225",
+  "CVE-2026-96234"
+ ],
+ "severity": {
+  "cvss": 8.8,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Bundel van kwetsbaarheden zonder actief misbruik of kritieke ernst; die staan los. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Microsoft-ecosysteem (bundel).",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ },
+ "bundle": {
+  "day": "2026-12-15",
+  "group": "Ontwikkelaarstools",
+  "part": 1,
+  "parts": 1,
+  "patchTuesday": false,
+  "items": [
+   {
+    "cve": "CVE-2026-119975",
+    "title": "CVE-2026-119975 Visual Studio Code Remote Code Execution Vulnerability",
+    "group": "Ontwikkelaarstools",
+    "products": [
+     "Visual Studio Code"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119975",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": 8.8,
+    "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "epss": 0.00979,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "37c34e4a12f7",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS 8.8 (hoog), vector CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H.",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 1.0% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": "2026-12-20T19:42:27Z"
+   },
+   {
+    "cve": "CVE-2026-121669",
+    "title": "CVE-2026-121669 PowerShell Information Disclosure Vulnerability",
+    "group": "Ontwikkelaarstools",
+    "products": [
+     "PowerShell"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121669",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00657,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "3f05595e8ffc",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.7% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-121674",
+    "title": "CVE-2026-121674 PowerShell Information Disclosure Vulnerability",
+    "group": "Ontwikkelaarstools",
+    "products": [
+     "PowerShell"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121674",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00693,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "0126fefedcd6",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.7% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-62801",
+    "title": "CVE-2026-62801 Microsoft PowerShell Security Feature Bypass Vulnerability",
+    "group": "Ontwikkelaarstools",
+    "products": [
+     "Microsoft PowerShell"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62801",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00793,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "2e54c7bae372",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.8% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-96225",
+    "title": "CVE-2026-96225 .NET Elevation of Privilege Vulnerability",
+    "group": "Ontwikkelaarstools",
+    "products": [
+     ".NET"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96225",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00401,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "8f4a9c3b9ca9",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-96234",
+    "title": "CVE-2026-96234 .NET Information Disclosure Vulnerability",
+    "group": "Ontwikkelaarstools",
+    "products": [
+     ".NET"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96234",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00321,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "e109a1ae2383",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.3% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   }
+  ]
+ }
+}

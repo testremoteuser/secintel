@@ -1,0 +1,162 @@
+{
+ "id": "9102bbd0f5a1",
+ "kind": "bundel",
+ "title": "Microsoft Security Update Guide 19 december 2026: Microsoft Edge (Chromium) (3 kwetsbaarheden)",
+ "summary": "Dit is een bundel, geen los incident. Op 19 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 3: 3 alleen hier (3x Gemiddeld) . Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-19T05:53:06Z",
+ "updated": "2026-12-19T05:53:15Z",
+ "firstSeen": "2026-12-20T19:42:00Z",
+ "eventDate": "2026-12-19",
+ "sources": [
+  {
+   "name": "Microsoft Security Update Guide",
+   "type": "leverancier",
+   "reliability": 4,
+   "primary": true,
+   "url": "https://msrc.microsoft.com/update-guide",
+   "title": "Microsoft Security Update Guide",
+   "published": "2026-12-19T05:53:06Z"
+  }
+ ],
+ "cves": [
+  "CVE-2026-153128",
+  "CVE-2026-153233",
+  "CVE-2026-153311"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Bundel van kwetsbaarheden zonder actief misbruik of kritieke ernst; die staan los. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Microsoft-ecosysteem (bundel).",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ },
+ "bundle": {
+  "day": "2026-12-19",
+  "group": "Microsoft Edge (Chromium)",
+  "part": 1,
+  "parts": 1,
+  "patchTuesday": false,
+  "items": [
+   {
+    "cve": "CVE-2026-153128",
+    "title": "Chromium CVE-2026-153128: Use after free in SidePanel in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "Information published.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153128",
+    "published": "2026-12-19T05:53:06Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00642,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "8b930e33a83f",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153233",
+    "title": "Chromium CVE-2026-153233: Use after free in Canvas in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "Information published.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153233",
+    "published": "2026-12-19T05:53:11Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00575,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "dba84d1588f9",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153311",
+    "title": "Chromium CVE-2026-153311: Information leak in Paint in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "Information published.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153311",
+    "published": "2026-12-19T05:53:15Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00349,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "59b7afbd640b",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.3% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   }
+  ]
+ }
+}

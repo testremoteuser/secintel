@@ -1,0 +1,43 @@
+{
+ "id": "d01a38becf65",
+ "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+ "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-18T20:11:56Z",
+ "updated": "2026-12-18T20:11:56Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Dark Reading",
+   "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+   "published": "2026-12-18T20:11:56Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "42325d9d24da",
+ "title": "Microsoft vervroegt overstap op postquantumcryptografie naar 2027",
+ "summary": "Microsoft wil zijn overstap naar postquantumcryptografie vervroegen. Eerst wilde het bedrijf zijn kritieke diensten in 2029 overzetten op de robuustere encryptiestandaarden, maar nu wil het dat al in 2027 doen. De techgigant waarschuwde onlangs samen met andere partijen dat de huidige encryptiemethodes door AI niet…",
+ "categories": [
+  "microsoft"
+ ],
+ "region": "NL",
+ "published": "2026-12-18T20:04:46Z",
+ "updated": "2026-12-18T20:04:46Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255824/microsoft-vervroegt-overstap-op-postquantumcryptografie-naar-2027.html",
+   "title": "Microsoft vervroegt overstap op postquantumcryptografie naar 2027",
+   "published": "2026-12-18T20:04:46Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, Nederland.",
+  "microsoft": true,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

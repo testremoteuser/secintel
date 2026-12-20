@@ -1,0 +1,46 @@
+{
+ "id": "7c80a6915887",
+ "title": "AP: overheid en bedrijven negeren mensen die inzage in hun gegevens willen",
+ "summary": "Van alle klachten die de Autoriteit Persoonsgegevens (AP) jaarlijks krijgt, gaan er ongeveer tweeduizend over organisaties die privacyrechten van mensen schenden. Mensen trekken vooral aan de bel bij de AP wanneer organisaties geen gehoor geven aan het verzoek om hun eigen gegevens in te zien. Dat blijkt uit onderzoek…",
+ "categories": [
+  "wet-nl",
+  "overheid"
+ ],
+ "region": "NL",
+ "published": "2026-12-10T07:30:00Z",
+ "updated": "2026-12-10T07:30:00Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Autoriteit Persoonsgegevens",
+   "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-overheid-en-bedrijven-negeren-mensen-die-inzage-in-hun-gegevens-willen",
+   "title": "AP: overheid en bedrijven negeren mensen die inzage in hun gegevens willen",
+   "published": "2026-12-10T07:30:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Nederland, overheid.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": true
+ }
+}

@@ -1,0 +1,1107 @@
+{
+ "id": "534845c6fbe2",
+ "kind": "bundel",
+ "title": "Microsoft Security Update Guide 18 december 2026: Microsoft Edge (Chromium), deel 5 van 8 (30 kwetsbaarheden)",
+ "summary": "Dit is een bundel, geen los incident. Op 18 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 30 alleen hier (30x Gemiddeld) . Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-18T16:00:00Z",
+ "updated": "2026-12-18T16:00:00Z",
+ "firstSeen": "2026-12-20T19:42:00Z",
+ "eventDate": "2026-12-18",
+ "sources": [
+  {
+   "name": "Microsoft Security Update Guide",
+   "type": "leverancier",
+   "reliability": 4,
+   "primary": true,
+   "url": "https://msrc.microsoft.com/update-guide",
+   "title": "Microsoft Security Update Guide",
+   "published": "2026-12-18T16:00:00Z"
+  }
+ ],
+ "cves": [
+  "CVE-2026-153222",
+  "CVE-2026-153223",
+  "CVE-2026-153224",
+  "CVE-2026-153225",
+  "CVE-2026-153228",
+  "CVE-2026-153229",
+  "CVE-2026-153230",
+  "CVE-2026-153231",
+  "CVE-2026-153232",
+  "CVE-2026-153234",
+  "CVE-2026-153235",
+  "CVE-2026-153236",
+  "CVE-2026-153238",
+  "CVE-2026-153239",
+  "CVE-2026-153240",
+  "CVE-2026-153242",
+  "CVE-2026-153243",
+  "CVE-2026-153244",
+  "CVE-2026-153245",
+  "CVE-2026-153246",
+  "CVE-2026-153247",
+  "CVE-2026-153248",
+  "CVE-2026-153249",
+  "CVE-2026-153250",
+  "CVE-2026-153251",
+  "CVE-2026-153252",
+  "CVE-2026-153253",
+  "CVE-2026-153254",
+  "CVE-2026-153255",
+  "CVE-2026-153256"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Bundel van kwetsbaarheden zonder actief misbruik of kritieke ernst; die staan los. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Microsoft-ecosysteem (bundel).",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ },
+ "bundle": {
+  "day": "2026-12-18",
+  "group": "Microsoft Edge (Chromium)",
+  "part": 5,
+  "parts": 8,
+  "patchTuesday": false,
+  "items": [
+   {
+    "cve": "CVE-2026-153222",
+    "title": "Chromium CVE-2026-153222: Type confusion in Workers in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153222",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00357,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "ca55b690dd03",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153223",
+    "title": "Chromium CVE-2026-153223: Missing authorization in PDF in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153223",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00209,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "88fe52d05a71",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.2% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153224",
+    "title": "Chromium CVE-2026-153224: Race condition in Turbolev in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153224",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00424,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "6d1d83fb8a65",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153225",
+    "title": "Chromium CVE-2026-153225: Use after free in Media in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153225",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00642,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "df4fcf2d9b94",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153228",
+    "title": "Chromium CVE-2026-153228: Use after free in Safebrowsing in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153228",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00642,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "3be2ceb72688",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153229",
+    "title": "Chromium CVE-2026-153229: Use after free in WebGL in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153229",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00642,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "bad285bbc1f2",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153230",
+    "title": "Chromium CVE-2026-153230: Use after free in Blink in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153230",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00575,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "fc8ea88924b6",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153231",
+    "title": "Chromium CVE-2026-153231: Type confusion in XML in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153231",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00237,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "68776cb5b051",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.2% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153232",
+    "title": "Chromium CVE-2026-153232: Buffer overflow in Tint in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153232",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00699,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "acf8934b552c",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.7% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153234",
+    "title": "Chromium CVE-2026-153234: Out of bounds read in Video in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153234",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00383,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "79aa056640f7",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153235",
+    "title": "Chromium CVE-2026-153235: Use after free in DOM in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153235",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00575,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "0401a6b0baec",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153236",
+    "title": "Chromium CVE-2026-153236: Use after free in Safebrowsing in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153236",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00642,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "fa07ad7dd9d0",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153238",
+    "title": "Chromium CVE-2026-153238: Use after free in Paint in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153238",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00575,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "1c8db072516c",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153239",
+    "title": "Chromium CVE-2026-153239: Buffer overflow in Device in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153239",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00276,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "a179bc27a50a",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.3% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153240",
+    "title": "Chromium CVE-2026-153240: Incomplete cleanup in Simple in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153240",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00417,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "fe87b6c4c550",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153242",
+    "title": "Chromium CVE-2026-153242: Use after free in Layout in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153242",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00575,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "8f6cc929c742",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153243",
+    "title": "Chromium CVE-2026-153243: Use after free in Permissions in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153243",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00642,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "c441cb879f66",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153244",
+    "title": "Chromium CVE-2026-153244: Buffer overflow in V8 in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153244",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00626,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "d014892f964e",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153245",
+    "title": "Chromium CVE-2026-153245: Use after free in Omnibox in Google Chrome on on Windows",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153245",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00642,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "41a1967f69d1",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153246",
+    "title": "Chromium CVE-2026-153246: Privilege elevation in Sandbox in Google Chrome on on Mac",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153246",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00385,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "42744a4c63b3",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153247",
+    "title": "Chromium CVE-2026-153247: Use after free in Inline in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153247",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00575,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "0c8d24025c2e",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153248",
+    "title": "Chromium CVE-2026-153248: Use after free in Animation in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153248",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00575,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "34e40637c062",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153249",
+    "title": "Chromium CVE-2026-153249: Type confusion in V8 in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153249",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00627,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "a6a19e06e77c",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153250",
+    "title": "Chromium CVE-2026-153250: Use after free in DOM in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153250",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00575,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "3c36df9cdea1",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153251",
+    "title": "Chromium CVE-2026-153251: Use after free in Desktop in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153251",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00593,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "21d1e0a9c45f",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153252",
+    "title": "Chromium CVE-2026-153252: Use after free in Editing in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153252",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00575,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "dde1a1aa5ce0",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153253",
+    "title": "Chromium CVE-2026-153253: Race condition in V8 in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153253",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00473,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "0dfa0881ea2e",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.5% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153254",
+    "title": "Chromium CVE-2026-153254: Origin validation error in Downloads in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153254",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00253,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "db079c269f80",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.3% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153255",
+    "title": "Chromium CVE-2026-153255: Use after free in FileSystem in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153255",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00642,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "c65c6d4d3555",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-153256",
+    "title": "Chromium CVE-2026-153256: Use after free in TabStrip in Google Chrome",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153256",
+    "published": "2026-12-18T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00642,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "21eb2fd449bc",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   }
+  ]
+ }
+}

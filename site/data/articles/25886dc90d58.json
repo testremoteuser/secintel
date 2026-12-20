@@ -1,0 +1,45 @@
+{
+ "id": "25886dc90d58",
+ "title": "AP wil Europese aanpak van verboden AI-uitkleedapps",
+ "summary": "Er geldt al een Europees verbod, maar AI-uitkleedapps zijn nog steeds op grote schaal beschikbaar. Dat blijkt uit de eerste melding die de Autoriteit Persoonsgegevens (AP) heeft ontvangen sinds het verbod op 2 december 2026 is ingegaan. De melding gaat over 19 websites en 8 AI-modellen waarmee mensen seksueel…",
+ "categories": [
+  "wet-nl"
+ ],
+ "region": "NL",
+ "published": "2026-12-18T07:00:00Z",
+ "updated": "2026-12-18T07:00:00Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Autoriteit Persoonsgegevens",
+   "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps",
+   "title": "AP wil Europese aanpak van verboden AI-uitkleedapps",
+   "published": "2026-12-18T07:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

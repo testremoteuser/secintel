@@ -1,0 +1,46 @@
+{
+ "id": "6579e742134e",
+ "title": "Case update: DIVD-2026-00014 - When, not if...",
+ "summary": "Last event: 25 Nov 2026 - Full disclosure, publication of [the report of the forensic investigation of the hack](/DIVD-2026-00014/full_disclosure/) based on the technical investigation",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-11-25T00:00:00Z",
+ "updated": "2026-11-25T00:00:00Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "DIVD CSIRT",
+   "url": "https://csirt.divd.nl/cases/DIVD-2026-00014/",
+   "title": "Case update: DIVD-2026-00014 - When, not if...",
+   "published": "2026-11-25T00:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

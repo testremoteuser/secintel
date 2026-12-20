@@ -7,7 +7,7 @@
  ],
  "region": "NL",
  "published": "2026-12-17T12:37:00Z",
- "updated": "2026-12-17T12:37:00Z",
+ "updated": "2026-12-17T18:17:37Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -19,6 +19,15 @@
    "primary": false,
    "type": "media",
    "reliability": 4
+  },
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255772/booking-punt-com-waarschuwt-voor-datalek-met-identiteitsbewijzen-bij-leverancier.html",
+   "title": "Booking.com waarschuwt voor datalek met identiteitsbewijzen bij leverancier",
+   "published": "2026-12-17T18:17:37Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
   }
  ],
  "cves": [],
@@ -42,5 +51,10 @@
  },
  "hasAnalysis": false,
  "analysis": null,
- "updates": []
+ "updates": [
+  {
+   "date": "2026-12-17T18:17:37Z",
+   "note": "Aanvullende berichtgeving: Tweakers"
+  }
+ ]
 }

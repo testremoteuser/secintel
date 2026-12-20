@@ -1,0 +1,45 @@
+{
+ "id": "60b2b85f6f38",
+ "title": "Frans OM: hackers stalen niet 100 miljoen euro, maar 220 miljoen euro bij bank",
+ "summary": "Hackers stalen begin november geen 100 miljoen euro, maar 220 miljoen euro bij de Franse bank Crédit Mutuel Arkéa. Dat zegt het Franse OM in een update, waarin het aangeeft dat het nog niet om een definitief bedrag gaat. In het onderzoek naar de hack zijn er inmiddels negen verdachten, van wie er vijf in voorlopige…",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "NL",
+ "published": "2026-12-20T12:09:27Z",
+ "updated": "2026-12-20T12:09:27Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255842/frans-om-hackers-stalen-niet-100-miljoen-euro-maar-220-miljoen-euro-bij-bank.html",
+   "title": "Frans OM: hackers stalen niet 100 miljoen euro, maar 220 miljoen euro bij bank",
+   "published": "2026-12-20T12:09:27Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

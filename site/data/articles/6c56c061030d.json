@@ -1,0 +1,165 @@
+{
+ "id": "6c56c061030d",
+ "kind": "bundel",
+ "title": "Microsoft Security Update Guide 17 december 2026: Azure en clouddiensten (3 kwetsbaarheden)",
+ "summary": "Dit is een bundel, geen los incident. Op 17 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Azure en clouddiensten. Deze bundel bevat er 3: 2 alleen hier (2x Gemiddeld) en 1 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-17T16:00:00Z",
+ "updated": "2026-12-17T16:00:00Z",
+ "firstSeen": "2026-12-20T19:42:00Z",
+ "eventDate": "2026-12-17",
+ "sources": [
+  {
+   "name": "Microsoft Security Update Guide",
+   "type": "leverancier",
+   "reliability": 4,
+   "primary": true,
+   "url": "https://msrc.microsoft.com/update-guide",
+   "title": "Microsoft Security Update Guide",
+   "published": "2026-12-17T16:00:00Z"
+  }
+ ],
+ "cves": [
+  "CVE-2026-116716",
+  "CVE-2026-122186",
+  "CVE-2026-136560"
+ ],
+ "severity": {
+  "cvss": 9.3,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Bundel van kwetsbaarheden zonder actief misbruik of kritieke ernst; die staan los. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Microsoft-ecosysteem (bundel).",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ },
+ "bundle": {
+  "day": "2026-12-17",
+  "group": "Azure en clouddiensten",
+  "part": 1,
+  "parts": 1,
+  "patchTuesday": false,
+  "items": [
+   {
+    "cve": "CVE-2026-116716",
+    "title": "CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability",
+    "group": "Azure en clouddiensten",
+    "products": [
+     "Azure AI Foundry"
+    ],
+    "kb": [],
+    "summary": "Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716",
+    "published": "2026-12-17T16:00:00Z",
+    "cvss": 8.6,
+    "cvssVector": null,
+    "epss": 0.01293,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "b5592cfd7d13",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS 8.6 (hoog), vector niet beschikbaar.",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 1.3% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-122186",
+    "title": "CVE-2026-122186 Microsoft Dataverse Elevation of Privilege Vulnerability",
+    "group": "Azure en clouddiensten",
+    "products": [
+     "Microsoft Dataverse"
+    ],
+    "kb": [],
+    "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186",
+    "published": "2026-12-17T16:00:00Z",
+    "cvss": 9.3,
+    "cvssVector": null,
+    "epss": null,
+    "kev": false,
+    "exploited": false,
+    "articleId": "52577de29ebf",
+    "legacyId": "52577de29ebf",
+    "standalone": "prioriteit Hoog",
+    "priority": "Hoog",
+    "priorityReason": "CVSS 9.3 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS 9.3 (kritiek), vector niet beschikbaar.",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS niet beschikbaar.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "CVSS 9.3 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-136560",
+    "title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
+    "group": "Azure en clouddiensten",
+    "products": [
+     "Azure Synapse"
+    ],
+    "kb": [],
+    "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows an unauthorized attacker to perform spoofing over a network.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560",
+    "published": "2026-12-17T16:00:00Z",
+    "cvss": 7.4,
+    "cvssVector": null,
+    "epss": 0.01205,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "86e697f51644",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS 7.4 (hoog), vector niet beschikbaar.",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 1.2% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   }
+  ]
+ }
+}

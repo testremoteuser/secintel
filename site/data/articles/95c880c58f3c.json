@@ -1,0 +1,45 @@
+{
+ "id": "95c880c58f3c",
+ "title": "AP: AI-uitkleedapps zijn ondanks EU-verbod nog volop beschikbaar",
+ "summary": "De Autoriteit Persoonsgegevens (AP) waarschuwt dat AI-uitkleedapps nog steeds op grote schaal beschikbaar zijn, hoewel ze sinds 2 december verboden zijn in de Europese Unie. De AP werkt met andere Europese toezichthouders aan een 'gezamenlijke aanpak' van dergelijke apps.",
+ "categories": [
+  "wet-nl"
+ ],
+ "region": "NL",
+ "published": "2026-12-18T13:18:20Z",
+ "updated": "2026-12-18T13:18:20Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255804/ap-ai-uitkleedapps-zijn-ondanks-eu-verbod-nog-volop-beschikbaar.html",
+   "title": "AP: AI-uitkleedapps zijn ondanks EU-verbod nog volop beschikbaar",
+   "published": "2026-12-18T13:18:20Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

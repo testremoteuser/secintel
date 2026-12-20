@@ -1,0 +1,47 @@
+{
+ "id": "96c4d7e8e7d9",
+ "title": "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
+ "summary": "Background information Date of final decision: 07/04/2026 National case Controller: Housing community Legal Reference: Article 33 (Notification of a personal data breach to the supervisory authority) Decision: Administrative fine Keywords: Controller/processor, Fines Summary of the Decision Origin of the case The case…",
+ "categories": [
+  "wet-eu",
+  "aanvallen",
+  "datalekken"
+ ],
+ "region": "EU",
+ "published": "2026-12-17T12:00:00Z",
+ "updated": "2026-12-17T12:00:00Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "European Data Protection Board",
+   "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en",
+   "title": "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
+   "published": "2026-12-17T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

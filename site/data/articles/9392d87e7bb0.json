@@ -1,0 +1,45 @@
+{
+ "id": "9392d87e7bb0",
+ "title": "'Vermoedelijke statelijke actor' steelt onderzoeksgegevens van TU Delft",
+ "summary": "De TU Delft is in oktober door een 'vermoedelijke statelijke actor' gehackt, heeft de universiteit donderdagavond bekendgemaakt. De hackers hebben onderzoeksgegevens gestolen. De universiteit verzoekt medewerkers extra waakzaam te zijn voor phishing.",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "NL",
+ "published": "2026-12-18T14:33:59Z",
+ "updated": "2026-12-18T14:33:59Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255800/vermoedelijke-statelijke-actor-steelt-onderzoeksgegevens-van-tu-delft.html",
+   "title": "'Vermoedelijke statelijke actor' steelt onderzoeksgegevens van TU Delft",
+   "published": "2026-12-18T14:33:59Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

@@ -1,0 +1,447 @@
+{
+ "id": "e30aaae7d8b2",
+ "kind": "bundel",
+ "title": "Microsoft Security Update Guide 16 december 2026: Microsoft Edge (Chromium) (11 kwetsbaarheden)",
+ "summary": "Dit is een bundel, geen los incident. Op 16 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 11: 10 alleen hier (10x Gemiddeld) en 1 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T05:34:43Z",
+ "updated": "2026-12-16T16:00:00Z",
+ "firstSeen": "2026-12-20T19:42:00Z",
+ "eventDate": "2026-12-16",
+ "sources": [
+  {
+   "name": "Microsoft Security Update Guide",
+   "type": "leverancier",
+   "reliability": 4,
+   "primary": true,
+   "url": "https://msrc.microsoft.com/update-guide",
+   "title": "Microsoft Security Update Guide",
+   "published": "2026-12-16T05:34:43Z"
+  }
+ ],
+ "cves": [
+  "CVE-2026-126882",
+  "CVE-2026-134401",
+  "CVE-2026-141683",
+  "CVE-2026-141685",
+  "CVE-2026-141717",
+  "CVE-2026-141724",
+  "CVE-2026-141752",
+  "CVE-2026-141765",
+  "CVE-2026-141770",
+  "CVE-2026-141830",
+  "CVE-2026-141875"
+ ],
+ "severity": {
+  "cvss": 9.6,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Bundel van kwetsbaarheden zonder actief misbruik of kritieke ernst; die staan los. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Microsoft-ecosysteem (bundel).",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ },
+ "bundle": {
+  "day": "2026-12-16",
+  "group": "Microsoft Edge (Chromium)",
+  "part": 1,
+  "parts": 1,
+  "patchTuesday": false,
+  "items": [
+   {
+    "cve": "CVE-2026-126882",
+    "title": "Chromium CVE-2026-126882: Information leak",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882",
+    "published": "2026-12-16T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00235,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "1a8c90dac72f",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.2% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-134401",
+    "title": "Chromium CVE-2026-134401: Improper input validation",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
+    "published": "2026-12-16T16:00:00Z",
+    "cvss": 9.6,
+    "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "epss": 0.02233,
+    "kev": false,
+    "exploited": false,
+    "articleId": "bebaa80d1ede",
+    "legacyId": "bebaa80d1ede",
+    "standalone": "prioriteit Hoog",
+    "priority": "Hoog",
+    "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS 9.6 (kritiek), vector CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H.",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 2.2% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)"
+    },
+    "nvdChecked": "2026-12-20T19:42:08Z",
+    "standaloneAxis": "prioriteit",
+    "promoted": true
+   },
+   {
+    "cve": "CVE-2026-141683",
+    "title": "Chromium CVE-2026-141683: Use after free",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "Information published.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141683",
+    "published": "2026-12-16T05:34:43Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00417,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "542d8be01716",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-141685",
+    "title": "Chromium CVE-2026-141685: Use after free",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "Information published.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141685",
+    "published": "2026-12-16T05:34:48Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.0082,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "0c7313e64785",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.8% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-141717",
+    "title": "Chromium CVE-2026-141717: Use after free",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "Information published.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141717",
+    "published": "2026-12-16T05:34:54Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00443,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "51722ff03662",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-141724",
+    "title": "Chromium CVE-2026-141724: Use after free",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "Information published.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141724",
+    "published": "2026-12-16T05:35:02Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00409,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "2daa28556eea",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-141752",
+    "title": "Chromium CVE-2026-141752: Use after free",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "Information published.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141752",
+    "published": "2026-12-16T05:35:09Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.0038,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "5827a5f223d4",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-141765",
+    "title": "Chromium CVE-2026-141765: Use after free",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "Information published.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141765",
+    "published": "2026-12-16T05:35:15Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00734,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "f88ea5f3edeb",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.7% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-141770",
+    "title": "Chromium CVE-2026-141770: Concurrent execution using shared resource with improper synchronization",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "Information published.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141770",
+    "published": "2026-12-16T05:35:23Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00493,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "2521ae12e0fd",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.5% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-141830",
+    "title": "Chromium CVE-2026-141830: Use after free",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "Information published.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141830",
+    "published": "2026-12-16T05:35:28Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.0082,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "c92e48880946",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.8% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-141875",
+    "title": "Chromium CVE-2026-141875: Use after free",
+    "group": "Microsoft Edge (Chromium)",
+    "products": [
+     "Chromium"
+    ],
+    "kb": [],
+    "summary": "Information published.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141875",
+    "published": "2026-12-16T05:35:34Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00417,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "dcef87049c9c",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   }
+  ]
+ }
+}

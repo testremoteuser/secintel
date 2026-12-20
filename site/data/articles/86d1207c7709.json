@@ -1,0 +1,47 @@
+{
+ "id": "86d1207c7709",
+ "title": "AP: veel meer datalekken door cyberaanvallen",
+ "summary": "Het aantal datalekken door cyberaanvallen neemt razendsnel toe. De Autoriteit Persoonsgegevens (AP) ziet in de datalekmeldingen aanwijzingen dat deze cyberaanvallen met behulp van artificiële intelligentie (AI) zijn uitgevoerd. Daardoor vinden cyberaanvallen sneller en op grotere schaal plaats dan voorheen. Vorig jaar…",
+ "categories": [
+  "wet-nl",
+  "aanvallen",
+  "datalekken"
+ ],
+ "region": "NL",
+ "published": "2026-12-17T07:30:00Z",
+ "updated": "2026-12-17T07:30:00Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Autoriteit Persoonsgegevens",
+   "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-veel-meer-datalekken-door-cyberaanvallen",
+   "title": "AP: veel meer datalekken door cyberaanvallen",
+   "published": "2026-12-17T07:30:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

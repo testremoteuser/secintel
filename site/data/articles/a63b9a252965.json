@@ -1,0 +1,45 @@
+{
+ "id": "a63b9a252965",
+ "title": "Googles Gemini Titanium-model vindt meer dan 100 zerodays in 48 uur",
+ "summary": "Google heeft zijn nieuwe Gemini Titanium-cybersecuritymodel onthuld. Volgens het bedrijf vond het model in 48 uur meer dan honderd zerodays. Titanium is voorlopig alleen beschikbaar voor goedgekeurde partners.",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-17T14:48:43Z",
+ "updated": "2026-12-17T14:48:43Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255744/googles-gemini-titanium-model-vindt-meer-dan-100-zerodays-in-48-uur.html",
+   "title": "Googles Gemini Titanium-model vindt meer dan 100 zerodays in 48 uur",
+   "published": "2026-12-17T14:48:43Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

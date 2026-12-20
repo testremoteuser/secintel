@@ -1,0 +1,49 @@
+{
+ "id": "c37b4d65aefb",
+ "title": "Case update: DIVD-2026-00011 - Multiple vulnerabilities in Sendy Self-Hosted Email Marketing",
+ "summary": "Last event: 29 Nov 2026 - DIVD reserved CVE-2026-138665, CVE-2026-138666 and CVE-2026-138667.",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-11-29T00:00:00Z",
+ "updated": "2026-11-29T00:00:00Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "DIVD CSIRT",
+   "url": "https://csirt.divd.nl/cases/DIVD-2026-00011/",
+   "title": "Case update: DIVD-2026-00011 - Multiple vulnerabilities in Sendy Self-Hosted Email Marketing",
+   "published": "2026-11-29T00:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 4
+  }
+ ],
+ "cves": [
+  "CVE-2026-138665",
+  "CVE-2026-138666",
+  "CVE-2026-138667"
+ ],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

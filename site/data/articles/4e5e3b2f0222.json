@@ -1,0 +1,46 @@
+{
+ "id": "4e5e3b2f0222",
+ "title": "Rijksregisternummers lekken uit bij hack op Belgisch zorgfonds Solidaris",
+ "summary": "Bij een datalek bij het Belgische ziekenfonds Solidaris zijn onder andere bankrekeninggegevens en rijksregisternummers uitgelekt. Dat geldt mogelijk ook voor wachtwoorden van de patiëntenomgevingen. Medische gegevens lijken niet te zijn uitgelekt.",
+ "categories": [
+  "aanvallen",
+  "datalekken"
+ ],
+ "region": "NL",
+ "published": "2026-12-18T10:44:36Z",
+ "updated": "2026-12-18T10:44:36Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255794/rijksregisternummers-lekken-uit-bij-hack-op-belgisch-zorgfonds-solidaris.html",
+   "title": "Rijksregisternummers lekken uit bij hack op Belgisch zorgfonds Solidaris",
+   "published": "2026-12-18T10:44:36Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

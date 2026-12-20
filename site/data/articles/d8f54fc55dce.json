@@ -1,0 +1,46 @@
+{
+ "id": "d8f54fc55dce",
+ "title": "Hackers stelen persoonsgegevens van 600.000 Belgen via FOD Financiën",
+ "summary": "De Belgische Federale Overheidsdienst Financiën is getroffen door een hack waarbij persoonsgegevens zijn gestolen van ongeveer 600.000 Belgen. Er zijn onder meer bankrekeningnummers buitgemaakt.",
+ "categories": [
+  "aanvallen",
+  "overheid"
+ ],
+ "region": "NL",
+ "published": "2026-12-18T16:40:10Z",
+ "updated": "2026-12-18T16:40:10Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255816/hackers-stelen-persoonsgegevens-van-600000-belgen-via-fod-financien.html",
+   "title": "Hackers stelen persoonsgegevens van 600.000 Belgen via FOD Financiën",
+   "published": "2026-12-18T16:40:10Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Nederland, overheid.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": true
+ }
+}

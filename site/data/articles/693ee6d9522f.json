@@ -1,0 +1,45 @@
+{
+ "id": "693ee6d9522f",
+ "title": "Hackers konden via nepsollicitatie code naar productie pushen bij 1Password",
+ "summary": "De hackers die 1Password vorige maand wisten binnen te dringen, konden dat doen via een in scène gezet sollicitatiegesprek met een werknemer. Die werknemer had met zijn persoonlijke laptop onbeveiligde SSH-toegang tot de GitHub-codebase van 1Password. De aanvallers konden code naar productie pushen door alleen de tags…",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "NL",
+ "published": "2026-12-18T11:58:37Z",
+ "updated": "2026-12-18T11:58:37Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255796/hackers-konden-via-nepsollicitatie-code-naar-productie-pushen-bij-1password.html",
+   "title": "Hackers konden via nepsollicitatie code naar productie pushen bij 1Password",
+   "published": "2026-12-18T11:58:37Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

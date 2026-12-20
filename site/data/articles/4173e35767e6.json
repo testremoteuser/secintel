@@ -1,0 +1,585 @@
+{
+ "id": "4173e35767e6",
+ "kind": "bundel",
+ "title": "Microsoft Security Update Guide 15 december 2026: Windows (15 kwetsbaarheden)",
+ "summary": "Dit is een bundel, geen los incident. Op 15 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Windows. Deze bundel bevat er 15: 1 alleen hier (1x Gemiddeld) en 14 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-15T16:00:00Z",
+ "updated": "2026-12-15T16:00:00Z",
+ "firstSeen": "2026-12-20T19:42:00Z",
+ "eventDate": "2026-12-15",
+ "sources": [
+  {
+   "name": "Microsoft Security Update Guide",
+   "type": "leverancier",
+   "reliability": 4,
+   "primary": true,
+   "url": "https://msrc.microsoft.com/update-guide",
+   "title": "Microsoft Security Update Guide",
+   "published": "2026-12-15T16:00:00Z"
+  }
+ ],
+ "cves": [
+  "CVE-2026-100220",
+  "CVE-2026-121680",
+  "CVE-2026-122658",
+  "CVE-2026-126507",
+  "CVE-2026-142720",
+  "CVE-2026-41086",
+  "CVE-2026-50424",
+  "CVE-2026-69798",
+  "CVE-2026-70054",
+  "CVE-2026-70199",
+  "CVE-2026-72953",
+  "CVE-2026-83794",
+  "CVE-2026-83870",
+  "CVE-2026-85918",
+  "CVE-2026-97798"
+ ],
+ "severity": {
+  "cvss": 8.8,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Bundel van kwetsbaarheden zonder actief misbruik of kritieke ernst; die staan los. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Microsoft-ecosysteem (bundel).",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ },
+ "bundle": {
+  "day": "2026-12-15",
+  "group": "Windows",
+  "part": 1,
+  "parts": 1,
+  "patchTuesday": false,
+  "items": [
+   {
+    "cve": "CVE-2026-100220",
+    "title": "CVE-2026-100220 Windows Media Video Decoder Remote Code Execution Vulnerability",
+    "group": "Windows",
+    "products": [
+     "Windows Media Video Decoder"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-100220",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": 8.8,
+    "cvssVector": null,
+    "epss": 0.00929,
+    "kev": false,
+    "exploited": false,
+    "articleId": "33ca7eeb1cde",
+    "legacyId": "33ca7eeb1cde",
+    "standalone": "kernproduct",
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS 8.8 (hoog), vector niet beschikbaar.",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.9% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-121680",
+    "title": "CVE-2026-121680 Windows NTLM Spoofing Vulnerability",
+    "group": "Windows",
+    "products": [
+     "Windows NTLM"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121680",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00944,
+    "kev": false,
+    "exploited": false,
+    "articleId": "a003f891fd75",
+    "legacyId": "a003f891fd75",
+    "standalone": "kernproduct",
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.9% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-122658",
+    "title": "CVE-2026-122658 HTTP.sys Information Disclosure Vulnerability",
+    "group": "Windows",
+    "products": [
+     "HTTP.sys"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122658",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00238,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "f80bb5da3cdf",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.2% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-126507",
+    "title": "CVE-2026-126507 Windows Hyper-V Remote Code Execution Vulnerability",
+    "group": "Windows",
+    "products": [
+     "Windows Hyper-V"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126507",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00216,
+    "kev": false,
+    "exploited": false,
+    "articleId": "234eea8b2079",
+    "legacyId": "234eea8b2079",
+    "standalone": "kernproduct",
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.2% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-142720",
+    "title": "CVE-2026-142720 Windows Workstation Service Security Feature Bypass Vulnerability",
+    "group": "Windows",
+    "products": [
+     "Windows Workstation Service"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142720",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00247,
+    "kev": false,
+    "exploited": false,
+    "articleId": "078fbfde405d",
+    "legacyId": "078fbfde405d",
+    "standalone": "kernproduct",
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.2% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-41086",
+    "title": "CVE-2026-41086 Windows Admin Center in Azure Portal Elevation of Privilege Vulnerability",
+    "group": "Windows",
+    "products": [
+     "Windows Admin Center in Azure Portal"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-41086",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00444,
+    "kev": false,
+    "exploited": false,
+    "articleId": "6ac294a846e9",
+    "legacyId": "6ac294a846e9",
+    "standalone": "kernproduct",
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-50424",
+    "title": "CVE-2026-50424 Windows Domain Controller Denial of Service Vulnerability",
+    "group": "Windows",
+    "products": [
+     "Windows Domain Controller"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50424",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.01054,
+    "kev": false,
+    "exploited": false,
+    "articleId": "af45b8f5fd24",
+    "legacyId": "af45b8f5fd24",
+    "standalone": "kernproduct",
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 1.1% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-69798",
+    "title": "CVE-2026-69798 Windows Wired AutoConfig Service Elevation of Privilege Vulnerability",
+    "group": "Windows",
+    "products": [
+     "Windows Wired AutoConfig Service"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69798",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00379,
+    "kev": false,
+    "exploited": false,
+    "articleId": "4f7294b89cb9",
+    "legacyId": "4f7294b89cb9",
+    "standalone": "kernproduct",
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-70054",
+    "title": "CVE-2026-70054 Windows NetBIOS Elevation of Privilege Vulnerability",
+    "group": "Windows",
+    "products": [
+     "Windows NetBIOS"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70054",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00539,
+    "kev": false,
+    "exploited": false,
+    "articleId": "d7a45987a920",
+    "legacyId": "d7a45987a920",
+    "standalone": "kernproduct",
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.5% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-70199",
+    "title": "CVE-2026-70199 Windows Kernel Information Disclosure Vulnerability",
+    "group": "Windows",
+    "products": [
+     "Windows Kernel"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70199",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00932,
+    "kev": false,
+    "exploited": false,
+    "articleId": "4006d75a3afc",
+    "legacyId": "4006d75a3afc",
+    "standalone": "kernproduct",
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.9% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-72953",
+    "title": "CVE-2026-72953 Windows USB Driver Elevation of Privilege Vulnerability",
+    "group": "Windows",
+    "products": [
+     "Windows USB Driver"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72953",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00312,
+    "kev": false,
+    "exploited": false,
+    "articleId": "3c06fec2f3b4",
+    "legacyId": "3c06fec2f3b4",
+    "standalone": "kernproduct",
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.3% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-83794",
+    "title": "CVE-2026-83794 Windows Portable Device MTP Driver Information Disclosure Vulnerability",
+    "group": "Windows",
+    "products": [
+     "Windows Portable Device MTP Driver"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83794",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.0044,
+    "kev": false,
+    "exploited": false,
+    "articleId": "5e169de7c968",
+    "legacyId": "5e169de7c968",
+    "standalone": "kernproduct",
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-83870",
+    "title": "CVE-2026-83870 Windows Aggregated Data Platform Service Information Disclosure Vulnerability",
+    "group": "Windows",
+    "products": [
+     "Windows Aggregated Data Platform Service"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83870",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.0044,
+    "kev": false,
+    "exploited": false,
+    "articleId": "8d577fb4c319",
+    "legacyId": "8d577fb4c319",
+    "standalone": "kernproduct",
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-85918",
+    "title": "CVE-2026-85918 Windows Universal Plug and Play (UPnP) Device Host Elevation of Privilege Vulnerability",
+    "group": "Windows",
+    "products": [
+     "Windows Universal Plug and Play (UPnP) Device Host"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85918",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00246,
+    "kev": false,
+    "exploited": false,
+    "articleId": "75b7ede8b6a6",
+    "legacyId": "75b7ede8b6a6",
+    "standalone": "kernproduct",
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.2% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-97798",
+    "title": "CVE-2026-97798 Windows Error Reporting Service Elevation of Privilege Vulnerability",
+    "group": "Windows",
+    "products": [
+     "Windows Error Reporting Service"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97798",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00474,
+    "kev": false,
+    "exploited": false,
+    "articleId": "64b1c494f2e2",
+    "legacyId": "64b1c494f2e2",
+    "standalone": "kernproduct",
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.5% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   }
+  ]
+ }
+}

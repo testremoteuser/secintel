@@ -1,0 +1,46 @@
+{
+ "id": "458cfaad4bd2",
+ "title": "Hellenic DPA fines Teleperformance Greece EUR 100 000 for GDPR breaches",
+ "summary": "Background information Date of final decision: 05/10/2026 National case Controller: TELEPERFORMANCE GREECE Legal References: Articles 5 (Principles relating to processing of personal data), 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), 13 (Information to…",
+ "categories": [
+  "wet-eu",
+  "aanvallen"
+ ],
+ "region": "EU",
+ "published": "2026-11-25T12:00:00Z",
+ "updated": "2026-11-25T12:00:00Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "European Data Protection Board",
+   "url": "https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en",
+   "title": "Hellenic DPA fines Teleperformance Greece EUR 100 000 for GDPR breaches",
+   "published": "2026-11-25T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

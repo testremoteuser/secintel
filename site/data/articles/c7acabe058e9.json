@@ -1,0 +1,45 @@
+{
+ "id": "c7acabe058e9",
+ "title": "Keychron waarschuwt dat zijn software mogelijk malware bevatte",
+ "summary": "Keychron waarschuwt downloads van de softwarepakketten Keychron Assist en QMK Toolbox op zijn website mogelijk een tijd niet veilig waren. Het kan daarom zijn dat sommige gebruikers malware hebben gedownload, maar de fabrikant van invoerapparatuur zegt dat niet expliciet.",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "NL",
+ "published": "2026-12-18T07:05:27Z",
+ "updated": "2026-12-18T07:05:27Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255784/keychron-waarschuwt-dat-zijn-software-mogelijk-malware-bevatte.html",
+   "title": "Keychron waarschuwt dat zijn software mogelijk malware bevatte",
+   "published": "2026-12-18T07:05:27Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

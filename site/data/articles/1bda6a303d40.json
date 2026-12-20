@@ -1,0 +1,97 @@
+{
+ "id": "1bda6a303d40",
+ "kind": "bundel",
+ "title": "Microsoft Security Update Guide 16 december 2026: Overige Microsoft-producten (1 kwetsbaarheid)",
+ "summary": "Dit is een bundel, geen los incident. Op 16 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Overige Microsoft-producten. Deze bundel bevat er 1: 0 alleen hier (geen) en 1 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-16T06:23:52Z",
+ "updated": "2026-12-16T06:23:52Z",
+ "firstSeen": "2026-12-20T19:42:00Z",
+ "eventDate": "2026-12-16",
+ "sources": [
+  {
+   "name": "Microsoft Security Update Guide",
+   "type": "leverancier",
+   "reliability": 4,
+   "primary": true,
+   "url": "https://msrc.microsoft.com/update-guide",
+   "title": "Microsoft Security Update Guide",
+   "published": "2026-12-16T06:23:52Z"
+  }
+ ],
+ "cves": [
+  "CVE-2026-21413"
+ ],
+ "severity": {
+  "cvss": 9.8,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Bundel van kwetsbaarheden zonder actief misbruik of kritieke ernst; die staan los. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Microsoft-ecosysteem (bundel).",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ },
+ "bundle": {
+  "day": "2026-12-16",
+  "group": "Overige Microsoft-producten",
+  "part": 1,
+  "parts": 1,
+  "patchTuesday": false,
+  "items": [
+   {
+    "cve": "CVE-2026-21413",
+    "title": "CVE-2026-21413 Raw Image Extension Remote Code Execution Vulnerability",
+    "group": "Overige Microsoft-producten",
+    "products": [
+     "Raw Image Extension"
+    ],
+    "kb": [],
+    "summary": "Information published.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
+    "published": "2026-12-16T06:23:52Z",
+    "cvss": 9.8,
+    "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "epss": 0.01306,
+    "kev": false,
+    "exploited": false,
+    "articleId": "5e0071a48d98",
+    "legacyId": "5e0071a48d98",
+    "standalone": "CVSS 9.8",
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS 9.8 (kritiek), vector CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H.",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 1.3% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": "2026-12-20T19:42:14Z",
+    "standaloneAxis": "ernst",
+    "promoted": true
+   }
+  ]
+ }
+}

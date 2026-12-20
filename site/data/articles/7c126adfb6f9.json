@@ -1,0 +1,46 @@
+{
+ "id": "7c126adfb6f9",
+ "title": "Full disclosure, especially when it is us",
+ "summary": "Security people always say it’s not a matter of if, but when you get hacked. In September 2026, after almost seven years of finding vulnerabilities in other people’s systems and warning them, we became the hackers that got hacked. So what do hackers do when they get hacked? We handle it the way we think it should be…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-11-24T23:00:00Z",
+ "updated": "2026-11-24T23:00:00Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "DIVD CSIRT",
+   "url": "https://csirt.divd.nl/2026/11/25/full-disclosure-our-hack/",
+   "title": "Full disclosure, especially when it is us",
+   "published": "2026-11-24T23:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

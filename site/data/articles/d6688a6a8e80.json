@@ -8,31 +8,42 @@
  ],
  "region": "INT",
  "published": "2026-12-16T16:00:00Z",
- "updated": "2026-12-16T16:00:00Z",
- "firstSeen": "2026-12-17T21:48:55Z",
+ "updated": "2026-12-20T19:43:07Z",
+ "firstSeen": "2026-12-20T19:43:07Z",
  "eventDate": "",
  "sources": [
   {
    "name": "Microsoft Security Update Guide",
+   "type": "leverancier",
+   "reliability": 4,
+   "primary": true,
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118740",
    "title": "CVE-2026-118740 Aspire Security Feature Bypass Vulnerability",
-   "published": "2026-12-16T16:00:00Z",
-   "primary": true,
-   "type": "leverancier",
-   "reliability": 4
+   "published": "2026-12-16T16:00:00Z"
   }
  ],
  "cves": [
   "CVE-2026-118740"
  ],
- "severity": {},
+ "severity": {
+  "cvss": 9.1,
+  "source": "NVD",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+ },
  "likelihood": {
   "kev": false,
   "epss": 0.00923,
   "exploitedReported": false
  },
  "legalStatus": "",
+ "analysis": null,
  "analysisType": "automatisch",
+ "updates": [
+  {
+   "date": "2026-12-20T19:43:07Z",
+   "note": "Eerder gebundeld, nu los bericht: CVSS 9.1. Ernst: CVSS 9.1 (kritiek), vector CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N. Misbruik: Geen misbruik gemeld en niet in CISA KEV. Kans: EPSS 0.9% kans op misbruik binnen 30 dagen."
+  }
+ ],
  "priority": "Gemiddeld",
  "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
  "actionRequired": false,
@@ -43,8 +54,5 @@
   "nl": false,
   "eu": false,
   "government": false
- },
- "hasAnalysis": false,
- "analysis": null,
- "updates": []
+ }
 }

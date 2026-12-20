@@ -1,0 +1,165 @@
+{
+ "id": "f9e6fe82a3f1",
+ "kind": "bundel",
+ "title": "Microsoft Security Update Guide 15 december 2026: Overige Microsoft-producten (3 kwetsbaarheden)",
+ "summary": "Dit is een bundel, geen los incident. Op 15 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Overige Microsoft-producten. Deze bundel bevat er 3: 3 alleen hier (3x Gemiddeld) . Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-15T16:00:00Z",
+ "updated": "2026-12-15T16:00:00Z",
+ "firstSeen": "2026-12-20T19:42:00Z",
+ "eventDate": "2026-12-15",
+ "sources": [
+  {
+   "name": "Microsoft Security Update Guide",
+   "type": "leverancier",
+   "reliability": 4,
+   "primary": true,
+   "url": "https://msrc.microsoft.com/update-guide",
+   "title": "Microsoft Security Update Guide",
+   "published": "2026-12-15T16:00:00Z"
+  }
+ ],
+ "cves": [
+  "CVE-2026-103577",
+  "CVE-2026-61939",
+  "CVE-2026-83760"
+ ],
+ "severity": {
+  "cvss": 7.5,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Bundel van kwetsbaarheden zonder actief misbruik of kritieke ernst; die staan los. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Microsoft-ecosysteem (bundel).",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ },
+ "bundle": {
+  "day": "2026-12-15",
+  "group": "Overige Microsoft-producten",
+  "part": 1,
+  "parts": 1,
+  "patchTuesday": false,
+  "items": [
+   {
+    "cve": "CVE-2026-103577",
+    "title": "CVE-2026-103577 Microsoft QUIC Security Feature Bypass Vulnerability",
+    "group": "Overige Microsoft-producten",
+    "products": [
+     "Microsoft QUIC"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-103577",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": 7.5,
+    "cvssVector": null,
+    "epss": 0.00574,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "773f0bdc4677",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS 7.5 (hoog), vector niet beschikbaar.",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-61939",
+    "title": "CVE-2026-61939 Winlogon Elevation of Privilege Vulnerability",
+    "group": "Overige Microsoft-producten",
+    "products": [
+     "Winlogon"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61939",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00304,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "e975787cf6a0",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.3% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-83760",
+    "title": "CVE-2026-83760 Microsoft Bluetooth Driver Information Disclosure Vulnerability",
+    "group": "Overige Microsoft-producten",
+    "products": [
+     "Microsoft Bluetooth Driver"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83760",
+    "published": "2026-12-15T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.00379,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "d2fc2acba31d",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   }
+  ]
+ }
+}

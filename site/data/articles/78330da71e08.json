@@ -1,0 +1,45 @@
+{
+ "id": "78330da71e08",
+ "title": "Pepper waarschuwt voor datalek waarbij gehashte wachtwoorden zijn gestolen",
+ "summary": "Aanbiedingenwebsite Pepper waarschuwt gebruikers voor een datalek. Daarbij zijn volgens het platform onder andere gebruikersnamen en gehashte wachtwoorden gestolen. Pepper vraagt gebruikers om uit voorzorg hun wachtwoord te veranderen.",
+ "categories": [
+  "datalekken"
+ ],
+ "region": "NL",
+ "published": "2026-12-19T08:57:08Z",
+ "updated": "2026-12-19T08:57:08Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255826/pepper-waarschuwt-voor-datalek-waarbij-gehashte-wachtwoorden-zijn-gestolen.html",
+   "title": "Pepper waarschuwt voor datalek waarbij gehashte wachtwoorden zijn gestolen",
+   "published": "2026-12-19T08:57:08Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

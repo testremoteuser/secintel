@@ -1,0 +1,43 @@
+{
+ "id": "e31a255f46a9",
+ "title": "Senate approves FISA renewal, sending it to Trump",
+ "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-20T16:43:00Z",
+ "updated": "2026-12-20T16:43:00Z",
+ "firstSeen": "2026-12-20T19:41:38Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "The Record",
+   "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+   "title": "Senate approves FISA renewal, sending it to Trump",
+   "published": "2026-12-20T16:43:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}
