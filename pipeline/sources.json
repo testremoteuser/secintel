@@ -14,6 +14,23 @@
   "feedChecked": true
  },
  {
+  "id": "divd",
+  "name": "DIVD CSIRT",
+  "url": "https://csirt.divd.nl",
+  "feed": "https://csirt.divd.nl/feed.xml",
+  "type": "rss",
+  "region": "NL",
+  "sourceType": "CERT",
+  "reliability": 4,
+  "primary": true,
+  "topic": "kwetsbaarheden",
+  "enabled": true,
+  "feedChecked": true,
+  "maxAgeDays": 30,
+  "validation": "bewezen",
+  "validationNote": "Nederlandse stichting voor coördinated vulnerability disclosure. Feed op 20-12-2026 gelezen: geldige RSS 2.0, 21+ items met CVE-meldingen en case-updates; nieuwste 29-11-2026 (lage frequentie)."
+ },
+ {
   "id": "ncsc-news",
   "name": "NCSC-NL nieuws",
   "url": "https://www.ncsc.nl",
@@ -32,7 +49,7 @@
   "id": "dtc",
   "name": "Digital Trust Center",
   "url": "https://www.digitaltrustcenter.nl",
-  "feed": null,
+  "feed": "https://www.digitaltrustcenter.nl/rss.xml",
   "type": "rss",
   "region": "NL",
   "sourceType": "officieel",
@@ -40,8 +57,10 @@
   "primary": true,
   "topic": null,
   "enabled": true,
-  "feedChecked": false,
-  "maxAgeDays": 7
+  "feedChecked": true,
+  "maxAgeDays": 14,
+  "validation": "bewezen",
+  "validationNote": "Feed door de site zelf aangekondigd (voettekst) en op 20-12-2026 gelezen: geldige RSS 2.0, ca. 200 items; datumnotatie niet RFC 822 (nu ondersteund). Nieuwste item in de feed is van 16-12-2025, dus levert nu mogelijk niets op."
  },
  {
   "id": "rijk",
@@ -56,13 +75,15 @@
   "topic": null,
   "enabled": true,
   "feedChecked": false,
-  "filter": true
+  "filter": true,
+  "validation": "niet-werkend",
+  "validationNote": "Ingestelde feed geeft verbindingsfouten vanaf GitHub. feeds.government.nl/news.rss werkt wel maar is Engelstalig, algemeen en laatst bijgewerkt in februari 2026: niet geschikt."
  },
  {
   "id": "ap",
   "name": "Autoriteit Persoonsgegevens",
   "url": "https://www.autoriteitpersoonsgegevens.nl/actueel",
-  "feed": null,
+  "feed": "https://autoriteitpersoonsgegevens.nl/nl/rss",
   "type": "rss",
   "region": "NL",
   "sourceType": "officieel",
@@ -70,8 +91,11 @@
   "primary": true,
   "topic": null,
   "enabled": true,
-  "feedChecked": false,
-  "maxAgeDays": 7
+  "feedChecked": true,
+  "maxAgeDays": 14,
+  "filter": true,
+  "validation": "indirect",
+  "validationNote": "Feed-URL niet rechtstreeks kunnen ophalen vanuit de ontwikkelomgeving; wel door een derde partij (Feeder) als actieve AP-feed met recente berichten getoond. De eerste dagelijkse run bevestigt of ontkent dit."
  },
  {
   "id": "ibd",
@@ -86,7 +110,9 @@
   "topic": "overheid",
   "enabled": true,
   "feedChecked": false,
-  "maxAgeDays": 7
+  "maxAgeDays": 7,
+  "validation": "geblokkeerd",
+  "validationNote": "403 Forbidden. Niet omzeild."
  },
  {
   "id": "vng",
@@ -116,7 +142,9 @@
   "topic": "overheid",
   "enabled": true,
   "feedChecked": false,
-  "maxAgeDays": 14
+  "maxAgeDays": 14,
+  "validation": "geblokkeerd",
+  "validationNote": "403 Forbidden. Niet omzeild."
  },
  {
   "id": "rdi",
@@ -182,7 +210,7 @@
   "id": "tweakers",
   "name": "Tweakers",
   "url": "https://tweakers.net",
-  "feed": "https://feeds.feedburner.com/tweakers/mixed",
+  "feed": "https://tweakers.net/feeds/nieuws.xml",
   "type": "rss",
   "region": "NL",
   "sourceType": "media",
@@ -191,7 +219,13 @@
   "topic": null,
   "enabled": true,
   "feedChecked": false,
-  "filter": true
+  "filter": true,
+  "fallbackFeeds": [
+   "https://feeds.feedburner.com/tweakers/mixed"
+  ],
+  "maxAgeDays": 7,
+  "validation": "indirect",
+  "validationNote": "De ingestelde Feedburner-feed levert sinds lange tijd niets meer (derde partij: 'geen bericht in meer dan een jaar'; eigen run 20-12: ok, 0 berichten). Tweakers noemt als hoofdfeed tweakers.net/feeds/nieuws.xml; die is niet rechtstreeks te testen vanuit de ontwikkelomgeving. De oude feed blijft als reserve. Generiek techniekmedium: alleen securityberichten via filter; zonder filter zou het feed overspoelen."
  },
  {
   "id": "enisa",
@@ -206,7 +240,9 @@
   "topic": null,
   "enabled": true,
   "feedChecked": false,
-  "maxAgeDays": 7
+  "maxAgeDays": 7,
+  "validation": "geen-feed",
+  "validationNote": "ENISA biedt geen eigen RSS-feed aan (alleen via derde partijen). Geen scraping toegepast; bron blijft handmatig volgen."
  },
  {
   "id": "cert-eu",
@@ -258,7 +294,7 @@
   "id": "edpb",
   "name": "European Data Protection Board",
   "url": "https://www.edpb.europa.eu/news/news_en",
-  "feed": null,
+  "feed": "https://www.edpb.europa.eu/feed/news_en",
   "type": "rss",
   "region": "EU",
   "sourceType": "officieel",
@@ -266,14 +302,16 @@
   "primary": true,
   "topic": null,
   "enabled": true,
-  "feedChecked": false,
-  "maxAgeDays": 14
+  "feedChecked": true,
+  "maxAgeDays": 30,
+  "validation": "bewezen",
+  "validationNote": "Door de EDPB aangekondigde feed, op 20-12-2026 gelezen: geldige RSS 2.0, 10 items met beschrijving; laatste item 25-11-2026 (lage frequentie)."
  },
  {
   "id": "europol",
   "name": "Europol",
   "url": "https://www.europol.europa.eu/media-press/newsroom",
-  "feed": null,
+  "feed": "https://www.europol.europa.eu/cms/api/rss/news",
   "type": "rss",
   "region": "EU",
   "sourceType": "officieel",
@@ -281,9 +319,11 @@
   "primary": true,
   "topic": null,
   "enabled": true,
-  "feedChecked": false,
+  "feedChecked": true,
   "filter": true,
-  "maxAgeDays": 7
+  "maxAgeDays": 14,
+  "validation": "indirect",
+  "validationNote": "Feed-URL niet rechtstreeks kunnen ophalen vanuit de ontwikkelomgeving; wel door een derde partij (Feeder) als antwoordende Europol-feed met recente berichten getoond. De eerste dagelijkse run bevestigt of ontkent dit."
  },
  {
   "id": "eccg",
@@ -340,7 +380,9 @@
   "primary": true,
   "topic": null,
   "enabled": true,
-  "feedChecked": false
+  "feedChecked": false,
+  "validation": "geblokkeerd",
+  "validationNote": "403 Forbidden bij CCB België. Niet omzeild."
  },
  {
   "id": "cisa-kev",
@@ -396,7 +438,9 @@
   "primary": true,
   "topic": null,
   "enabled": true,
-  "feedChecked": false
+  "feedChecked": false,
+  "validation": "geblokkeerd",
+  "validationNote": "403 Forbidden. Niet omzeild."
  },
  {
   "id": "nist",
@@ -484,7 +528,9 @@
   "topic": null,
   "enabled": true,
   "feedChecked": false,
-  "maxAgeDays": 14
+  "maxAgeDays": 14,
+  "validation": "geblokkeerd",
+  "validationNote": "403 Forbidden. Niet omzeild."
  },
  {
   "id": "google-ti",
@@ -499,7 +545,9 @@
   "topic": null,
   "enabled": true,
   "feedChecked": false,
-  "maxAgeDays": 7
+  "maxAgeDays": 7,
+  "validation": "bewezen-door-run",
+  "validationNote": "Status 'ok' in de run van 20-12-2026; 0 berichten in het venster omdat de laatste berichten ouder zijn dan 7 dagen."
  },
  {
   "id": "talos",
@@ -571,7 +619,9 @@
   "topic": null,
   "enabled": true,
   "feedChecked": false,
-  "maxAgeDays": 7
+  "maxAgeDays": 7,
+  "validation": "bewezen-door-run",
+  "validationNote": "Autodiscovery koos in de echte run de podcastfeed (specterops.io/feed/podcast, 0 berichten). De blogfeed is niet geverifieerd en daarom niet ingesteld; controleer en zet zo nodig 'feed' handmatig."
  },
  {
   "id": "watchtowr",
@@ -765,7 +815,9 @@
   "topic": null,
   "enabled": true,
   "feedChecked": false,
-  "filter": true
+  "filter": true,
+  "validation": "geblokkeerd",
+  "validationNote": "403 Forbidden. Niet omzeild."
  },
  {
   "id": "infosec",
