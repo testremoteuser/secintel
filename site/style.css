@@ -54,7 +54,7 @@ li{margin:6px 0}
 .chips a.on,.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .chips button span{opacity:.65;margin-left:4px}
 
-.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0;font-size:15px}
+.filters label,.filters select,.filters input{max-width:100%;min-width:0}.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0;font-size:15px}
 input,select,textarea,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
 input[type=search]{flex:1 1 100%;min-width:0}
 button{cursor:pointer}
