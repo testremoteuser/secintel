@@ -1,0 +1,43 @@
+{
+ "id": "f589f444bde8",
+ "title": "Zweedse toezichthouder wil onderzoek naar verbod op camerabrillen",
+ "summary": "De Zweedse privacytoezichthouder IMY wil dat er een onderzoek komt naar het verbieden van camerabrillen in bepaalde onderdelen ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-21T09:59:24Z",
+ "updated": "2026-12-21T09:59:24Z",
+ "firstSeen": "2026-12-21T12:44:27Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966799/Zweedse+toezichthouder+wil+onderzoek+naar+verbod+op+camerabrillen?channel=rss",
+   "title": "Zweedse toezichthouder wil onderzoek naar verbod op camerabrillen",
+   "published": "2026-12-21T09:59:24Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

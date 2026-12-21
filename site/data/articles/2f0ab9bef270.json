@@ -5,7 +5,7 @@
  "categories": [],
  "region": "EU",
  "published": "2026-12-17T12:14:42Z",
- "updated": "2026-12-17T12:15:54Z",
+ "updated": "2026-12-21T12:24:40Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -32,6 +32,15 @@
    "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5094",
    "title": "[UPDATE] [hoch] Mozilla Firefox, Mozilla Firefox ESR und Mozilla Thunderbird: Mehrere Schwachstellen",
    "published": "2026-12-17T12:15:54Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4216",
+   "title": "[UPDATE] [hoch] Mozilla Firefox, Firefox ESR, und Thunderbird: Mehrere Schwachstellen",
+   "published": "2026-12-21T12:24:40Z",
    "primary": true,
    "type": "CERT",
    "reliability": 5
@@ -65,6 +74,10 @@
   },
   {
    "date": "2026-12-17T12:15:54Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-21T12:24:40Z",
    "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
   }
  ]

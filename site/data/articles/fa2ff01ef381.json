@@ -1,0 +1,43 @@
+{
+ "id": "fa2ff01ef381",
+ "title": "Cloudflare dns-dienst vertrekt week later uit België: 'Geeft gebruikers meer tijd'",
+ "summary": "Internetbedrijf Cloudflare heeft besloten om een week later dan eerst aangekondigd te stoppen met het aanbieden van dns-dienst ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-21T10:26:43Z",
+ "updated": "2026-12-21T10:26:43Z",
+ "firstSeen": "2026-12-21T12:44:27Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966801/Cloudflare+dns-dienst+vertrekt+week+later+uit+Belgi%C3%AB%3A+%27Geeft+gebruikers+meer+tijd%27?channel=rss",
+   "title": "Cloudflare dns-dienst vertrekt week later uit België: 'Geeft gebruikers meer tijd'",
+   "published": "2026-12-21T10:26:43Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

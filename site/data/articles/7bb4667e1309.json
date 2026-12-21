@@ -1,0 +1,46 @@
+{
+ "id": "7bb4667e1309",
+ "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+ "summary": "Native Instruments is emailing customers who may be affected by a data breach involving their account information, the music technology company disclosed. The Berlin-based firm is behind music production and DJ tools such as Kontakt, Maschine and Traktor. “On 1 December 2026, Native Instruments identified that a…",
+ "categories": [
+  "aanvallen",
+  "datalekken"
+ ],
+ "region": "INT",
+ "published": "2026-12-21T08:28:26Z",
+ "updated": "2026-12-21T08:28:26Z",
+ "firstSeen": "2026-12-21T12:44:27Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
+   "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+   "published": "2026-12-21T08:28:26Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

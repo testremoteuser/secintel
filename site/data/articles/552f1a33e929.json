@@ -1,0 +1,45 @@
+{
+ "id": "552f1a33e929",
+ "title": "Argenta haalt website offline na hack, maar bankieren blijft veilig",
+ "summary": "De Belgische bank Argenta heeft zijn website offline gehaald vanwege een cyberaanval. Het gaat alleen om de algemene website. Internetbankieren is nog wel beschikbaar. Ook de app werkt nog. Details over de aanval zijn er nog niet, maar volgens Argenta zijn er bij de aanval geen bankgegevens of andere gevoelige data…",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "NL",
+ "published": "2026-12-21T10:55:25Z",
+ "updated": "2026-12-21T10:55:25Z",
+ "firstSeen": "2026-12-21T12:44:27Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255856/argenta-haalt-website-offline-na-hack-maar-bankieren-blijft-veilig.html",
+   "title": "Argenta haalt website offline na hack, maar bankieren blijft veilig",
+   "published": "2026-12-21T10:55:25Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

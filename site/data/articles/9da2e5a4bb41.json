@@ -1,0 +1,43 @@
+{
+ "id": "9da2e5a4bb41",
+ "title": "FBI: programmeurs cryptobedrijven doelwit van nepsollicitaties",
+ "summary": "Programmeurs van crypto- en blockchainbedrijven zijn het doelwit geworden van nepsollicitaties, uitgevoerd door een fictief ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-21T09:43:32Z",
+ "updated": "2026-12-21T09:43:32Z",
+ "firstSeen": "2026-12-21T12:44:27Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966793/FBI%3A+programmeurs+cryptobedrijven+doelwit+van+nepsollicitaties?channel=rss",
+   "title": "FBI: programmeurs cryptobedrijven doelwit van nepsollicitaties",
+   "published": "2026-12-21T09:43:32Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

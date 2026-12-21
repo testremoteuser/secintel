@@ -1,0 +1,46 @@
+{
+ "id": "e8f7b789a009",
+ "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+ "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek .",
+ "categories": [
+  "aanvallen",
+  "datalekken"
+ ],
+ "region": "INT",
+ "published": "2026-12-21T09:50:31Z",
+ "updated": "2026-12-21T09:50:31Z",
+ "firstSeen": "2026-12-21T12:44:27Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "published": "2026-12-21T09:50:31Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

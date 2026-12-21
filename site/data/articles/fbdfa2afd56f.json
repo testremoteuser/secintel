@@ -1,0 +1,45 @@
+{
+ "id": "fbdfa2afd56f",
+ "title": "1Password-extensie kon gegevens uit wachtwoordkluis aan websites lekken",
+ "summary": "Een kwetsbaarheid in de browser-extensie van wachtwoordmanager 1Password maakte het mogelijk voor malafide websites om gegevens ...",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-21T11:11:55Z",
+ "updated": "2026-12-21T11:11:55Z",
+ "firstSeen": "2026-12-21T12:44:27Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966808/1Password-extensie+kon+gegevens+uit+wachtwoordkluis+aan+websites+lekken?channel=rss",
+   "title": "1Password-extensie kon gegevens uit wachtwoordkluis aan websites lekken",
+   "published": "2026-12-21T11:11:55Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

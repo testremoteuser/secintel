@@ -5,7 +5,7 @@
  "categories": [],
  "region": "EU",
  "published": "2026-12-17T12:10:47Z",
- "updated": "2026-12-18T12:45:47Z",
+ "updated": "2026-12-21T12:41:38Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -62,6 +62,15 @@
    "primary": true,
    "type": "CERT",
    "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5451",
+   "title": "[NEU] [hoch] xwiki: Mehrere Schwachstellen ermöglichen Ausführen von beliebigem Programmcode mit Administratorrechten",
+   "published": "2026-12-21T12:41:38Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
   }
  ],
  "cves": [],
@@ -104,6 +113,10 @@
   },
   {
    "date": "2026-12-18T12:45:47Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-21T12:41:38Z",
    "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
   }
  ]

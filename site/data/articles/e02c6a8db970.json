@@ -1,0 +1,43 @@
+{
+ "id": "e02c6a8db970",
+ "title": "[UPDATE] [mittel] ClamAV und Cisco Secure Endpoint Connector: Mehrere Schwachstellen",
+ "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in ClamAV und Cisco Secure Endpoint Connector ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren und einen Denial-of-Service-Zustand herbeizuführen.",
+ "categories": [],
+ "region": "EU",
+ "published": "2026-12-21T12:25:52Z",
+ "updated": "2026-12-21T12:25:52Z",
+ "firstSeen": "2026-12-21T12:44:27Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4662",
+   "title": "[UPDATE] [mittel] ClamAV und Cisco Secure Endpoint Connector: Mehrere Schwachstellen",
+   "published": "2026-12-21T12:25:52Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

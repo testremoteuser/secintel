@@ -1,0 +1,43 @@
+{
+ "id": "f7b8bf57f12c",
+ "title": "Signs of sensitive data keep turning up in workplace AI prompts",
+ "summary": "Employees send a quarter of their workplace AI file uploads through free or personal accounts, and fewer than one in 20 meet the bar for using the tools effectively. NROC Security found both after analyzing about 280,000 AI interactions at selected customer organizations. More people, a lot more apps AI is turning…",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-21T05:00:17Z",
+ "updated": "2026-12-21T05:00:17Z",
+ "firstSeen": "2026-12-21T12:44:27Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/",
+   "title": "Signs of sensitive data keep turning up in workplace AI prompts",
+   "published": "2026-12-21T05:00:17Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

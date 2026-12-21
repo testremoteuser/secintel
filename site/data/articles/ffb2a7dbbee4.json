@@ -2,7 +2,7 @@
  "id": "ffb2a7dbbee4",
  "kind": "bundel",
  "title": "Microsoft Security Update Guide 15 december 2026: Microsoft Edge (Chromium), deel 6 van 8 (30 kwetsbaarheden)",
- "summary": "Dit is een bundel, geen los incident. Op 15 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 29 alleen hier (29x Gemiddeld) en 1 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+ "summary": "Dit is een bundel, geen los incident. Op 15 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 28 alleen hier (28x Gemiddeld) en 2 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
  "categories": [
   "kwetsbaarheden",
   "microsoft"
@@ -56,7 +56,7 @@
   "CVE-2026-148059"
  ],
  "severity": {
-  "cvss": 9.0,
+  "cvss": 9.6,
   "source": "NVD"
  },
  "likelihood": {
@@ -198,8 +198,8 @@
     "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148027",
     "published": "2026-12-15T16:00:00Z",
-    "cvss": null,
-    "cvssVector": null,
+    "cvss": 8.8,
+    "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "epss": 0.00817,
     "kev": false,
     "exploited": false,
@@ -213,13 +213,13 @@
      "reason": "Geraakt: Microsoft-ecosysteem."
     },
     "assessment": {
-     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "severity": "CVSS 8.8 (hoog), vector CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H.",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
      "likelihood": "EPSS 0.8% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },
-    "nvdChecked": null
+    "nvdChecked": "2026-12-21T12:45:36Z"
    },
    {
     "cve": "CVE-2026-148028",
@@ -640,28 +640,30 @@
     "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148044",
     "published": "2026-12-15T16:00:00Z",
-    "cvss": null,
-    "cvssVector": null,
+    "cvss": 9.6,
+    "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
     "epss": 0.00811,
     "kev": false,
     "exploited": false,
-    "articleId": null,
+    "articleId": "fd18509f3d92",
     "legacyId": "fd18509f3d92",
-    "standalone": null,
-    "priority": "Gemiddeld",
-    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "standalone": "prioriteit Hoog",
+    "priority": "Hoog",
+    "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
     "relevance": {
      "score": 3,
      "reason": "Geraakt: Microsoft-ecosysteem."
     },
     "assessment": {
-     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "severity": "CVSS 9.6 (kritiek), vector CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H.",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
      "likelihood": "EPSS 0.8% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
-     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+     "priority": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)"
     },
-    "nvdChecked": null
+    "nvdChecked": "2026-12-21T12:45:57Z",
+    "standaloneAxis": "prioriteit",
+    "promoted": true
    },
    {
     "cve": "CVE-2026-148046",

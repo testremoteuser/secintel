@@ -1,0 +1,43 @@
+{
+ "id": "ae7d37318a53",
+ "title": "[NEU] [mittel] sudo: Schwachstellen ermöglicht Privilegieneskalation",
+ "summary": "Ein lokaler Angreifer kann eine Schwachstelle in sudo ausnutzen, um seine Privilegien zu erweitern.",
+ "categories": [],
+ "region": "EU",
+ "published": "2026-12-21T12:41:37Z",
+ "updated": "2026-12-21T12:41:37Z",
+ "firstSeen": "2026-12-21T12:44:27Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5450",
+   "title": "[NEU] [mittel] sudo: Schwachstellen ermöglicht Privilegieneskalation",
+   "published": "2026-12-21T12:41:37Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "8c3e7a3d227c",
+ "title": "Senate GOP signals Davies’ nomination for national cyber director is dead",
+ "summary": "The Senate adjourned without a vote on the nomination of Kirsten Davies, leaving the federal government without a confirmed National Cyber Director at a time when it’s dealing with the surge of AI-driven cyberattacks and renewed urgency around previously-planned encryption upgrades. The Senate withdrew cloture from…",
+ "categories": [
+  "aanvallen",
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-20T20:52:37Z",
+ "updated": "2026-12-20T20:52:37Z",
+ "firstSeen": "2026-12-21T12:44:27Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/senate-adjourns-without-vote-kirsten-davies-national-cyber-director/",
+   "title": "Senate GOP signals Davies’ nomination for national cyber director is dead",
+   "published": "2026-12-20T20:52:37Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: overheid.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

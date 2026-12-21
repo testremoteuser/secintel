@@ -1,0 +1,45 @@
+{
+ "id": "041b9fe3f874",
+ "title": "Criminelen stelen bij Belgische belastingdienst gegevens 600.000 mensen",
+ "summary": "Bij een cyberaanval op de Belgische belastingdienst FOD Financiën hebben criminelen de persoonlijke gegevens van 600.000 ...",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "NL",
+ "published": "2026-12-21T11:27:08Z",
+ "updated": "2026-12-21T11:27:08Z",
+ "firstSeen": "2026-12-21T12:44:27Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966817/Criminelen+stelen+bij+Belgische+belastingdienst+gegevens+600_000+mensen?channel=rss",
+   "title": "Criminelen stelen bij Belgische belastingdienst gegevens 600.000 mensen",
+   "published": "2026-12-21T11:27:08Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

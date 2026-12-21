@@ -1,0 +1,43 @@
+{
+ "id": "3054453c49d3",
+ "title": "[NEU] [niedrig] HCL AppScan Source: Mehrere Schwachstellen",
+ "summary": "Ein Angreifer kann mehrere Schwachstellen in HCL AppScan Source ausnutzen, um beliebigen Programmcode auszuführen, Sicherheitsvorkehrungen zu umgehen, Dateien zu manipulieren, oder einen Denial of Service Zustand zu verursachen.",
+ "categories": [],
+ "region": "EU",
+ "published": "2026-12-21T12:41:10Z",
+ "updated": "2026-12-21T12:41:10Z",
+ "firstSeen": "2026-12-21T12:44:27Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5436",
+   "title": "[NEU] [niedrig] HCL AppScan Source: Mehrere Schwachstellen",
+   "published": "2026-12-21T12:41:10Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

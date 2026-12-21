@@ -3,11 +3,12 @@
  "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
  "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
  "categories": [
-  "aanvallen"
+  "aanvallen",
+  "datalekken"
  ],
  "region": "INT",
  "published": "2026-12-19T15:17:34Z",
- "updated": "2026-12-19T15:17:34Z",
+ "updated": "2026-12-21T10:38:11Z",
  "firstSeen": "2026-12-20T10:38:32Z",
  "eventDate": "",
  "sources": [
@@ -19,6 +20,15 @@
    "primary": false,
    "type": "media",
    "reliability": 4
+  },
+  {
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/",
+   "title": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003",
+   "published": "2026-12-21T10:38:11Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
   }
  ],
  "cves": [],
@@ -29,8 +39,8 @@
  },
  "legalStatus": "",
  "analysisType": "automatisch",
- "priority": "Gemiddeld",
- "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
  "actionRequired": false,
  "relevance": {
   "score": 1,
@@ -42,5 +52,10 @@
  },
  "hasAnalysis": false,
  "analysis": null,
- "updates": []
+ "updates": [
+  {
+   "date": "2026-12-21T10:38:11Z",
+   "note": "Aanvullende berichtgeving: Help Net Security"
+  }
+ ]
 }

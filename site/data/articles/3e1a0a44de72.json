@@ -1,0 +1,45 @@
+{
+ "id": "3e1a0a44de72",
+ "title": "Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records",
+ "summary": "Konami says hackers stole millions of customer registration and shipping records",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "INT",
+ "published": "2026-12-21T10:10:00Z",
+ "updated": "2026-12-21T10:10:00Z",
+ "firstSeen": "2026-12-21T12:44:27Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/japanese-game-konami-theft-eight/",
+   "title": "Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records",
+   "published": "2026-12-21T10:10:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

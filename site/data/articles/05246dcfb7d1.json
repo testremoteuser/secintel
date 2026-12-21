@@ -1,0 +1,45 @@
+{
+ "id": "05246dcfb7d1",
+ "title": "Kamervragen over cyberincident bij platform voor sportverenigingen",
+ "summary": "In de Tweede Kamer zijn vragen gesteld aan ministers Sterk van Langdurige Zorg, Jeugd en Sport en Van Weel van Justitie en ...",
+ "categories": [
+  "wet-nl"
+ ],
+ "region": "NL",
+ "published": "2026-12-21T12:21:22Z",
+ "updated": "2026-12-21T12:21:22Z",
+ "firstSeen": "2026-12-21T12:44:27Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966830/Kamervragen+over+cyberincident+bij+platform+voor+sportverenigingen?channel=rss",
+   "title": "Kamervragen over cyberincident bij platform voor sportverenigingen",
+   "published": "2026-12-21T12:21:22Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "b11a4f593dbf",
+ "title": "Voip-platform Mitel MiCollab waarschuwt voor misbruik van kritieke lekken",
+ "summary": "Voip-platform Mitel MiCollab waarschuwt klanten dat aanvallers actief misbruik maken van kritieke kwetsbaarheden in het product ...",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-21T08:29:25Z",
+ "updated": "2026-12-21T08:29:25Z",
+ "firstSeen": "2026-12-21T12:44:27Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966788/Voip-platform+Mitel+MiCollab+waarschuwt+voor+misbruik+van+kritieke+lekken?channel=rss",
+   "title": "Voip-platform Mitel MiCollab waarschuwt voor misbruik van kritieke lekken",
+   "published": "2026-12-21T08:29:25Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Nederland, actief misbruik.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}
