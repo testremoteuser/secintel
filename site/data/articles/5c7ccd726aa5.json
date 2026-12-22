@@ -7,7 +7,7 @@
  ],
  "region": "NL",
  "published": "2026-12-17T12:37:00Z",
- "updated": "2026-12-17T18:17:37Z",
+ "updated": "2026-12-22T08:51:00Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -28,6 +28,15 @@
    "primary": false,
    "type": "media",
    "reliability": 3
+  },
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966983/Coinbase+meldt+datalek+met+identiteitsbewijzen+van+gebruikers?channel=rss",
+   "title": "Coinbase meldt datalek met identiteitsbewijzen van gebruikers",
+   "published": "2026-12-22T08:51:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
   }
  ],
  "cves": [],
@@ -55,6 +64,10 @@
   {
    "date": "2026-12-17T18:17:37Z",
    "note": "Aanvullende berichtgeving: Tweakers"
+  },
+  {
+   "date": "2026-12-22T08:51:00Z",
+   "note": "Aanvullende berichtgeving: Security.nl"
   }
  ]
 }

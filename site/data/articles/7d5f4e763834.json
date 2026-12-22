@@ -1,0 +1,43 @@
+{
+ "id": "7d5f4e763834",
+ "title": "[NEU] [niedrig] Devolutions Server: Mehrere Schwachstellen",
+ "summary": "Ein Angreifer kann mehrere Schwachstellen in Devolutions Server ausnutzen, um vertrauliche Informationen offenzulegen, und um Sicherheitsvorkehrungen zu umgehen.",
+ "categories": [],
+ "region": "EU",
+ "published": "2026-12-22T10:40:49Z",
+ "updated": "2026-12-22T10:40:49Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5480",
+   "title": "[NEU] [niedrig] Devolutions Server: Mehrere Schwachstellen",
+   "published": "2026-12-22T10:40:49Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

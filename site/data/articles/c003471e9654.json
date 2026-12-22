@@ -1,0 +1,45 @@
+{
+ "id": "c003471e9654",
+ "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+ "summary": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek .",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "INT",
+ "published": "2026-12-22T11:52:33Z",
+ "updated": "2026-12-22T11:52:33Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+   "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+   "published": "2026-12-22T11:52:33Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

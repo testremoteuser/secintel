@@ -1,0 +1,46 @@
+{
+ "id": "698db751238b",
+ "title": "Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts",
+ "summary": "Cybercriminals are emptying cryptocurrency wallets on iPhones and breaking into their owners’ Instagram and Telegram accounts with exploit kits once associated with cyberespionage, according to Kaspersky. The campaign was spotted in early December and involves two kits, Coruna and DarkSword. Coruna targets iPhones…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-22T09:38:23Z",
+ "updated": "2026-12-22T09:38:23Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/",
+   "title": "Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts",
+   "published": "2026-12-22T09:38:23Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

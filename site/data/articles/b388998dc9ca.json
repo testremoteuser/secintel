@@ -1,0 +1,45 @@
+{
+ "id": "b388998dc9ca",
+ "title": "Federal Authorization to Operate (ATO) is a decision about trust",
+ "summary": "Government leaders are not simply approving documentation. They are accepting mission risk. The central challenge for vendors is often not whether a product performs well, but about whether government stakeholders can clearly understand how the system works, what it depends on, how it is governed, and what happens if…",
+ "categories": [
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-22T06:00:13Z",
+ "updated": "2026-12-22T06:00:13Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/rapidfort-federal-authorization-to-operate/",
+   "title": "Federal Authorization to Operate (ATO) is a decision about trust",
+   "published": "2026-12-22T06:00:13Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: overheid.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

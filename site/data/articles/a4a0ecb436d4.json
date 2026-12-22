@@ -5,7 +5,7 @@
  "categories": [],
  "region": "EU",
  "published": "2026-12-17T12:10:47Z",
- "updated": "2026-12-21T12:41:38Z",
+ "updated": "2026-12-22T11:15:52Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -71,6 +71,24 @@
    "primary": true,
    "type": "CERT",
    "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2218",
+   "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (perl-HTTP-Daemon): Schwachstelle ermöglicht Ausführen von beliebigem Programmcode mit den Rechten des Dienstes",
+   "published": "2026-12-22T10:42:43Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1370",
+   "title": "[UPDATE] [mittel] Redis: Mehrere Schwachstellen ermöglichen Ausführen von beliebigem Programmcode",
+   "published": "2026-12-22T11:15:52Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
   }
  ],
  "cves": [],
@@ -117,6 +135,14 @@
   },
   {
    "date": "2026-12-21T12:41:38Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-22T10:42:43Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-22T11:15:52Z",
    "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
   }
  ]

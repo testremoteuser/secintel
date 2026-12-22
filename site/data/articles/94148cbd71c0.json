@@ -1,0 +1,43 @@
+{
+ "id": "94148cbd71c0",
+ "title": "Your AI agent installed a package, but who checked what came with it?",
+ "summary": "AI coding agents will install software with known security holes if a project asks for it. Two researchers at the Qatar Computing Research Institute have built a tool that checks each package first. In their tests, it stopped every risky install command the agents issued. Developers who let an agent run commands on…",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-22T06:30:51Z",
+ "updated": "2026-12-22T06:30:51Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/",
+   "title": "Your AI agent installed a package, but who checked what came with it?",
+   "published": "2026-12-22T06:30:51Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

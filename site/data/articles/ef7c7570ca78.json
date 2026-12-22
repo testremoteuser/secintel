@@ -1,0 +1,45 @@
+{
+ "id": "ef7c7570ca78",
+ "title": "Windows Updates Left Unpatched Weeks After Release",
+ "summary": "Nexthink says a quarter of Windows devices hadn’t installed patches 20 days after release",
+ "categories": [
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-22T10:05:00Z",
+ "updated": "2026-12-22T10:05:00Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/windows-updates-left-unpatched/",
+   "title": "Windows Updates Left Unpatched Weeks After Release",
+   "published": "2026-12-22T10:05:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

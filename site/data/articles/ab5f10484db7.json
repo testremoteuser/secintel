@@ -1,0 +1,47 @@
+{
+ "id": "ab5f10484db7",
+ "title": "Beijing is recruiting the engineers behind American AI",
+ "summary": "On Oct. 19, the U.S. State Department sanctioned five China-based entities tied to Linwei Ding, the former Google engineer convicted of stealing AI trade secrets. Among them was MiraclePlus, a Beijing incubator often called China’s Y Combinator, which backed the startup Mr. Ding founded. The department found it gave…",
+ "categories": [
+  "purview",
+  "overheid",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-22T11:00:00Z",
+ "updated": "2026-12-22T11:00:00Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed/",
+   "title": "Beijing is recruiting the engineers behind American AI",
+   "published": "2026-12-22T11:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, overheid.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "d9df264fced1",
+ "title": "Proton brengt versleutelde vertaaldienst uit die toon kan aanpassen",
+ "summary": "Proton heeft een losstaande vertaaldienst uitgebracht. Proton Translate kan teksten vertalen, maar ook afbeeldingen en documenten. Voor afbeeldingen, documenten en langere teksten is wel een account nodig. De tool werkt op basis van Lumo, Protons eigen privacyvriendelijke taalmodel.",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-21T14:12:12Z",
+ "updated": "2026-12-21T14:12:12Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255862/proton-brengt-versleutelde-vertaaldienst-uit-die-toon-kan-aanpassen.html",
+   "title": "Proton brengt versleutelde vertaaldienst uit die toon kan aanpassen",
+   "published": "2026-12-21T14:12:12Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

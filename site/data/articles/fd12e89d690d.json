@@ -1,0 +1,49 @@
+{
+ "id": "fd12e89d690d",
+ "title": "Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world",
+ "summary": "Microsoft CEO Satya Nadella says artificial intelligence has broken the economics of cyber defense, with attackers exploiting software flaws faster than defenders can fix them, and each AI advance raising the cost of staying secure. The essay posted on X and LinkedIn , echoes a quote from JPMorgan Chase CEO Jamie…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden",
+  "microsoft",
+  "defender",
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-21T15:53:57Z",
+ "updated": "2026-12-21T15:53:57Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax/",
+   "title": "Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world",
+   "published": "2026-12-21T15:53:57Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 5,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie, overheid.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

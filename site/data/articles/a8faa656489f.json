@@ -8,7 +8,7 @@
  ],
  "region": "INT",
  "published": "2026-12-18T22:41:27Z",
- "updated": "2026-12-18T22:41:27Z",
+ "updated": "2026-12-21T13:45:35Z",
  "firstSeen": "2026-12-19T10:32:40Z",
  "eventDate": "",
  "sources": [
@@ -17,6 +17,15 @@
    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
    "published": "2026-12-18T22:41:27Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  },
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+   "published": "2026-12-21T13:45:35Z",
    "primary": false,
    "type": "media",
    "reliability": 4
@@ -43,5 +52,10 @@
  },
  "hasAnalysis": false,
  "analysis": null,
- "updates": []
+ "updates": [
+  {
+   "date": "2026-12-21T13:45:35Z",
+   "note": "Aanvullende berichtgeving: SecurityWeek"
+  }
+ ]
 }

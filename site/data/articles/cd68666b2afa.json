@@ -1,0 +1,65 @@
+{
+ "id": "cd68666b2afa",
+ "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+ "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-22T02:39:40Z",
+ "updated": "2026-12-22T07:06:58Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "published": "2026-12-22T07:06:58Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  },
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "published": "2026-12-22T02:39:40Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [
+  "CVE-2026-145459"
+ ],
+ "severity": {
+  "cvss": 7.0,
+  "source": "NVD",
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+ },
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [
+  {
+   "date": "2026-12-22T02:39:40Z",
+   "note": "Aanvullende berichtgeving: The Hacker News"
+  }
+ ],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "a78591e24242",
+ "title": "Fake IT Support Call Precedes Mass SharePoint Download",
+ "summary": "Bulk SharePoint downloads ran under an account targeted in a fake IT support call on Teams",
+ "categories": [
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-21T15:00:00Z",
+ "updated": "2026-12-21T15:00:00Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/ontinue-teams-vishing-sharepoint/",
+   "title": "Fake IT Support Call Precedes Mass SharePoint Download",
+   "published": "2026-12-21T15:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "9de1a51c8c49",
+ "title": "Arbeidsinspectie beëindigt toezicht op C2000-systeem politie",
+ "summary": "De Arbeidsinspectie heeft het toezicht op het C2000-systeem van de politie beëindigd. C2000 is het systeem waar de ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-22T11:20:29Z",
+ "updated": "2026-12-22T11:20:29Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967021/Arbeidsinspectie+be%C3%ABindigt+toezicht+op+C2000-systeem+politie?channel=rss",
+   "title": "Arbeidsinspectie beëindigt toezicht op C2000-systeem politie",
+   "published": "2026-12-22T11:20:29Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

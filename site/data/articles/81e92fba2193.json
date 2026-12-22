@@ -1,0 +1,45 @@
+{
+ "id": "81e92fba2193",
+ "title": "Apple dicht lek ingezet bij 'zeer geraffineerde' aanval tegen iPhone-gebruikers",
+ "summary": "Apple heeft updates uitgebracht voor een iOS-kwetsbaarheid die bij een 'zeer geraffineerde' aanval tegen iPhone-gebruikers is ...",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-22T09:16:00Z",
+ "updated": "2026-12-22T09:16:00Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966988/Apple+dicht+lek+ingezet+bij+%27zeer+geraffineerde%27+aanval+tegen+iPhone-gebruikers?channel=rss",
+   "title": "Apple dicht lek ingezet bij 'zeer geraffineerde' aanval tegen iPhone-gebruikers",
+   "published": "2026-12-22T09:16:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "1a291d31b340",
+ "title": "Unsealed indictment names 2 more members of ShinyHunters hacking group",
+ "summary": "Federal prosecutors in Seattle have unsealed an indictment charging two French men as members of ShinyHunters , a hacking group accused of stealing data from more than 60 companies and of operating BreachForums, which grew into one of the largest English-language hacking forums. The indictment, initially filed in…",
+ "categories": [
+  "aanvallen",
+  "datalekken"
+ ],
+ "region": "INT",
+ "published": "2026-12-21T22:03:55Z",
+ "updated": "2026-12-21T22:03:55Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/unsealed-indictment-shinyhunters-breachforums-french-men-charged/",
+   "title": "Unsealed indictment names 2 more members of ShinyHunters hacking group",
+   "published": "2026-12-21T22:03:55Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: identity, data of detectie, Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

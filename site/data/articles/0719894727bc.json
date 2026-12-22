@@ -5,7 +5,7 @@
  "categories": [],
  "region": "INT",
  "published": "2026-12-15T02:00:03Z",
- "updated": "2026-12-21T02:05:17Z",
+ "updated": "2026-12-22T02:00:02Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -53,6 +53,15 @@
    "primary": true,
    "type": "onderzoeker",
    "reliability": 4
+  },
+  {
+   "name": "SANS Internet Storm Center",
+   "url": "https://isc.sans.edu/diary/rss/33646",
+   "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+   "published": "2026-12-22T02:00:02Z",
+   "primary": true,
+   "type": "onderzoeker",
+   "reliability": 4
   }
  ],
  "cves": [],
@@ -91,6 +100,10 @@
   },
   {
    "date": "2026-12-21T02:05:17Z",
+   "note": "Aanvullende berichtgeving: SANS Internet Storm Center"
+  },
+  {
+   "date": "2026-12-22T02:00:02Z",
    "note": "Aanvullende berichtgeving: SANS Internet Storm Center"
   }
  ]

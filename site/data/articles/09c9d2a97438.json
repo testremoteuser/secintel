@@ -1,0 +1,45 @@
+{
+ "id": "09c9d2a97438",
+ "title": "Microsoft Moves Post-Quantum Target to 2027, Citing AI Risks",
+ "summary": "Microsoft moved its quantum-safe target up two years, warning AI may expose cryptographic flaws",
+ "categories": [
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-21T14:00:00Z",
+ "updated": "2026-12-21T14:00:00Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/microsoft-post-quantum-target-2027/",
+   "title": "Microsoft Moves Post-Quantum Target to 2027, Citing AI Risks",
+   "published": "2026-12-21T14:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

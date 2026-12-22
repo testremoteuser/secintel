@@ -8,7 +8,7 @@
  ],
  "region": "EU",
  "published": "2026-12-17T10:05:46Z",
- "updated": "2026-12-21T12:40:47Z",
+ "updated": "2026-12-22T10:28:40Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -1181,6 +1181,15 @@
    "primary": true,
    "type": "CERT",
    "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4187",
+   "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (libXi, libXrender, ansible-collection-redhat-leapp) und Red Hat Build of Apache Camel for Quarkus: Mehrere Schwachstellen",
+   "published": "2026-12-22T10:28:40Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
   }
  ],
  "cves": [],
@@ -1719,6 +1728,10 @@
   },
   {
    "date": "2026-12-21T12:40:47Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-22T10:28:40Z",
    "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
   }
  ]

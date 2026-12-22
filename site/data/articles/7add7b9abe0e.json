@@ -1,0 +1,43 @@
+{
+ "id": "7add7b9abe0e",
+ "title": "Consumentenbond waarschuwt voor Meta AI-agent Muse: 'Niet gebruiken'",
+ "summary": "De Consumentenbond waarschuwt mensen voor de AI-agent Muse van Meta en raadt aan die niet te gebruiken. De bond stelt op basis ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-22T08:26:04Z",
+ "updated": "2026-12-22T08:26:04Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/966982/Consumentenbond+waarschuwt+voor+Meta+AI-agent+Muse%3A+%27Niet+gebruiken%27?channel=rss",
+   "title": "Consumentenbond waarschuwt voor Meta AI-agent Muse: 'Niet gebruiken'",
+   "published": "2026-12-22T08:26:04Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

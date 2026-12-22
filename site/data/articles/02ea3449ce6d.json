@@ -1,0 +1,45 @@
+{
+ "id": "02ea3449ce6d",
+ "title": "Schotse gezondheidsdienst krijgt boete voor zeer gevoelig datalek",
+ "summary": "De Schotse gezondheidsdienst NHS Dumfries and Galloway heeft wegens een zeer gevoelig datalek, waarbij de gegevens van meer dan ...",
+ "categories": [
+  "datalekken"
+ ],
+ "region": "NL",
+ "published": "2026-12-22T11:01:07Z",
+ "updated": "2026-12-22T11:01:07Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967004/Schotse+gezondheidsdienst+krijgt+boete+voor+zeer+gevoelig+datalek?channel=rss",
+   "title": "Schotse gezondheidsdienst krijgt boete voor zeer gevoelig datalek",
+   "published": "2026-12-22T11:01:07Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

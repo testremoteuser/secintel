@@ -1,0 +1,46 @@
+{
+ "id": "b8386bdd4739",
+ "title": "Section 702 spying powers re-upped temporarily, with some changes and an uncertain future",
+ "summary": "Congress sent legislation to President Donald Trump Sunday that would re-up a set of divisive spying powers for six months, while closing off a dedicated court’s ability to allow surveillance beyond June and again demanding declassification of one of the court’s secret opinions on the surveillance program. Section 702…",
+ "categories": [
+  "aanvallen",
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-21T20:35:50Z",
+ "updated": "2026-12-21T20:35:50Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/fisa-section-702-temporary-six-month-reauthorization-june-2027/",
+   "title": "Section 702 spying powers re-upped temporarily, with some changes and an uncertain future",
+   "published": "2026-12-21T20:35:50Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: overheid.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

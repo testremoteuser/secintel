@@ -1,0 +1,43 @@
+{
+ "id": "34f80c1d57df",
+ "title": "[NEU] [hoch] Sonatype Nexus Repository Manager: Mehrere Schwachstellen",
+ "summary": "Ein entfernter Angreifer kann mehrere Schwachstellen in Sonatype Nexus Repository Manager ausnutzen, um Benutzerrechte zu erlangen, Dateien zu manipulieren oder vertrauliche Informationen offenzulegen.",
+ "categories": [],
+ "region": "EU",
+ "published": "2026-12-22T10:40:50Z",
+ "updated": "2026-12-22T10:40:50Z",
+ "firstSeen": "2026-12-22T12:29:23Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5482",
+   "title": "[NEU] [hoch] Sonatype Nexus Repository Manager: Mehrere Schwachstellen",
+   "published": "2026-12-22T10:40:50Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}
