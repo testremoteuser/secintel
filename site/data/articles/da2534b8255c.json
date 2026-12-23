@@ -1,0 +1,46 @@
+{
+ "id": "da2534b8255c",
+ "title": "Hacker dringt W3C binnen via eigen HTML-validator en steelt wachtwoordhashes",
+ "summary": "Een aanvaller is op 19 december binnengedrongen bij webstandaardenorganisatie W3C via een kwetsbaarheid in de openbare validatortool voor HTML-code. De hacker vond daarna SSH-sleutels en systeemwachtwoorden waarmee hij verder doordrong. Dit meldt het W3C in een blogpost.",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-23T09:31:09Z",
+ "updated": "2026-12-23T09:31:09Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255890/hacker-dringt-w3c-binnen-via-eigen-html-validator-en-steelt-wachtwoordhashes.html",
+   "title": "Hacker dringt W3C binnen via eigen HTML-validator en steelt wachtwoordhashes",
+   "published": "2026-12-23T09:31:09Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

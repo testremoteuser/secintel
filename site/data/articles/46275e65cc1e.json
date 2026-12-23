@@ -1,0 +1,46 @@
+{
+ "id": "46275e65cc1e",
+ "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+ "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
+ "categories": [
+  "aanvallen",
+  "datalekken"
+ ],
+ "region": "INT",
+ "published": "2026-12-23T09:15:10Z",
+ "updated": "2026-12-23T09:15:10Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "published": "2026-12-23T09:15:10Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

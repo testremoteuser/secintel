@@ -1,0 +1,43 @@
+{
+ "id": "bd6962445031",
+ "title": "ABN Amro moet fraudeslachtoffers 228.000 euro betalen: 'Zorgplicht geschonden'",
+ "summary": "ABN Amro moet klanten die het slachtoffer van bankhelpdeskfraude zijn geworden in totaal 228.000 euro betalen, zo heeft de ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-22T15:29:32Z",
+ "updated": "2026-12-22T15:29:32Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967087/ABN+Amro+moet+fraudeslachtoffers+228_000+euro+betalen%3A+%27Zorgplicht+geschonden%27?channel=rss",
+   "title": "ABN Amro moet fraudeslachtoffers 228.000 euro betalen: 'Zorgplicht geschonden'",
+   "published": "2026-12-22T15:29:32Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

@@ -36,14 +36,7 @@
   "exploitedReported": false
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [
-  {
-   "date": "2026-12-22T12:31:55Z",
-   "note": "Eerder gebundeld, nu los bericht: prioriteit Hoog. Ernst: CVSS 9.0 (kritiek), vector CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H. Misbruik: Geen misbruik gemeld en niet in CISA KEV. Kans: EPSS 0.7% kans op misbruik binnen 30 dagen."
-  }
- ],
  "priority": "Hoog",
  "priorityReason": "CVSS 9.0 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
  "actionRequired": false,
@@ -54,5 +47,13 @@
   "nl": false,
   "eu": false,
   "government": false
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": [
+  {
+   "date": "2026-12-22T12:31:55Z",
+   "note": "Eerder gebundeld, nu los bericht: prioriteit Hoog. Ernst: CVSS 9.0 (kritiek), vector CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H. Misbruik: Geen misbruik gemeld en niet in CISA KEV. Kans: EPSS 0.7% kans op misbruik binnen 30 dagen."
+  }
+ ]
 }

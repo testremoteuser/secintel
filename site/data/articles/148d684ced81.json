@@ -1,0 +1,43 @@
+{
+ "id": "148d684ced81",
+ "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+ "summary": "Wireshark has a new feature: process metadata capture. By default, on all operating systems, Wireshark includes the process ID, thread ID, process name and start time for packets that can be associated with a process. In this example, I retrieved the page on isc.sans.edu with Curl: In the packet details pane, under…",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-23T08:24:03Z",
+ "updated": "2026-12-23T08:24:03Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "SANS Internet Storm Center",
+   "url": "https://isc.sans.edu/diary/rss/33650",
+   "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+   "published": "2026-12-23T08:24:03Z",
+   "primary": true,
+   "type": "onderzoeker",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

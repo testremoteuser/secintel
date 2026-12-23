@@ -9,7 +9,7 @@
  ],
  "region": "EU",
  "published": "2026-12-17T10:00:47Z",
- "updated": "2026-12-22T12:05:46Z",
+ "updated": "2026-12-23T11:45:47Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -3873,6 +3873,753 @@
    "primary": true,
    "type": "CERT",
    "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2536",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+   "published": "2026-12-22T12:40:59Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5491",
+   "title": "[NEU] [mittel] HCL Commerce: Schwachstelle ermöglicht Offenlegung von Informationen",
+   "published": "2026-12-22T13:10:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-0010",
+   "title": "[UPDATE] [mittel] ffmpeg: Schwachstelle ermöglicht Offenlegung von Informationen",
+   "published": "2026-12-23T08:30:46Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0776",
+   "title": "[UPDATE] [mittel] Node.js: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:30:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-1906",
+   "title": "[UPDATE] [hoch] libsndfile: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:30:48Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0775",
+   "title": "[UPDATE] [niedrig] OpenSSH: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+   "published": "2026-12-23T08:30:49Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3759",
+   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:30:49Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0725",
+   "title": "[UPDATE] [hoch] FreeRDP: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:30:50Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0514",
+   "title": "[UPDATE] [hoch] FreeRDP: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:30:50Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0244",
+   "title": "[UPDATE] [mittel] FreeRDP: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:30:50Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0880",
+   "title": "[UPDATE] [mittel] FreeRDP: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:31:19Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0997",
+   "title": "[UPDATE] [hoch] Mozilla Firefox und Thunderbird: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:31:21Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1143",
+   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:31:22Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1057",
+   "title": "[UPDATE] [mittel] GNU tar: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+   "published": "2026-12-23T08:31:22Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1228",
+   "title": "[UPDATE] [hoch] Mozilla Thunderbird, Firefox ESR und Firefox: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:31:45Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1405",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:31:46Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1587",
+   "title": "[UPDATE] [niedrig] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "published": "2026-12-23T08:31:48Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1802",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:31:50Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1827",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "published": "2026-12-23T08:31:52Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1933",
+   "title": "[UPDATE] [hoch] FreeRDP: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:31:56Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1963",
+   "title": "[UPDATE] [mittel] FreeRDP: Schwachstelle ermöglicht Codeausführung und Denial of Service",
+   "published": "2026-12-23T08:31:57Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1959",
+   "title": "[UPDATE] [hoch] Mozilla Firefox, Firefox ESR und Thunderbird: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:31:59Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2004",
+   "title": "[UPDATE] [hoch] Node.js: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:32:20Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2058",
+   "title": "[UPDATE] [hoch] FasterXML Jackson: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:32:21Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2011",
+   "title": "[UPDATE] [hoch] ffmpeg: Schwachstelle ermöglicht Codeausführung und Denial of Service",
+   "published": "2026-12-23T08:32:21Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2248",
+   "title": "[UPDATE] [mittel] FreeRDP: Schwachstelle ermöglicht Codeausführung und Denial of Service",
+   "published": "2026-12-23T08:32:23Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2209",
+   "title": "[UPDATE] [mittel] FreeRDP: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:32:23Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2382",
+   "title": "[UPDATE] [mittel] Linux Kernel: Schwachstelle ermöglicht Denial of Service",
+   "published": "2026-12-23T08:32:26Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2384",
+   "title": "[UPDATE] [hoch] FreeRDP: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:32:26Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2428",
+   "title": "[UPDATE] [hoch] libssh: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:32:28Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2413",
+   "title": "[UPDATE] [hoch] FreeRDP: Schwachstelle ermöglicht Codeausführung",
+   "published": "2026-12-23T08:32:28Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2585",
+   "title": "[UPDATE] [mittel] Node.js: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:32:29Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2633",
+   "title": "[UPDATE] [mittel] GNU tar: Mehrere Schwachstellen ermöglichen Manipulation von Dateien",
+   "published": "2026-12-23T08:32:30Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2640",
+   "title": "[UPDATE] [kritisch] Linux Kernel: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:32:50Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2680",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:32:51Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2776",
+   "title": "[UPDATE] [mittel] FreeRDP: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:32:53Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2847",
+   "title": "[UPDATE] [mittel] Perl: Schwachstelle ermöglicht Denial of Service",
+   "published": "2026-12-23T08:32:54Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2832",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:32:54Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2961",
+   "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (mrtg, kbd, urwid): Mehrere Schwachstellen",
+   "published": "2026-12-23T08:32:58Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3057",
+   "title": "[UPDATE] [mittel] FreeRDP: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+   "published": "2026-12-23T08:33:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3580",
+   "title": "[UPDATE] [hoch] libsndfile: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "published": "2026-12-23T08:33:29Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3603",
+   "title": "[UPDATE] [mittel] FreeRDP: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:33:30Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3657",
+   "title": "[UPDATE] [mittel] Linux Kernel: Schwachstelle ermöglicht Denial of Service",
+   "published": "2026-12-23T08:33:50Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3716",
+   "title": "[UPDATE] [hoch] CPython: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:33:52Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3820",
+   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:33:55Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4117",
+   "title": "[UPDATE] [kritisch] Node.js: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:34:20Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4181",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+   "published": "2026-12-23T08:34:22Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4282",
+   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen ermöglichen Offenlegung von Informationen",
+   "published": "2026-12-23T08:34:24Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4419",
+   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:34:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4554",
+   "title": "[UPDATE] [mittel] Spotfire Server: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:34:50Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4705",
+   "title": "[UPDATE] [mittel] MediaWiki: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:35:14Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4731",
+   "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (lerc, librabbitmq, libgsf, xdg-desktop-portal, rapidjson): Mehrere Schwachstellen",
+   "published": "2026-12-23T08:35:15Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4764",
+   "title": "[UPDATE] [hoch] ffmpeg: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:35:17Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4834",
+   "title": "[UPDATE] [mittel] FreeRDP: Schwachstelle ermöglicht Denial of Service",
+   "published": "2026-12-23T08:35:18Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4865",
+   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:35:19Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4844",
+   "title": "[UPDATE] [mittel] Xen: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:35:19Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5007",
+   "title": "[UPDATE] [hoch] Xen: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:35:42Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5255",
+   "title": "[UPDATE] [mittel] Xen: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "published": "2026-12-23T08:36:07Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5257",
+   "title": "[UPDATE] [hoch] ImageMagick: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:36:07Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5250",
+   "title": "[UPDATE] [niedrig] GNU libc: Schwachstelle ermöglicht Denial of Service",
+   "published": "2026-12-23T08:36:08Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5309",
+   "title": "[UPDATE] [mittel] Xen: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:36:09Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4172",
+   "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (xdg-dbus-proxy): Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+   "published": "2026-12-23T09:10:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5492",
+   "title": "[NEU] [kritisch] Adobe Experience Manager: Schwachstelle ermöglicht Codeausführung",
+   "published": "2026-12-23T09:40:46Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5493",
+   "title": "[NEU] [hoch] Red Hat Enterprise Linux (Camel, Quarkus): Mehrere Schwachstellen ermöglichen Umgehen von Sicherheitsvorkehrungen",
+   "published": "2026-12-23T10:10:46Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5494",
+   "title": "[NEU] [mittel] IBM SPSS: Schwachstelle ermöglicht Denial of Service",
+   "published": "2026-12-23T10:10:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5496",
+   "title": "[NEU] [UNGEPATCHT] [kritisch] Grafana: Mehrere Schwachstellen",
+   "published": "2026-12-23T10:20:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5495",
+   "title": "[NEU] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+   "published": "2026-12-23T10:20:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5497",
+   "title": "[NEU] [mittel] IBM DB2: Mehrere Schwachstellen",
+   "published": "2026-12-23T10:25:46Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5498",
+   "title": "[NEU] [mittel] OpenSSL: Schwachstelle ermöglicht Denial of Service",
+   "published": "2026-12-23T10:25:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4320",
+   "title": "[UPDATE] [mittel] IBM WebSphere Application Server: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "published": "2026-12-23T10:25:48Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5501",
+   "title": "[NEU] [niedrig] Snipe-IT: Schwachstelle ermöglicht Offenlegung von Informationen",
+   "published": "2026-12-23T10:30:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5500",
+   "title": "[NEU] [mittel] dbus: Schwachstelle ermöglicht Denial of Service",
+   "published": "2026-12-23T10:30:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5499",
+   "title": "[NEU] [hoch] IBM Semeru Runtime: Mehrere Schwachstellen",
+   "published": "2026-12-23T10:30:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5502",
+   "title": "[NEU] [mittel] Kibana: Mehrere Schwachstellen",
+   "published": "2026-12-23T10:40:46Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5503",
+   "title": "[NEU] [hoch] Pexip Infinity: Mehrere Schwachstellen",
+   "published": "2026-12-23T10:55:46Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5506",
+   "title": "[NEU] [mittel] OpenTofu: Schwachstelle ermöglicht Offenlegung von Informationen",
+   "published": "2026-12-23T11:00:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5505",
+   "title": "[NEU] [mittel] Adobe Photoshop: Mehrere Schwachstellen ermöglichen Codeausführung",
+   "published": "2026-12-23T11:00:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5508",
+   "title": "[NEU] [hoch] Red Hat OpenShift GitOps: Mehrere Schwachstellen",
+   "published": "2026-12-23T11:25:46Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5507",
+   "title": "[NEU] [mittel] libarchive: Schwachstelle ermöglicht Manipulation von Dateien",
+   "published": "2026-12-23T11:25:46Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5509",
+   "title": "[NEU] [mittel] GNU Emacs: Mehrere Schwachstellen ermöglichen Codeausführung",
+   "published": "2026-12-23T11:40:46Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5510",
+   "title": "[NEU] [mittel] HAProxy : Mehrere Schwachstellen ermöglichen Denial of Service",
+   "published": "2026-12-23T11:45:46Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5512",
+   "title": "[NEU] [hoch] QEMU: Mehrere Schwachstellen",
+   "published": "2026-12-23T11:45:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5511",
+   "title": "[NEU] [UNGEPATCHT] [hoch] OpenJPEG: Mehrere Schwachstellen",
+   "published": "2026-12-23T11:45:47Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
   }
  ],
  "cves": [],
@@ -5607,6 +6354,338 @@
   },
   {
    "date": "2026-12-22T12:05:46Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-22T12:40:59Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-22T13:10:47Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:30:46Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:30:47Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:30:48Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:30:49Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:30:49Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:30:50Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:30:50Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:30:50Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:31:19Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:31:21Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:31:22Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:31:22Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:31:45Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:31:46Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:31:48Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:31:50Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:31:52Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:31:56Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:31:57Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:31:59Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:32:20Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:32:21Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:32:21Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:32:23Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:32:23Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:32:26Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:32:26Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:32:28Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:32:28Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:32:29Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:32:30Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:32:50Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:32:51Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:32:53Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:32:54Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:32:54Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:32:58Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:33:00Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:33:29Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:33:30Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:33:50Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:33:52Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:33:55Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:34:20Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:34:22Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:34:24Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:34:47Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:34:50Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:35:14Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:35:15Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:35:17Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:35:18Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:35:19Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:35:19Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:35:42Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:36:07Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:36:07Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:36:08Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:36:09Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T09:10:47Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T09:40:46Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T10:10:46Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T10:10:47Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T10:20:47Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T10:20:47Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T10:25:46Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T10:25:47Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T10:25:48Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T10:30:47Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T10:30:47Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T10:30:47Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T10:40:46Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T10:55:46Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T11:00:47Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T11:00:47Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T11:25:46Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T11:25:46Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T11:40:46Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T11:45:46Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T11:45:47Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T11:45:47Z",
    "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
   }
  ]

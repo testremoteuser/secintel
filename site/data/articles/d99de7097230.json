@@ -1,0 +1,46 @@
+{
+ "id": "d99de7097230",
+ "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+ "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company…",
+ "categories": [
+  "aanvallen",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-23T08:06:55Z",
+ "updated": "2026-12-23T08:06:55Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "published": "2026-12-23T08:06:55Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

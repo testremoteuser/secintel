@@ -1,0 +1,46 @@
+{
+ "id": "deed1ef41d38",
+ "title": "Defending against agentic attacks without replacing your security stack",
+ "summary": "As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional security operations can respond. Agentic attackers can reason, adjust their strategies, and exploit weaknesses autonomously,…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-23T08:08:56Z",
+ "updated": "2026-12-23T08:08:56Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
+   "title": "Defending against agentic attacks without replacing your security stack",
+   "published": "2026-12-23T08:08:56Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

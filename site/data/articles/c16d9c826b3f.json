@@ -1,0 +1,45 @@
+{
+ "id": "c16d9c826b3f",
+ "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+ "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-23T09:22:29Z",
+ "updated": "2026-12-23T09:22:29Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "published": "2026-12-23T09:22:29Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

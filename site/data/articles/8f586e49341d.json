@@ -1,0 +1,45 @@
+{
+ "id": "8f586e49341d",
+ "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+ "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "INT",
+ "published": "2026-12-22T18:51:00Z",
+ "updated": "2026-12-22T18:51:00Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "The Record",
+   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+   "published": "2026-12-22T18:51:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

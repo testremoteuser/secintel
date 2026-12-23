@@ -98,7 +98,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00575,
+    "epss": 0.0065,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -113,7 +113,7 @@
     "assessment": {
      "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
-     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "likelihood": "EPSS 0.7% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },
@@ -132,7 +132,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00513,
+    "epss": 0.00579,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -147,7 +147,7 @@
     "assessment": {
      "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
-     "likelihood": "EPSS 0.5% kans op misbruik binnen 30 dagen.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },
@@ -166,7 +166,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00642,
+    "epss": 0.00726,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -181,7 +181,7 @@
     "assessment": {
      "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
-     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "likelihood": "EPSS 0.7% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },
@@ -200,7 +200,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00575,
+    "epss": 0.0065,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -215,7 +215,7 @@
     "assessment": {
      "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
-     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "likelihood": "EPSS 0.7% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },
@@ -234,7 +234,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00546,
+    "epss": 0.00594,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -249,7 +249,7 @@
     "assessment": {
      "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
-     "likelihood": "EPSS 0.5% kans op misbruik binnen 30 dagen.",
+     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },
@@ -268,7 +268,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00575,
+    "epss": 0.0065,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -283,7 +283,7 @@
     "assessment": {
      "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
-     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "likelihood": "EPSS 0.7% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },
@@ -302,7 +302,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00417,
+    "epss": 0.00472,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -317,7 +317,7 @@
     "assessment": {
      "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
-     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "likelihood": "EPSS 0.5% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },
@@ -336,7 +336,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00593,
+    "epss": 0.00636,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -440,7 +440,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00593,
+    "epss": 0.00636,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -474,7 +474,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00627,
+    "epss": 0.00709,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -489,7 +489,7 @@
     "assessment": {
      "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
-     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "likelihood": "EPSS 0.7% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },
@@ -508,7 +508,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00571,
+    "epss": 0.00612,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -542,7 +542,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00575,
+    "epss": 0.0065,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -557,7 +557,7 @@
     "assessment": {
      "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
-     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "likelihood": "EPSS 0.7% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },
@@ -576,7 +576,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.0047,
+    "epss": 0.00531,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -610,7 +610,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00575,
+    "epss": 0.0065,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -625,7 +625,7 @@
     "assessment": {
      "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
-     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "likelihood": "EPSS 0.7% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },
@@ -644,7 +644,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00335,
+    "epss": 0.00379,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -659,7 +659,7 @@
     "assessment": {
      "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
-     "likelihood": "EPSS 0.3% kans op misbruik binnen 30 dagen.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },
@@ -678,7 +678,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00626,
+    "epss": 0.00707,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -693,7 +693,7 @@
     "assessment": {
      "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
-     "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
+     "likelihood": "EPSS 0.7% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },
@@ -712,7 +712,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00359,
+    "epss": 0.00406,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -746,7 +746,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00335,
+    "epss": 0.00379,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -761,7 +761,7 @@
     "assessment": {
      "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
-     "likelihood": "EPSS 0.3% kans op misbruik binnen 30 dagen.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },

@@ -1,0 +1,43 @@
+{
+ "id": "9c4aff06e0ff",
+ "title": "Google DeepMind adds security checks between AI agents and their actions",
+ "summary": "Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and unauthorized operations. An initial rollout…",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-23T09:06:57Z",
+ "updated": "2026-12-23T09:06:57Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
+   "title": "Google DeepMind adds security checks between AI agents and their actions",
+   "published": "2026-12-23T09:06:57Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

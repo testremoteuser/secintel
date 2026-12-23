@@ -1,0 +1,61 @@
+{
+ "id": "a0983da67714",
+ "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+ "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+ "categories": [
+  "aanvallen",
+  "datalekken",
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-22T15:36:47Z",
+ "updated": "2026-12-22T17:49:30Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "published": "2026-12-22T15:36:47Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  },
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
+   "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+   "published": "2026-12-22T17:49:30Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [
+  {
+   "date": "2026-12-22T17:49:30Z",
+   "note": "Aanvullende berichtgeving: CyberScoop"
+  }
+ ],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

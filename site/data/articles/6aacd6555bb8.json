@@ -1,0 +1,49 @@
+{
+ "id": "6aacd6555bb8",
+ "title": "Build real-world security skills with new Security Skilling Sessions",
+ "summary": "As organizations accelerate their adoption of AI, the pressure on security teams has never been greater. Threats are moving faster, identities now include AI agents as well as people, and sensitive data is flowing into more places than ever. Are you ready to defend your environment at the speed of AI? Do you know how…",
+ "categories": [
+  "microsoft",
+  "entra",
+  "defender",
+  "purview",
+  "technieken"
+ ],
+ "region": "INT",
+ "published": "2026-12-22T17:57:10Z",
+ "updated": "2026-12-22T17:57:10Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft Security Community Blog",
+   "url": "https://techcommunity.microsoft.com/t5/microsoft-security-community/build-real-world-security-skills-with-new-security-skilling/ba-p/4583015",
+   "title": "Build real-world security skills with new Security Skilling Sessions",
+   "published": "2026-12-22T17:57:10Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "4e70f0824579",
+ "title": "OpenWrt-routers via kritiek beveiligingslek volledig over te nemen",
+ "summary": "OpenWrt-routers zijn via een kritieke kwetsbaarheid volledig door ongeauthenticeerde aanvallers over te nemen. Er is een ...",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-22T15:50:18Z",
+ "updated": "2026-12-22T15:50:18Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967093/OpenWrt-routers+via+kritiek+beveiligingslek+volledig+over+te+nemen?channel=rss",
+   "title": "OpenWrt-routers via kritiek beveiligingslek volledig over te nemen",
+   "published": "2026-12-22T15:50:18Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

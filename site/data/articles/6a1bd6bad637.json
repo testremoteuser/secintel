@@ -1,0 +1,46 @@
+{
+ "id": "6a1bd6bad637",
+ "title": "Microsoft Purview: Data Loss Prevention-Data Security for non-Microsoft connected apps",
+ "summary": "Microsoft Purview Data Loss Prevention and Auto-labeling capabilities extend to non-Microsoft connected app ie Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS, Cisco Webex. The conditions and applications supported for each of these applications vary. GA date: March CY2027",
+ "categories": [
+  "microsoft",
+  "purview"
+ ],
+ "region": "INT",
+ "published": "2026-12-23T00:13:34Z",
+ "updated": "2026-12-23T00:13:34Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft 365 Roadmap",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575286",
+   "title": "Microsoft Purview: Data Loss Prevention-Data Security for non-Microsoft connected apps",
+   "published": "2026-12-23T00:13:34Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

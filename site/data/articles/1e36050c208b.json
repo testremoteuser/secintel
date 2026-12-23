@@ -1,0 +1,53 @@
+{
+ "id": "1e36050c208b",
+ "title": "Chromium CVE-2026-141714: Use after free in FedCM in Google Chrome",
+ "summary": "Information published.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-22T08:28:12Z",
+ "updated": "2026-12-22T08:28:12Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft Security Update Guide",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141714",
+   "title": "Chromium CVE-2026-141714: Use after free in FedCM in Google Chrome",
+   "published": "2026-12-22T08:28:12Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [
+  "CVE-2026-141714"
+ ],
+ "severity": {
+  "cvss": 9.6,
+  "source": "NVD",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+ },
+ "likelihood": {
+  "kev": false,
+  "epss": 0.00424,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

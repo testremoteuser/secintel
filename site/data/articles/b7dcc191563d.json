@@ -1,0 +1,53 @@
+{
+ "id": "b7dcc191563d",
+ "title": "Chromium CVE-2026-141800: Incorrect authorization in FileSystem in Google Chrome",
+ "summary": "Information published.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-22T16:00:00Z",
+ "updated": "2026-12-22T16:00:00Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft Security Update Guide",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141800",
+   "title": "Chromium CVE-2026-141800: Incorrect authorization in FileSystem in Google Chrome",
+   "published": "2026-12-22T16:00:00Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [
+  "CVE-2026-141800"
+ ],
+ "severity": {
+  "cvss": 9.6,
+  "source": "NVD",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+ },
+ "likelihood": {
+  "kev": false,
+  "epss": 0.00711,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

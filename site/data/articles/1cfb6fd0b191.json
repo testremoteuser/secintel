@@ -7,7 +7,7 @@
  ],
  "region": "INT",
  "published": "2026-12-22T09:30:18Z",
- "updated": "2026-12-22T09:30:18Z",
+ "updated": "2026-12-22T13:47:29Z",
  "firstSeen": "2026-12-22T12:29:23Z",
  "eventDate": "",
  "sources": [
@@ -19,6 +19,15 @@
    "primary": false,
    "type": "media",
    "reliability": 3
+  },
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+   "published": "2026-12-22T13:47:29Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
   }
  ],
  "cves": [],
@@ -28,9 +37,7 @@
   "exploitedReported": false
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [],
  "priority": "Gemiddeld",
  "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
  "actionRequired": false,
@@ -41,5 +48,13 @@
   "nl": false,
   "eu": false,
   "government": false
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": [
+  {
+   "date": "2026-12-22T13:47:29Z",
+   "note": "Aanvullende berichtgeving: SecurityWeek"
+  }
+ ]
 }

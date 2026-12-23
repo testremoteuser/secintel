@@ -7,7 +7,7 @@
  ],
  "region": "INT",
  "published": "2026-12-18T05:21:43Z",
- "updated": "2026-12-18T05:21:43Z",
+ "updated": "2026-12-22T12:00:00Z",
  "firstSeen": "2026-12-18T10:59:50Z",
  "eventDate": "",
  "sources": [
@@ -19,6 +19,15 @@
    "primary": false,
    "type": "media",
    "reliability": 3
+  },
+  {
+   "name": "CISA Known Exploited Vulnerabilities",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+   "title": "CVE-2026-138442: actief misbruikt - ServiceNow ServiceNow AI Platform",
+   "published": "2026-12-22T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
   }
  ],
  "cves": [
@@ -29,8 +38,9 @@
   "source": "NVD"
  },
  "likelihood": {
-  "kev": false,
-  "exploitedReported": true
+  "kev": true,
+  "exploitedReported": true,
+  "epss": 0.01582
  },
  "legalStatus": "",
  "analysisType": "automatisch",
@@ -47,5 +57,10 @@
  },
  "hasAnalysis": false,
  "analysis": null,
- "updates": []
+ "updates": [
+  {
+   "date": "2026-12-22T12:00:00Z",
+   "note": "Aanvullende berichtgeving: CISA Known Exploited Vulnerabilities (nu in CISA KEV)"
+  }
+ ]
 }

@@ -5,7 +5,7 @@
  "categories": [],
  "region": "EU",
  "published": "2026-12-17T12:10:47Z",
- "updated": "2026-12-22T11:15:52Z",
+ "updated": "2026-12-23T08:36:14Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -89,6 +89,15 @@
    "primary": true,
    "type": "CERT",
    "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4821",
+   "title": "[UPDATE] [hoch] Camunda: Schwachstelle ermöglicht Ausführen von beliebigem Programmcode mit den Rechten des Dienstes",
+   "published": "2026-12-23T08:36:14Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
   }
  ],
  "cves": [],
@@ -143,6 +152,10 @@
   },
   {
    "date": "2026-12-22T11:15:52Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-23T08:36:14Z",
    "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
   }
  ]

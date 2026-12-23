@@ -1,0 +1,46 @@
+{
+ "id": "739b865856f6",
+ "title": "Microsoft waarschuwt voor hack van Ivanti-platform: 'Mailboxen doorzocht'",
+ "summary": "Microsoft waarschuwt organisaties voor een hack van het Ivanti ITSM-platform, waarbij allerlei vertrouwelijke gegevens zijn ...",
+ "categories": [
+  "aanvallen",
+  "microsoft"
+ ],
+ "region": "NL",
+ "published": "2026-12-23T10:04:15Z",
+ "updated": "2026-12-23T10:04:15Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967180/Microsoft+waarschuwt+voor+hack+van+Ivanti-platform%3A+%27Mailboxen+doorzocht%27?channel=rss",
+   "title": "Microsoft waarschuwt voor hack van Ivanti-platform: 'Mailboxen doorzocht'",
+   "published": "2026-12-23T10:04:15Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, Nederland.",
+  "microsoft": true,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

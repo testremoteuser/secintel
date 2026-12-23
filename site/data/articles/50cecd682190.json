@@ -1,0 +1,45 @@
+{
+ "id": "50cecd682190",
+ "title": "Roompot getroffen door datalek: 'Persoonlijke gegevens gasten gestolen'",
+ "summary": "Beheerder van vakantieparken Roompot heeft gasten gewaarschuwd voor een datalek waarbij hun persoonlijke gegevens zijn ...",
+ "categories": [
+  "datalekken"
+ ],
+ "region": "NL",
+ "published": "2026-12-23T10:15:00Z",
+ "updated": "2026-12-23T10:15:00Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967183/Roompot+getroffen+door+datalek%3A+%27Persoonlijke+gegevens+gasten+gestolen%27?channel=rss",
+   "title": "Roompot getroffen door datalek: 'Persoonlijke gegevens gasten gestolen'",
+   "published": "2026-12-23T10:15:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

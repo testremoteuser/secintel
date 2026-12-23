@@ -1,0 +1,130 @@
+{
+ "id": "81a5c3fed434",
+ "kind": "bundel",
+ "title": "Microsoft Security Update Guide 22 december 2026: Overige Microsoft-producten (2 kwetsbaarheden)",
+ "summary": "Dit is een bundel, geen los incident. Op 22 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Overige Microsoft-producten. Deze bundel bevat er 2: 2 alleen hier (2x Gemiddeld) . Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-22T16:00:00Z",
+ "updated": "2026-12-22T16:00:00Z",
+ "firstSeen": "2026-12-23T12:06:48Z",
+ "eventDate": "2026-12-22",
+ "sources": [
+  {
+   "name": "Microsoft Security Update Guide",
+   "type": "leverancier",
+   "reliability": 4,
+   "primary": true,
+   "url": "https://msrc.microsoft.com/update-guide",
+   "title": "Microsoft Security Update Guide",
+   "published": "2026-12-22T16:00:00Z"
+  }
+ ],
+ "cves": [
+  "CVE-2026-105537",
+  "CVE-2026-96321"
+ ],
+ "severity": {
+  "cvss": 5.5,
+  "source": "NVD"
+ },
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Bundel van kwetsbaarheden zonder actief misbruik of kritieke ernst; die staan los. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Microsoft-ecosysteem (bundel).",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ },
+ "bundle": {
+  "day": "2026-12-22",
+  "group": "Overige Microsoft-producten",
+  "part": 1,
+  "parts": 1,
+  "patchTuesday": false,
+  "items": [
+   {
+    "cve": "CVE-2026-105537",
+    "title": "CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability",
+    "group": "Overige Microsoft-producten",
+    "products": [
+     "Mailslot File System"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
+    "published": "2026-12-22T16:00:00Z",
+    "cvss": 5.5,
+    "cvssVector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+    "epss": 0.00515,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "183417044604",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS 5.5 (middel), vector CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N.",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.5% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   },
+   {
+    "cve": "CVE-2026-96321",
+    "title": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
+    "group": "Overige Microsoft-producten",
+    "products": [
+     "Remote Desktop Display Driver"
+    ],
+    "kb": [],
+    "summary": "Updated an acknowledgement. This is an informational change only.",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
+    "published": "2026-12-22T16:00:00Z",
+    "cvss": null,
+    "cvssVector": null,
+    "epss": 0.0044,
+    "kev": false,
+    "exploited": false,
+    "articleId": null,
+    "legacyId": "7f901a65da50",
+    "standalone": null,
+    "priority": "Gemiddeld",
+    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "relevance": {
+     "score": 3,
+     "reason": "Geraakt: Microsoft-ecosysteem."
+    },
+    "assessment": {
+     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
+     "likelihood": "EPSS 0.4% kans op misbruik binnen 30 dagen.",
+     "relevance": "Geraakt: Microsoft-ecosysteem.",
+     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+    },
+    "nvdChecked": null
+   }
+  ]
+ }
+}

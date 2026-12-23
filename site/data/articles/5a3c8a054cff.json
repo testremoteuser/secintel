@@ -1,0 +1,43 @@
+{
+ "id": "5a3c8a054cff",
+ "title": "Dieet-app Yazio lekt persoonlijke gegevens van gebruikers",
+ "summary": "Dieet-app en calorieteller Yazio heeft de persoonlijke gegevens van gebruikers gelekt. Een aanvaller wist toegang tot interne ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-22T13:21:13Z",
+ "updated": "2026-12-22T13:21:13Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967067/Dieet-app+Yazio+lekt+persoonlijke+gegevens+van+gebruikers?channel=rss",
+   "title": "Dieet-app Yazio lekt persoonlijke gegevens van gebruikers",
+   "published": "2026-12-22T13:21:13Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

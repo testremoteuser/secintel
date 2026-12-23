@@ -32,9 +32,7 @@
   "exploitedReported": false
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [],
  "priority": "Hoog",
  "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
  "actionRequired": true,
@@ -45,5 +43,8 @@
   "nl": false,
   "eu": false,
   "government": true
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": []
 }

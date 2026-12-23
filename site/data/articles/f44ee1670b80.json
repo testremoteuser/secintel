@@ -1,0 +1,45 @@
+{
+ "id": "f44ee1670b80",
+ "title": "Kan een securitybedrijf juridische gevolgen ondervinden wanneer het zich niet aan een embargo houdt?",
+ "summary": "Juridische vraag: Recentelijk waren er twee ernstige kwetsbaarheden in PHP. Verschillende cybersecuritybedrijven hadden onder ...",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-23T10:48:04Z",
+ "updated": "2026-12-23T10:48:04Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967201/Kan+een+securitybedrijf+juridische+gevolgen+ondervinden+wanneer+het+zich+niet+aan+een+embargo+houdt%3F?channel=rss",
+   "title": "Kan een securitybedrijf juridische gevolgen ondervinden wanneer het zich niet aan een embargo houdt?",
+   "published": "2026-12-23T10:48:04Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

@@ -3,11 +3,12 @@
  "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
  "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
  "categories": [
+  "aanvallen",
   "kwetsbaarheden"
  ],
  "region": "INT",
  "published": "2026-12-22T02:39:40Z",
- "updated": "2026-12-22T07:06:58Z",
+ "updated": "2026-12-22T17:06:17Z",
  "firstSeen": "2026-12-22T12:29:23Z",
  "eventDate": "",
  "sources": [
@@ -28,38 +29,82 @@
    "primary": false,
    "type": "media",
    "reliability": 3
+  },
+  {
+   "name": "CISA Known Exploited Vulnerabilities",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+   "title": "CVE-2026-145459: actief misbruikt - Apple iOS and iPadOS",
+   "published": "2026-12-22T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  },
+  {
+   "name": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "published": "2026-12-22T12:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
+   "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
+   "published": "2026-12-22T17:06:17Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
   }
  ],
  "cves": [
-  "CVE-2026-145459"
+  "CVE-2026-145459",
+  "CVE-2026-138442",
+  "CVE-2026-114015",
+  "CVE-2026-145443"
  ],
  "severity": {
-  "cvss": 7.0,
+  "cvss": 8.1,
   "source": "NVD",
-  "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
  },
  "likelihood": {
-  "kev": false,
-  "exploitedReported": false
+  "kev": true,
+  "exploitedReported": true,
+  "epss": 0.01582
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [
-  {
-   "date": "2026-12-22T02:39:40Z",
-   "note": "Aanvullende berichtgeving: The Hacker News"
-  }
- ],
- "priority": "Gemiddeld",
- "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
- "actionRequired": false,
+ "priority": "Kritiek",
+ "priorityReason": "Actief misbruik van veelgebruikte bedrijfssoftware. (automatische regel)",
+ "actionRequired": true,
  "relevance": {
-  "score": 1,
-  "reason": "Geraakt: geen kerngebied.",
+  "score": 2,
+  "reason": "Geraakt: actief misbruik.",
   "microsoft": false,
   "nl": false,
   "eu": false,
   "government": false
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": [
+  {
+   "date": "2026-12-22T02:39:40Z",
+   "note": "Aanvullende berichtgeving: The Hacker News"
+  },
+  {
+   "date": "2026-12-22T12:00:00Z",
+   "note": "Aanvullende berichtgeving: CISA Known Exploited Vulnerabilities (nu in CISA KEV)"
+  },
+  {
+   "date": "2026-12-22T12:00:00Z",
+   "note": "Aanvullende berichtgeving: CISA advisories"
+  },
+  {
+   "date": "2026-12-22T17:06:17Z",
+   "note": "Aanvullende berichtgeving: CyberScoop"
+  }
+ ]
 }

@@ -1,0 +1,46 @@
+{
+ "id": "a114eba0f852",
+ "title": "ServiceNow meldt misbruik van kritiek beveiligingslek in AI-platform",
+ "summary": "Aanvallers maken misbruik van een kritieke kwetsbaarheid in het AI-platform van softwarebedrijf ServiceNow, zo heeft het zelf ...",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-23T09:26:55Z",
+ "updated": "2026-12-23T09:26:55Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967169/ServiceNow+meldt+misbruik+van+kritiek+beveiligingslek+in+AI-platform?channel=rss",
+   "title": "ServiceNow meldt misbruik van kritiek beveiligingslek in AI-platform",
+   "published": "2026-12-23T09:26:55Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

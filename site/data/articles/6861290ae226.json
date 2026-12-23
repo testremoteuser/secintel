@@ -1,0 +1,46 @@
+{
+ "id": "6861290ae226",
+ "title": "Autoriteit Persoonsgegevens staakt onderzoek naar gemeente Dordrecht",
+ "summary": "De Autoriteit Persoonsgegevens (AP) is het onderzoek dat het naar de gemeente Dordrecht deed gestaakt. Volgens de ...",
+ "categories": [
+  "wet-nl",
+  "overheid"
+ ],
+ "region": "NL",
+ "published": "2026-12-22T14:24:25Z",
+ "updated": "2026-12-22T14:24:25Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967080/Autoriteit+Persoonsgegevens+staakt+onderzoek+naar+gemeente+Dordrecht?channel=rss",
+   "title": "Autoriteit Persoonsgegevens staakt onderzoek naar gemeente Dordrecht",
+   "published": "2026-12-22T14:24:25Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Nederland, overheid.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": true
+ }
+}

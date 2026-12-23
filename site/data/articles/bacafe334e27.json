@@ -3,11 +3,15 @@
  "title": "Kwetsbaarheid in Node.js JSON-parser met risico op misbruik",
  "summary": "Er is een kwetsbaarheid gevonden in Node.js, specifiek in de JSON-parser van de V8 JavaScript-engine. Deze kwetsbaarheid heeft het nummer CVE-2026-143945 en wordt beoordeeld met een 'middelmatige' kans op misbruik en een 'hoge' mogelijke schade. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt dit als een…",
  "categories": [
-  "kwetsbaarheden"
+  "aanvallen",
+  "defender",
+  "kwetsbaarheden",
+  "microsoft",
+  "technieken"
  ],
  "region": "NL",
  "published": "2026-12-18T10:53:14Z",
- "updated": "2026-12-18T10:53:14Z",
+ "updated": "2026-12-23T02:43:08Z",
  "firstSeen": "2026-12-19T10:32:40Z",
  "eventDate": "",
  "sources": [
@@ -19,6 +23,15 @@
    "primary": true,
    "type": "CERT",
    "reliability": 5
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+   "published": "2026-12-23T02:43:08Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
   }
  ],
  "cves": [
@@ -30,23 +43,28 @@
  },
  "likelihood": {
   "kev": false,
-  "epss": 0.01224,
+  "epss": 0.17675,
   "exploitedReported": false
  },
  "legalStatus": "",
  "analysisType": "automatisch",
- "priority": "Gemiddeld",
- "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
- "actionRequired": false,
+ "priority": "Hoog",
+ "priorityReason": "CVSS 9.8 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+ "actionRequired": true,
  "relevance": {
-  "score": 2,
-  "reason": "Geraakt: Nederland.",
-  "microsoft": false,
+  "score": 5,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie, Nederland.",
+  "microsoft": true,
   "nl": true,
   "eu": true,
   "government": false
  },
  "hasAnalysis": false,
  "analysis": null,
- "updates": []
+ "updates": [
+  {
+   "date": "2026-12-23T02:43:08Z",
+   "note": "Aanvullende berichtgeving: Microsoft Security Blog"
+  }
+ ]
 }

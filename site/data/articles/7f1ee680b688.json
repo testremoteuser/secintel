@@ -1,0 +1,49 @@
+{
+ "id": "7f1ee680b688",
+ "title": "Your container isn't a cage: Securing AI agents on Kubernetes",
+ "summary": "As AI agents increasingly run in containers, securing the container image is only part of the challenge. New research highlights why runtime visibility is critical for identifying when agents act beyond their intended boundaries. AI agents don't just answer questions anymore. They run code, call APIs and use…",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden",
+  "microsoft",
+  "defender",
+  "azure"
+ ],
+ "region": "INT",
+ "published": "2026-12-21T18:00:00Z",
+ "updated": "2026-12-21T18:00:00Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Microsoft Security Community Blog",
+   "url": "https://techcommunity.microsoft.com/t5/microsoft-security-community/your-container-isn-t-a-cage-securing-ai-agents-on-kubernetes/ba-p/4583709",
+   "title": "Your container isn't a cage: Securing AI agents on Kubernetes",
+   "published": "2026-12-21T18:00:00Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "b878801d37a0",
+ "title": "[NEU] [hoch] Adobe Experience Manager Forms Cloud Service: Mehrere Schwachstellen",
+ "summary": "Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Adobe Experience Manager Forms Cloud Service ausnutzen, um beliebigen Programmcode auszuführen und seine Privilegien zu erweitern.",
+ "categories": [],
+ "region": "EU",
+ "published": "2026-12-23T10:55:46Z",
+ "updated": "2026-12-23T10:55:46Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5504",
+   "title": "[NEU] [hoch] Adobe Experience Manager Forms Cloud Service: Mehrere Schwachstellen",
+   "published": "2026-12-23T10:55:46Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "95eac6bad161",
+ "title": "ECB verwacht als gevolg van cyberaanvallen meer bankstoringen",
+ "summary": "Mensen moeten als gevolg van cyberaanvallen rekening houden met meer bankstoringen, zo stelt de Europese Centrale Bank (ECB). ...",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "NL",
+ "published": "2026-12-23T08:57:00Z",
+ "updated": "2026-12-23T08:57:00Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967157/ECB+verwacht+als+gevolg+van+cyberaanvallen+meer+bankstoringen?channel=rss",
+   "title": "ECB verwacht als gevolg van cyberaanvallen meer bankstoringen",
+   "published": "2026-12-23T08:57:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

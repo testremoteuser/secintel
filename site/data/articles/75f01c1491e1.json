@@ -1,0 +1,43 @@
+{
+ "id": "75f01c1491e1",
+ "title": "[UPDATE] [mittel] Dell Secure Connect Gateway: Mehrere Schwachstellen",
+ "summary": "Ein Angreifer kann mehrere Schwachstellen in Dell Secure Connect Gateway ausnutzen, um Informationen offenzulegen, um seine Privilegien zu erhöhen und um einen Denial of Service Angriff durchzuführen.",
+ "categories": [],
+ "region": "EU",
+ "published": "2026-12-23T08:36:08Z",
+ "updated": "2026-12-23T08:36:08Z",
+ "firstSeen": "2026-12-23T12:02:52Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5247",
+   "title": "[UPDATE] [mittel] Dell Secure Connect Gateway: Mehrere Schwachstellen",
+   "published": "2026-12-23T08:36:08Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Europa.",
+  "microsoft": false,
+  "nl": false,
+  "eu": true,
+  "government": false
+ }
+}
