@@ -13,7 +13,7 @@
  ],
  "region": "EU",
  "published": "2026-12-10T22:05:24Z",
- "updated": "2026-12-17T15:00:00Z",
+ "updated": "2026-12-23T16:00:00Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -97,6 +97,15 @@
    "primary": false,
    "type": "media",
    "reliability": 3
+  },
+  {
+   "name": "Microsoft Security Update Guide",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+   "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+   "published": "2026-12-23T16:00:00Z",
+   "primary": true,
+   "type": "leverancier",
+   "reliability": 4
   }
  ],
  "cves": [
@@ -104,10 +113,14 @@
   "CVE-2026-142748",
   "CVE-2026-145705"
  ],
- "severity": {},
+ "severity": {
+  "cvss": 9.8,
+  "source": "NVD",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+ },
  "likelihood": {
   "kev": true,
-  "epss": 0.99797,
+  "epss": 0.9984,
   "exploitedReported": true
  },
  "legalStatus": "",
@@ -157,6 +170,10 @@
   {
    "date": "2026-12-15T09:27:30Z",
    "note": "Aanvullende berichtgeving: The Hacker News"
+  },
+  {
+   "date": "2026-12-23T16:00:00Z",
+   "note": "Aanvullende berichtgeving: Microsoft Security Update Guide"
   }
  ]
 }

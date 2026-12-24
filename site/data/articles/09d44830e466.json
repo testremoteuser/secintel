@@ -1,0 +1,43 @@
+{
+ "id": "09d44830e466",
+ "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+ "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for…",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-23T12:56:04Z",
+ "updated": "2026-12-23T12:56:04Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "published": "2026-12-23T12:56:04Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

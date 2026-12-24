@@ -1,0 +1,45 @@
+{
+ "id": "bbd5ab1c94bf",
+ "title": "Kamervragen over cyberweerbaarheid van het Nederlandse spoor",
+ "summary": "In de Tweede Kamer zijn vragen gesteld aan staatssecretaris Bertram van Infrastructuur en Waterstaat over de cyberweerbaarheid ...",
+ "categories": [
+  "wet-nl"
+ ],
+ "region": "NL",
+ "published": "2026-12-24T10:12:33Z",
+ "updated": "2026-12-24T10:12:33Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967348/Kamervragen+over+cyberweerbaarheid+van+het+Nederlandse+spoor?channel=rss",
+   "title": "Kamervragen over cyberweerbaarheid van het Nederlandse spoor",
+   "published": "2026-12-24T10:12:33Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

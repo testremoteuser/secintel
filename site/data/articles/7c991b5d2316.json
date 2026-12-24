@@ -1,0 +1,45 @@
+{
+ "id": "7c991b5d2316",
+ "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+ "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+ "categories": [
+  "microsoft"
+ ],
+ "region": "INT",
+ "published": "2026-12-24T10:50:25Z",
+ "updated": "2026-12-24T10:50:25Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "published": "2026-12-24T10:50:25Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Microsoft-ecosysteem.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

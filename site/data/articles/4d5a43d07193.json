@@ -1,0 +1,45 @@
+{
+ "id": "4d5a43d07193",
+ "title": "Signal slaat alarm over AI-assistenten: 'Vergelijkbaar met malware'",
+ "summary": "Chatapp Signal, alsmede alle andere applicaties, kunnen de privacy van hun gebruikers straks niet meer beschermen als de ...",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "NL",
+ "published": "2026-12-23T13:59:02Z",
+ "updated": "2026-12-23T13:59:02Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967240/Signal+slaat+alarm+over+AI-assistenten%3A+%27Vergelijkbaar+met+malware%27?channel=rss",
+   "title": "Signal slaat alarm over AI-assistenten: 'Vergelijkbaar met malware'",
+   "published": "2026-12-23T13:59:02Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

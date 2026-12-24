@@ -1,0 +1,43 @@
+{
+ "id": "e1598f16a363",
+ "title": "Com-Linked Murder Plot Not an Isolated Incident, Researcher Warns",
+ "summary": "Unit 221B researcher Allison Nixon says many peers have stopped working on cases involving The Com",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-24T11:15:00Z",
+ "updated": "2026-12-24T11:15:00Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/comlinked-murder-plot-not-isolated/",
+   "title": "Com-Linked Murder Plot Not an Isolated Incident, Researcher Warns",
+   "published": "2026-12-24T11:15:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

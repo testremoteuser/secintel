@@ -1,0 +1,45 @@
+{
+ "id": "addd88de29de",
+ "title": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
+ "summary": "Agencies must fix the critical flaw by December 25 and check whether attackers got in first",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-23T14:00:00Z",
+ "updated": "2026-12-23T14:00:00Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/",
+   "title": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
+   "published": "2026-12-23T14:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

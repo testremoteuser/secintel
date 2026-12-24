@@ -1,0 +1,43 @@
+{
+ "id": "9af6df8aaaf6",
+ "title": "Rechtbank verbiedt verkoop van Meta-camerabril in Nederland",
+ "summary": "De rechtbank Amsterdam heeft vandaag de verkoop van de Meta-camerabril in Nederland verboden. Ook mag Meta geen opnamen meer ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-24T11:09:00Z",
+ "updated": "2026-12-24T11:09:00Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967362/Rechtbank+verbiedt+verkoop+van+Meta-camerabril+in+Nederland?channel=rss",
+   "title": "Rechtbank verbiedt verkoop van Meta-camerabril in Nederland",
+   "published": "2026-12-24T11:09:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

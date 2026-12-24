@@ -1,0 +1,45 @@
+{
+ "id": "0a015c32d235",
+ "title": "Australische toezichthouder haalt systemen offline tijdens feestdagen",
+ "summary": "De Australische financiële toezichthouder ASIC heeft allerlei systemen offline gehaald om cyberaanvallen tijdens de feestdagen ...",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "NL",
+ "published": "2026-12-23T14:30:25Z",
+ "updated": "2026-12-23T14:30:25Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967253/Australische+toezichthouder+haalt+systemen+offline+tijdens+feestdagen?channel=rss",
+   "title": "Australische toezichthouder haalt systemen offline tijdens feestdagen",
+   "published": "2026-12-23T14:30:25Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

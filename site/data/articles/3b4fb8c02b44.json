@@ -1,0 +1,43 @@
+{
+ "id": "3b4fb8c02b44",
+ "title": "Woonbond start meldpunt voor problemen met digitale sloten",
+ "summary": "Woonbond Jongeren, het Landelijk Overleg Studentenhuurders (LOS) en de Landelijke Studentenvakbond (LSVb) zijn een meldpunt ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-24T09:15:09Z",
+ "updated": "2026-12-24T09:15:09Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967338/Woonbond+start+meldpunt+voor+problemen+met+digitale+sloten?channel=rss",
+   "title": "Woonbond start meldpunt voor problemen met digitale sloten",
+   "published": "2026-12-24T09:15:09Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

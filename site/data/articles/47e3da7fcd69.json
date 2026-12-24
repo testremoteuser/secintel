@@ -1,0 +1,46 @@
+{
+ "id": "47e3da7fcd69",
+ "title": "Microsoft waarschuwt voor Windows SMB-lek, werkt aan beveiligingsupdate",
+ "summary": "Microsoft waarschuwt voor een kwetsbaarheid in de SMB-implementatie in Windows en werkt aan een beveiligingsupdate. Wanneer de ...",
+ "categories": [
+  "kwetsbaarheden",
+  "microsoft"
+ ],
+ "region": "NL",
+ "published": "2026-12-24T11:28:03Z",
+ "updated": "2026-12-24T11:28:03Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967360/Microsoft+waarschuwt+voor+Windows+SMB-lek%2C+werkt+aan+beveiligingsupdate?channel=rss",
+   "title": "Microsoft waarschuwt voor Windows SMB-lek, werkt aan beveiligingsupdate",
+   "published": "2026-12-24T11:28:03Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, Nederland.",
+  "microsoft": true,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

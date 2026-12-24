@@ -1,0 +1,45 @@
+{
+ "id": "7ab76a4652fd",
+ "title": "MOTT Botnet Targets Exposed Android Devices in 83 Countries",
+ "summary": "An open attacker server revealed a botnet targeting Android phones and TV boxes left exposed",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "INT",
+ "published": "2026-12-23T15:00:00Z",
+ "updated": "2026-12-23T15:00:00Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/",
+   "title": "MOTT Botnet Targets Exposed Android Devices in 83 Countries",
+   "published": "2026-12-23T15:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

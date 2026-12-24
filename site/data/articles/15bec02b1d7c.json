@@ -8,7 +8,7 @@
  ],
  "region": "EU",
  "published": "2026-12-17T10:05:46Z",
- "updated": "2026-12-23T10:25:47Z",
+ "updated": "2026-12-24T09:36:02Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -1208,6 +1208,15 @@
    "primary": true,
    "type": "CERT",
    "reliability": 5
+  },
+  {
+   "name": "BSI / CERT-Bund",
+   "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4498",
+   "title": "[UPDATE] [mittel] System Security Services Daemon (SSSD): Mehrere Schwachstellen",
+   "published": "2026-12-24T09:36:02Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
   }
  ],
  "cves": [],
@@ -1758,6 +1767,10 @@
   },
   {
    "date": "2026-12-23T10:25:47Z",
+   "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
+  },
+  {
+   "date": "2026-12-24T09:36:02Z",
    "note": "Aanvullende berichtgeving: BSI / CERT-Bund"
   }
  ]

@@ -1,0 +1,45 @@
+{
+ "id": "50d977870ea0",
+ "title": "Rotterdam verbiedt camerabrillen in gebouwen en publieke voorzieningen",
+ "summary": "De gemeente Rotterdam gaat het dragen van camerabrillen in eigen gebouwen en publieke voorzieningen zoals stadskantoren, ...",
+ "categories": [
+  "overheid"
+ ],
+ "region": "NL",
+ "published": "2026-12-24T09:01:02Z",
+ "updated": "2026-12-24T09:01:02Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967332/Rotterdam+verbiedt+camerabrillen+in+gebouwen+en+publieke+voorzieningen?channel=rss",
+   "title": "Rotterdam verbiedt camerabrillen in gebouwen en publieke voorzieningen",
+   "published": "2026-12-24T09:01:02Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Nederland, overheid.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": true
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "0754c253199f",
+ "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+ "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+ "categories": [
+  "aanvallen",
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-23T20:00:00Z",
+ "updated": "2026-12-23T20:00:00Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "The Record",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "published": "2026-12-23T20:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: overheid.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

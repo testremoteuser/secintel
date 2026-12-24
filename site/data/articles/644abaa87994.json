@@ -1,0 +1,47 @@
+{
+ "id": "644abaa87994",
+ "title": "House leaders press financial industry on quantum-era encryption",
+ "summary": "A bipartisan group of leaders from two House committees overseeing the financial system and intelligence community are calling on financial institutions to speed their transition to post-quantum cryptography. The letter, sent Tuesday, was signed by Reps. French Hill and Rick Crawford, the Arkansas Republicans who…",
+ "categories": [
+  "aanvallen",
+  "microsoft",
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-23T18:15:10Z",
+ "updated": "2026-12-23T18:15:10Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
+   "title": "House leaders press financial industry on quantum-era encryption",
+   "published": "2026-12-23T18:15:10Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 4,
+  "reason": "Geraakt: Microsoft-ecosysteem, overheid.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "2f38525de498",
+ "title": "Hackers stelen identiteitskaartgegevens van 292.000 Bpost-klanten",
+ "summary": "De hackers achter de aanval op de Belgische postdienst Bpost hebben ook persoonsgegevens gestolen, zoals identiteitskaartgegevens van 292.000 Belgen. Het gaat om gebruikers van de dienst Sign4Me, waarmee ze aangetekende brieven ontvangen. Daarnaast zijn zakelijke contactgegevens buitgemaakt.",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "NL",
+ "published": "2026-12-23T13:23:31Z",
+ "updated": "2026-12-23T13:23:31Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255900/hackers-stelen-identiteitskaartgegevens-van-292000-bpost-klanten.html",
+   "title": "Hackers stelen identiteitskaartgegevens van 292.000 Bpost-klanten",
+   "published": "2026-12-23T13:23:31Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

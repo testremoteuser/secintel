@@ -1,0 +1,43 @@
+{
+ "id": "924d711ef7d7",
+ "title": "Suspected scam compound boss extradited to US from Japan",
+ "summary": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-23T15:20:00Z",
+ "updated": "2026-12-23T15:20:00Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "The Record",
+   "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+   "title": "Suspected scam compound boss extradited to US from Japan",
+   "published": "2026-12-23T15:20:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

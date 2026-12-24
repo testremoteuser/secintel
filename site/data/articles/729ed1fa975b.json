@@ -1,0 +1,46 @@
+{
+ "id": "729ed1fa975b",
+ "title": "MoneyGram schikt datalek veroorzaakt door social engineering van helpdesk",
+ "summary": "Betalingsverwerker MoneyGram heeft in de Verenigde Staten een zaak over een datalek geschikt dat werd veroorzaakt door social ...",
+ "categories": [
+  "aanvallen",
+  "datalekken"
+ ],
+ "region": "NL",
+ "published": "2026-12-24T10:37:33Z",
+ "updated": "2026-12-24T10:37:33Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967355/MoneyGram+schikt+datalek+veroorzaakt+door+social+engineering+van+helpdesk?channel=rss",
+   "title": "MoneyGram schikt datalek veroorzaakt door social engineering van helpdesk",
+   "published": "2026-12-24T10:37:33Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

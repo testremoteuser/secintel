@@ -1,0 +1,45 @@
+{
+ "id": "72da1793a4ff",
+ "title": "'Website certificaatautoriteit DigiCert bevatte creditcardsteler'",
+ "summary": "De website van certificaatautoriteit DigiCert bevatte malware speciaal ontwikkeld voor het stelen van creditcardgegevens, zo ...",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "NL",
+ "published": "2026-12-24T08:42:38Z",
+ "updated": "2026-12-24T08:42:38Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967331/%27Website+certificaatautoriteit+DigiCert+bevatte+creditcardsteler%27?channel=rss",
+   "title": "'Website certificaatautoriteit DigiCert bevatte creditcardsteler'",
+   "published": "2026-12-24T08:42:38Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

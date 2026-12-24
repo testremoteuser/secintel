@@ -1,0 +1,43 @@
+{
+ "id": "2196d727698a",
+ "title": "Data 4,6 miljoen klanten Stanley Black & Decker gelekt op internet",
+ "summary": "Criminelen hebben de persoonlijke gegevens van 4,6 miljoen klanten van gereedschapfabrikant Stanley Black & Decker, het ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-24T09:35:26Z",
+ "updated": "2026-12-24T09:35:26Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967343/Data+4%2C6+miljoen+klanten+Stanley+Black+%26+Decker+gelekt+op+internet?channel=rss",
+   "title": "Data 4,6 miljoen klanten Stanley Black & Decker gelekt op internet",
+   "published": "2026-12-24T09:35:26Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

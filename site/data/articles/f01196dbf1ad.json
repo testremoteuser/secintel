@@ -1,0 +1,45 @@
+{
+ "id": "f01196dbf1ad",
+ "title": "Data preorders Galaxy S25 liggen op straat na hack IT-dienstverlener Samsung",
+ "summary": "Samsung Electronics Benelux heeft klanten die bijna twee jaar geleden een preorder plaatsten voor de Galaxy S25 in Nederland gemaild dat hun data mogelijk is uitgelekt. Dat komt door een hack bij een externe dienstverlener. Betaalgegevens zijn niet uitgelekt.",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "NL",
+ "published": "2026-12-24T06:04:46Z",
+ "updated": "2026-12-24T06:04:46Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255916/data-preorders-galaxy-s25-liggen-op-straat-na-hack-it-dienstverlener-samsung.html",
+   "title": "Data preorders Galaxy S25 liggen op straat na hack IT-dienstverlener Samsung",
+   "published": "2026-12-24T06:04:46Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

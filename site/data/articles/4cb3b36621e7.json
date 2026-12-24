@@ -1,0 +1,52 @@
+{
+ "id": "4cb3b36621e7",
+ "title": "CVE-2026-156442: actief misbruikt - Quantum CatDV",
+ "summary": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability. Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "INT",
+ "published": "2026-12-23T12:00:00Z",
+ "updated": "2026-12-23T12:00:00Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CISA Known Exploited Vulnerabilities",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+   "title": "CVE-2026-156442: actief misbruikt - Quantum CatDV",
+   "published": "2026-12-23T12:00:00Z",
+   "primary": true,
+   "type": "officieel",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-156442"
+ ],
+ "severity": {
+  "cvss": 7.7,
+  "source": "NVD",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N"
+ },
+ "likelihood": {
+  "kev": true,
+  "epss": 0.00457,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: actief misbruik.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

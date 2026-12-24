@@ -1,0 +1,43 @@
+{
+ "id": "12d1841e8b1d",
+ "title": "Bits of Freedom start campagne tegen 'vergaande sluipwetten in Nederland'",
+ "summary": "Burgerrechtenbeweging Bits of Freedom (BoF) is een campagne gestart tegen twee 'vergaande sluipwetten in Nederland', waardoor ...",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-24T07:49:19Z",
+ "updated": "2026-12-24T07:49:19Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Security.nl",
+   "url": "https://www.security.nl/posting/967318/Bits+of+Freedom+start+campagne+tegen+%27vergaande+sluipwetten+in+Nederland%27?channel=rss",
+   "title": "Bits of Freedom start campagne tegen 'vergaande sluipwetten in Nederland'",
+   "published": "2026-12-24T07:49:19Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

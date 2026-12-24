@@ -1,0 +1,43 @@
+{
+ "id": "7def5e2784a6",
+ "title": "bol, HEMA, Albert Heijn verlengen geldigheid cadeaukaarten na hackaanval",
+ "summary": "Bol.com, HEMA en Albert Heijn verlengen de geldigheid van hun cadeaukaarten die klanten niet kunnen verzilveren door de hackaanval op Intersolve. Dat cadeaukaartenbedrijf verwacht pas na de jaarwisseling herstel van zijn platform. Bonnen van Rituals en het VVV hebben geen vervaldatum.",
+ "categories": [],
+ "region": "NL",
+ "published": "2026-12-23T14:50:19Z",
+ "updated": "2026-12-23T14:50:19Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255906/bol-hema-albert-heijn-verlengen-geldigheid-cadeaukaarten-na-hackaanval.html",
+   "title": "bol, HEMA, Albert Heijn verlengen geldigheid cadeaukaarten na hackaanval",
+   "published": "2026-12-23T14:50:19Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

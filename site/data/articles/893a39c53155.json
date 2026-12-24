@@ -1,0 +1,46 @@
+{
+ "id": "893a39c53155",
+ "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
+ "summary": "Palo Alto Networks said Wednesday that it intends to acquire Terra Security, an agentic offensive security platform, in order to add offensive testing tools to its defense platform. The companies did not disclose financial terms. Israeli tech outlet Calcalist reported that Palo Alto will pay $550 million for the…",
+ "categories": [
+  "kwetsbaarheden",
+  "technieken"
+ ],
+ "region": "INT",
+ "published": "2026-12-23T16:55:31Z",
+ "updated": "2026-12-23T16:55:31Z",
+ "firstSeen": "2026-12-24T12:12:32Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+   "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
+   "published": "2026-12-23T16:55:31Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: identity, data of detectie.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}
