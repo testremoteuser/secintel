@@ -1,0 +1,45 @@
+{
+ "id": "ed64ef5091a0",
+ "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+ "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein…",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "INT",
+ "published": "2026-12-25T05:46:28Z",
+ "updated": "2026-12-25T05:46:28Z",
+ "firstSeen": "2026-12-25T11:59:36Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "published": "2026-12-25T05:46:28Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

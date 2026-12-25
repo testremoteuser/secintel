@@ -1,0 +1,45 @@
+{
+ "id": "cde9df20e81e",
+ "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+ "summary": "Wireshark has a new, nifty feature: distribution statistics. In the packet details pane, select a field and right-click: Select the \"Distribution...\" menu entry, and you'll get statistics for the selected field (in this example, the new field frame.process.name): To close out this diary, I'd like to express my thanks…",
+ "categories": [
+  "aanvallen"
+ ],
+ "region": "INT",
+ "published": "2026-12-25T10:15:10Z",
+ "updated": "2026-12-25T10:15:10Z",
+ "firstSeen": "2026-12-25T11:59:36Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "SANS Internet Storm Center",
+   "url": "https://isc.sans.edu/diary/rss/33654",
+   "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+   "published": "2026-12-25T10:15:10Z",
+   "primary": true,
+   "type": "onderzoeker",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Gemiddeld",
+ "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

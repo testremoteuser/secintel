@@ -35,9 +35,7 @@
   "exploitedReported": true
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [],
  "priority": "Hoog",
  "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
  "actionRequired": false,
@@ -48,5 +46,8 @@
   "nl": false,
   "eu": true,
   "government": false
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": []
 }

@@ -7,7 +7,7 @@
  ],
  "region": "NL",
  "published": "2026-12-24T08:45:19Z",
- "updated": "2026-12-24T08:45:19Z",
+ "updated": "2026-12-24T15:40:28Z",
  "firstSeen": "2026-12-24T12:12:32Z",
  "eventDate": "",
  "sources": [
@@ -16,6 +16,15 @@
    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0597",
    "title": "NCSC-2026-0597 [1.00] [H/H] kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access",
    "published": "2026-12-24T08:45:19Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "NCSC-NL nieuws",
+   "url": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-ibm-security-verify-access-en-verify-identity-access-update-nu",
+   "title": "Kwetsbaarheden in IBM Security Verify Access en Verify Identity Access: update nu",
+   "published": "2026-12-24T15:40:28Z",
    "primary": true,
    "type": "CERT",
    "reliability": 5
@@ -39,12 +48,11 @@
  },
  "likelihood": {
   "kev": false,
-  "exploitedReported": false
+  "exploitedReported": false,
+  "epss": 0.00545
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [],
  "priority": "Gemiddeld",
  "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
  "actionRequired": false,
@@ -55,5 +63,13 @@
   "nl": true,
   "eu": true,
   "government": false
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": [
+  {
+   "date": "2026-12-24T15:40:28Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL nieuws"
+  }
+ ]
 }

@@ -1,0 +1,43 @@
+{
+ "id": "b2ee2c5edb0a",
+ "title": "Healthcare Gets New AI-Focused Playbooks",
+ "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-23T18:49:38Z",
+ "updated": "2026-12-23T18:49:38Z",
+ "firstSeen": "2026-12-25T11:59:36Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Dark Reading",
+   "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+   "title": "Healthcare Gets New AI-Focused Playbooks",
+   "published": "2026-12-23T18:49:38Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

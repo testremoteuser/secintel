@@ -1,0 +1,43 @@
+{
+ "id": "b929d781ac10",
+ "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+ "summary": "The post Pentagon unveils new cyber strategy that highlights AI threats and opportunities appeared first on CyberScoop .",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-24T17:36:29Z",
+ "updated": "2026-12-24T17:36:29Z",
+ "firstSeen": "2026-12-25T11:59:36Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+   "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+   "published": "2026-12-24T17:36:29Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

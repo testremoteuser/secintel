@@ -1,0 +1,48 @@
+{
+ "id": "2dd039b1ebf0",
+ "title": "Exposed servers reveal how AI agents are going after the US government",
+ "summary": "Autonomous AI agents running an open-source hacking framework attacked or probed 51 U.S. government organizations and broke into defense suppliers, according to research published Wednesday by SOCRadar. The company’s Threat Research Unit based its findings on five servers used by attackers that had been left exposed…",
+ "categories": [
+  "datalekken",
+  "kwetsbaarheden",
+  "microsoft",
+  "overheid"
+ ],
+ "region": "INT",
+ "published": "2026-12-24T18:55:23Z",
+ "updated": "2026-12-24T18:55:23Z",
+ "firstSeen": "2026-12-25T11:59:36Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+   "title": "Exposed servers reveal how AI agents are going after the US government",
+   "published": "2026-12-24T18:55:23Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": true,
+ "relevance": {
+  "score": 5,
+  "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie, overheid.",
+  "microsoft": true,
+  "nl": false,
+  "eu": false,
+  "government": true
+ }
+}

@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-24T12:16:30Z",
+ "updated": "2026-12-25T12:03:10Z",
  "sources": {
   "ncsc-adv": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
-   "newTotal": 3,
-   "mergedTotal": 0,
+   "newTotal": 5,
+   "mergedTotal": 1,
    "history": [
     {
      "d": "2026-12-20T19:43:07Z",
@@ -49,20 +49,28 @@
      "kept": 3,
      "new": 3,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 25,
+     "kept": 6,
+     "new": 2,
+     "merged": 1
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
-   "newestItem": "2026-12-24T08:45:19Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
+   "newestItem": "2026-12-24T13:05:16Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "divd": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -108,25 +116,33 @@
      "kept": 3,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 25,
+     "kept": 1,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
    "newestItem": "2026-11-29T00:00:00Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "ncsc-news": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
    "newTotal": 0,
-   "mergedTotal": 0,
+   "mergedTotal": 2,
    "history": [
     {
      "d": "2026-12-20T19:43:07Z",
@@ -167,20 +183,28 @@
      "kept": 11,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 448,
+     "kept": 4,
+     "new": 0,
+     "merged": 2
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
-   "newestItem": "2026-12-21T14:28:51Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
+   "newestItem": "2026-12-24T15:46:18Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "dtc": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -226,21 +250,29 @@
      "kept": 0,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 310,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "newestItem": "2025-12-16T00:00:00Z",
    "availability": "beschikbaar",
    "activity": "stil",
    "health": "stil"
   },
   "rijk": {
-   "runs": 5,
+   "runs": 6,
    "ok": 0,
-   "fail": 5,
-   "failStreak": 5,
+   "fail": 6,
+   "failStreak": 6,
    "emptyStreak": 0,
    "newTotal": 0,
    "mergedTotal": 0,
@@ -284,9 +316,17 @@
      "kept": null,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "fout",
+     "found": null,
+     "kept": null,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "lastError": "geen werkende feed (HTTPSConnectionPool(host='feeds.rijksoverheid.nl', port=443): Max retries exceeded with url: /nieuws.rss (Caused by NameResolutionError(\"HTT",
    "blocked": false,
    "availability": "nog niet werkend",
@@ -294,8 +334,8 @@
    "health": "nog niet werkend"
   },
   "ap": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -341,12 +381,20 @@
      "kept": 3,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 10,
+     "kept": 2,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-18T07:00:00Z",
    "availability": "beschikbaar",
    "activity": "actief",
@@ -378,10 +426,10 @@
    "health": "geblokkeerd"
   },
   "vng": {
-   "runs": 5,
+   "runs": 6,
    "ok": 0,
-   "fail": 5,
-   "failStreak": 5,
+   "fail": 6,
+   "failStreak": 6,
    "emptyStreak": 0,
    "newTotal": 0,
    "mergedTotal": 0,
@@ -425,9 +473,17 @@
      "kept": null,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "fout",
+     "found": null,
+     "kept": null,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "lastError": "website kondigt geen feed aan",
    "blocked": false,
    "availability": "nog niet werkend",
@@ -460,10 +516,10 @@
    "health": "geblokkeerd"
   },
   "rdi": {
-   "runs": 5,
+   "runs": 6,
    "ok": 0,
-   "fail": 5,
-   "failStreak": 5,
+   "fail": 6,
+   "failStreak": 6,
    "emptyStreak": 0,
    "newTotal": 0,
    "mergedTotal": 0,
@@ -507,9 +563,17 @@
      "kept": null,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "fout",
+     "found": null,
+     "kept": null,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "lastError": "website kondigt geen feed aan",
    "blocked": false,
    "availability": "nog niet werkend",
@@ -517,10 +581,10 @@
    "health": "nog niet werkend"
   },
   "nen": {
-   "runs": 5,
+   "runs": 6,
    "ok": 0,
-   "fail": 5,
-   "failStreak": 5,
+   "fail": 6,
+   "failStreak": 6,
    "emptyStreak": 0,
    "newTotal": 0,
    "mergedTotal": 0,
@@ -564,9 +628,17 @@
      "kept": null,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "fout",
+     "found": null,
+     "kept": null,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "lastError": "website kondigt geen feed aan",
    "blocked": false,
    "availability": "nog niet werkend",
@@ -574,10 +646,10 @@
    "health": "nog niet werkend"
   },
   "nctv": {
-   "runs": 5,
+   "runs": 6,
    "ok": 0,
-   "fail": 5,
-   "failStreak": 5,
+   "fail": 6,
+   "failStreak": 6,
    "emptyStreak": 0,
    "newTotal": 0,
    "mergedTotal": 0,
@@ -621,9 +693,17 @@
      "kept": null,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "fout",
+     "found": null,
+     "kept": null,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "lastError": "website kondigt geen feed aan",
    "blocked": false,
    "availability": "nog niet werkend",
@@ -631,8 +711,8 @@
    "health": "nog niet werkend"
   },
   "security-nl": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -678,20 +758,28 @@
      "kept": 41,
      "new": 13,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 50,
+     "kept": 26,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-24T11:28:03Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "tweakers": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -737,22 +825,30 @@
      "kept": 9,
      "new": 3,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 40,
+     "kept": 7,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
-   "newestItem": "2026-12-24T11:59:37Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
+   "newestItem": "2026-12-25T11:34:58Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "enisa": {
-   "runs": 5,
+   "runs": 6,
    "ok": 0,
-   "fail": 5,
-   "failStreak": 5,
+   "fail": 6,
+   "failStreak": 6,
    "emptyStreak": 0,
    "newTotal": 0,
    "mergedTotal": 0,
@@ -796,9 +892,17 @@
      "kept": null,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "fout",
+     "found": null,
+     "kept": null,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "lastError": "website kondigt geen feed aan",
    "blocked": false,
    "availability": "nog niet werkend",
@@ -806,8 +910,8 @@
    "health": "nog niet werkend"
   },
   "cert-eu": {
-   "runs": 5,
-   "ok": 4,
+   "runs": 6,
+   "ok": 5,
    "fail": 1,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -853,23 +957,31 @@
      "kept": 1,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 10,
+     "kept": 1,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "lastError": "502 Server Error: Bad Gateway for url: https://cert.europa.eu/",
    "blocked": false,
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief",
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-21T16:48:57Z"
   },
   "ec": {
-   "runs": 5,
+   "runs": 6,
    "ok": 0,
-   "fail": 5,
-   "failStreak": 5,
+   "fail": 6,
+   "failStreak": 6,
    "emptyStreak": 0,
    "newTotal": 0,
    "mergedTotal": 0,
@@ -913,9 +1025,17 @@
      "kept": null,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "fout",
+     "found": null,
+     "kept": null,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "lastError": "website kondigt geen feed aan",
    "blocked": false,
    "availability": "nog niet werkend",
@@ -923,8 +1043,8 @@
    "health": "nog niet werkend"
   },
   "edpb": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -970,20 +1090,28 @@
      "kept": 8,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 10,
+     "kept": 8,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-18T12:00:00Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "europol": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -1029,24 +1157,32 @@
      "kept": 0,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 10,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "newestItem": null,
    "availability": "beschikbaar",
    "activity": "rustig",
    "health": "rustig"
   },
   "cert-fr": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
    "newTotal": 1,
-   "mergedTotal": 6,
+   "mergedTotal": 8,
    "history": [
     {
      "d": "2026-12-20T19:43:07Z",
@@ -1087,25 +1223,33 @@
      "kept": 6,
      "new": 0,
      "merged": 2
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 40,
+     "kept": 4,
+     "new": 0,
+     "merged": 2
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
-   "newestItem": "2026-12-23T00:00:00Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
+   "newestItem": "2026-12-24T00:00:00Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "bsi": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
-   "newTotal": 16,
-   "mergedTotal": 401,
+   "newTotal": 17,
+   "mergedTotal": 405,
    "history": [
     {
      "d": "2026-12-20T19:43:07Z",
@@ -1146,13 +1290,21 @@
      "kept": 250,
      "new": 2,
      "merged": 110
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 250,
+     "kept": 250,
+     "new": 1,
+     "merged": 4
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
-   "newestItem": "2026-12-24T12:05:47Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
+   "newestItem": "2026-12-24T12:30:46Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
@@ -1183,8 +1335,8 @@
    "health": "geblokkeerd"
   },
   "cisa-kev": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -1230,20 +1382,28 @@
      "kept": 6,
      "new": 4,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 1867,
+     "kept": 6,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-23T12:00:00Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "cisa": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -1289,20 +1449,28 @@
      "kept": 2,
      "new": 1,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 30,
+     "kept": 2,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-23T12:00:00Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "ncsc-uk": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -1348,11 +1516,19 @@
      "kept": 0,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 20,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-16T12:00:00Z",
    "availability": "beschikbaar",
    "activity": "rustig",
@@ -1384,8 +1560,8 @@
    "health": "geblokkeerd"
   },
   "nist": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -1431,11 +1607,19 @@
      "kept": 0,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 40,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "lastUseful": "2026-12-22T12:31:55Z",
    "newestItem": "2026-12-09T12:00:00Z",
    "availability": "beschikbaar",
@@ -1443,8 +1627,8 @@
    "health": "actief"
   },
   "mitre": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -1490,21 +1674,29 @@
      "kept": 0,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 10,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "newestItem": "2026-10-13T21:13:53Z",
    "availability": "beschikbaar",
    "activity": "stil",
    "health": "stil"
   },
   "first": {
-   "runs": 5,
+   "runs": 6,
    "ok": 0,
-   "fail": 5,
-   "failStreak": 5,
+   "fail": 6,
+   "failStreak": 6,
    "emptyStreak": 0,
    "newTotal": 0,
    "mergedTotal": 0,
@@ -1548,9 +1740,17 @@
      "kept": null,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "fout",
+     "found": null,
+     "kept": null,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "lastError": "website kondigt geen feed aan",
    "blocked": false,
    "availability": "nog niet werkend",
@@ -1558,12 +1758,12 @@
    "health": "nog niet werkend"
   },
   "sans": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
-   "newTotal": 3,
+   "newTotal": 4,
    "mergedTotal": 3,
    "history": [
     {
@@ -1605,20 +1805,28 @@
      "kept": 4,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 10,
+     "kept": 3,
+     "new": 1,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
-   "newestItem": "2026-12-23T08:24:03Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
+   "newestItem": "2026-12-25T10:15:10Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "fbi": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -1664,11 +1872,19 @@
      "kept": 0,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 5,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "lastUseful": "2026-12-20T19:43:07Z",
    "newestItem": "2026-12-17T22:00:00Z",
    "availability": "beschikbaar",
@@ -1701,8 +1917,8 @@
    "health": "geblokkeerd"
   },
   "google-ti": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -1748,19 +1964,27 @@
      "kept": 0,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 20,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-10T10:00:00Z",
    "availability": "beschikbaar",
    "activity": "rustig",
    "health": "rustig"
   },
   "talos": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -1806,21 +2030,29 @@
      "kept": 0,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 15,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-17T19:00:00Z",
    "availability": "beschikbaar",
    "activity": "rustig",
    "health": "rustig"
   },
   "crowdstrike": {
-   "runs": 5,
+   "runs": 6,
    "ok": 0,
-   "fail": 5,
-   "failStreak": 5,
+   "fail": 6,
+   "failStreak": 6,
    "emptyStreak": 0,
    "newTotal": 0,
    "mergedTotal": 0,
@@ -1864,9 +2096,17 @@
      "kept": null,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "fout",
+     "found": null,
+     "kept": null,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "lastError": "website kondigt geen feed aan",
    "blocked": false,
    "availability": "nog niet werkend",
@@ -1874,8 +2114,8 @@
    "health": "nog niet werkend"
   },
   "unit42": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -1921,22 +2161,30 @@
      "kept": 3,
      "new": 1,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 15,
+     "kept": 2,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-23T23:00:36Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "semperis": {
-   "runs": 5,
+   "runs": 6,
    "ok": 0,
-   "fail": 5,
-   "failStreak": 5,
+   "fail": 6,
+   "failStreak": 6,
    "emptyStreak": 0,
    "newTotal": 0,
    "mergedTotal": 0,
@@ -1980,9 +2228,17 @@
      "kept": null,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "fout",
+     "found": null,
+     "kept": null,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "lastError": "website kondigt geen feed aan",
    "blocked": false,
    "availability": "nog niet werkend",
@@ -1990,8 +2246,8 @@
    "health": "nog niet werkend"
   },
   "specterops": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -2037,19 +2293,27 @@
      "kept": 0,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 7,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "newestItem": "2025-11-24T18:12:33Z",
    "availability": "beschikbaar",
    "activity": "stil",
    "health": "stil"
   },
   "watchtowr": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -2095,19 +2359,27 @@
      "kept": 0,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 15,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "newestItem": "2026-11-05T21:19:58Z",
    "availability": "beschikbaar",
    "activity": "rustig",
    "health": "rustig"
   },
   "rapid7": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -2153,25 +2425,33 @@
      "kept": 2,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 20,
+     "kept": 1,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-22T17:17:56Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "bleeping": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
-   "newTotal": 26,
-   "mergedTotal": 0,
+   "newTotal": 28,
+   "mergedTotal": 1,
    "history": [
     {
      "d": "2026-12-20T19:43:07Z",
@@ -2212,24 +2492,32 @@
      "kept": 14,
      "new": 8,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 15,
+     "kept": 15,
+     "new": 2,
+     "merged": 1
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
-   "newestItem": "2026-12-24T10:50:25Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
+   "newestItem": "2026-12-24T20:35:45Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "thn": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
-   "newTotal": 35,
+   "newTotal": 43,
    "mergedTotal": 2,
    "history": [
     {
@@ -2271,24 +2559,32 @@
      "kept": 34,
      "new": 13,
      "merged": 1
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 50,
+     "kept": 30,
+     "new": 8,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
-   "newestItem": "2026-12-24T09:24:19Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
+   "newestItem": "2026-12-25T10:01:01Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "secweek": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
-   "newTotal": 25,
+   "newTotal": 28,
    "mergedTotal": 2,
    "history": [
     {
@@ -2330,24 +2626,32 @@
      "kept": 10,
      "new": 3,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 10,
+     "kept": 10,
+     "new": 3,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
-   "newestItem": "2026-12-24T08:59:53Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
+   "newestItem": "2026-12-24T12:34:14Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "darkreading": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
-   "newTotal": 14,
+   "newTotal": 18,
    "mergedTotal": 0,
    "history": [
     {
@@ -2389,24 +2693,32 @@
      "kept": 10,
      "new": 3,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 50,
+     "kept": 9,
+     "new": 4,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
-   "newestItem": "2026-12-23T20:00:16Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
+   "newestItem": "2026-12-24T14:30:00Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "record": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
-   "newTotal": 17,
+   "newTotal": 18,
    "mergedTotal": 0,
    "history": [
     {
@@ -2448,20 +2760,28 @@
      "kept": 5,
      "new": 5,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 5,
+     "kept": 5,
+     "new": 1,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
-   "newestItem": "2026-12-24T00:00:00Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
+   "newestItem": "2026-12-24T15:00:00Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "krebs": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -2507,11 +2827,19 @@
      "kept": 1,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 10,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-21T23:05:56Z",
    "availability": "beschikbaar",
    "activity": "actief",
@@ -2519,8 +2847,8 @@
    "lastUseful": "2026-12-24T12:16:30Z"
   },
   "ars": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -2566,11 +2894,19 @@
      "kept": 0,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 20,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "lastUseful": "2026-12-21T12:46:56Z",
    "newestItem": "2026-12-18T20:48:59Z",
    "availability": "beschikbaar",
@@ -2578,12 +2914,12 @@
    "health": "actief"
   },
   "cyberscoop": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
-   "newTotal": 10,
+   "newTotal": 13,
    "mergedTotal": 2,
    "history": [
     {
@@ -2625,20 +2961,28 @@
      "kept": 10,
      "new": 2,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 10,
+     "kept": 9,
+     "new": 3,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
-   "newestItem": "2026-12-23T18:15:10Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
+   "newestItem": "2026-12-24T18:55:23Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "helpnet": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -2684,22 +3028,30 @@
      "kept": 10,
      "new": 3,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 10,
+     "kept": 10,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-24T06:00:09Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "scmedia": {
-   "runs": 5,
+   "runs": 6,
    "ok": 0,
-   "fail": 5,
-   "failStreak": 5,
+   "fail": 6,
+   "failStreak": 6,
    "emptyStreak": 0,
    "newTotal": 0,
    "mergedTotal": 0,
@@ -2743,9 +3095,17 @@
      "kept": null,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "fout",
+     "found": null,
+     "kept": null,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "lastError": "website kondigt geen feed aan",
    "blocked": false,
    "availability": "nog niet werkend",
@@ -2778,8 +3138,8 @@
    "health": "geblokkeerd"
   },
   "infosec": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -2825,20 +3185,28 @@
      "kept": 14,
      "new": 5,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 250,
+     "kept": 9,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-24T11:15:00Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "ms-secblog": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -2884,22 +3252,30 @@
      "kept": 8,
      "new": 1,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 10,
+     "kept": 7,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-23T22:22:29Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "msrc-blog": {
-   "runs": 5,
+   "runs": 6,
    "ok": 0,
-   "fail": 5,
-   "failStreak": 5,
+   "fail": 6,
+   "failStreak": 6,
    "emptyStreak": 0,
    "newTotal": 0,
    "mergedTotal": 0,
@@ -2943,9 +3319,17 @@
      "kept": null,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "fout",
+     "found": null,
+     "kept": null,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "lastError": "website kondigt geen feed aan",
    "blocked": false,
    "availability": "nog niet werkend",
@@ -2953,8 +3337,8 @@
    "health": "nog niet werkend"
   },
   "msrc-sug": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -3000,20 +3384,28 @@
      "kept": 45,
      "new": 1,
      "merged": 1
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 6137,
+     "kept": 24,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-23T16:00:00Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "m365-roadmap": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -3059,20 +3451,28 @@
      "kept": 2,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 2421,
+     "kept": 2,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-24T00:00:52Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief",
-   "lastUseful": "2026-12-24T12:16:30Z"
+   "lastUseful": "2026-12-25T12:03:10Z"
   },
   "azure-updates": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -3118,11 +3518,19 @@
      "kept": 0,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 200,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "lastUseful": "2026-12-20T19:43:07Z",
    "newestItem": "2026-12-21T17:59:04Z",
    "availability": "beschikbaar",
@@ -3130,11 +3538,11 @@
    "health": "actief"
   },
   "tc-entra": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
-   "emptyStreak": 5,
+   "emptyStreak": 6,
    "newTotal": 0,
    "mergedTotal": 0,
    "history": [
@@ -3177,19 +3585,27 @@
      "kept": 0,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 0,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "newestItem": null,
    "availability": "beschikbaar",
    "activity": "rustig",
    "health": "rustig"
   },
   "tc-defender": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -3235,20 +3651,28 @@
      "kept": 3,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 20,
+     "kept": 2,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-22T02:08:20Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "tc-sentinel": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -3294,11 +3718,19 @@
      "kept": 0,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 20,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "lastUseful": "2026-12-23T12:06:49Z",
    "newestItem": "2026-12-16T18:00:00Z",
    "availability": "beschikbaar",
@@ -3306,8 +3738,8 @@
    "health": "actief"
   },
   "tc-intune": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -3353,11 +3785,19 @@
      "kept": 0,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 20,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "lastUseful": "2026-12-22T12:31:55Z",
    "newestItem": "2026-12-16T00:21:42Z",
    "availability": "beschikbaar",
@@ -3365,11 +3805,11 @@
    "health": "actief"
   },
   "tc-purview": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
-   "emptyStreak": 5,
+   "emptyStreak": 6,
    "newTotal": 0,
    "mergedTotal": 0,
    "history": [
@@ -3412,19 +3852,27 @@
      "kept": 0,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 0,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "newestItem": null,
    "availability": "beschikbaar",
    "activity": "rustig",
    "health": "rustig"
   },
   "tc-community": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -3470,20 +3918,28 @@
      "kept": 2,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 20,
+     "kept": 2,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
-   "lastUseful": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
+   "lastUseful": "2026-12-25T12:03:10Z",
    "newestItem": "2026-12-23T16:23:55Z",
    "availability": "beschikbaar",
    "activity": "actief",
    "health": "actief"
   },
   "tc-copilot": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -3529,19 +3985,27 @@
      "kept": 0,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 20,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "newestItem": "2026-04-29T03:50:49Z",
    "availability": "beschikbaar",
    "activity": "stil",
    "health": "stil"
   },
   "tc-exchange": {
-   "runs": 5,
-   "ok": 5,
+   "runs": 6,
+   "ok": 6,
    "fail": 0,
    "failStreak": 0,
    "emptyStreak": 0,
@@ -3587,11 +4051,19 @@
      "kept": 1,
      "new": 0,
      "merged": 0
+    },
+    {
+     "d": "2026-12-25T12:03:10Z",
+     "state": "ok",
+     "found": 20,
+     "kept": 0,
+     "new": 0,
+     "merged": 0
     }
    ],
-   "lastCheck": "2026-12-24T12:16:30Z",
+   "lastCheck": "2026-12-25T12:03:10Z",
    "blocked": false,
-   "lastOk": "2026-12-24T12:16:30Z",
+   "lastOk": "2026-12-25T12:03:10Z",
    "lastUseful": "2026-12-24T12:16:30Z",
    "newestItem": "2026-12-18T09:04:51Z",
    "availability": "beschikbaar",

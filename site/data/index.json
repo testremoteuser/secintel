@@ -1,62 +1,10 @@
 {
- "generated": "2026-12-24T12:16:29Z",
+ "generated": "2026-12-25T12:03:10Z",
  "archives": [],
  "articles": [
   {
-   "id": "829c841b45b8",
-   "title": "Chromium CVE-2026-153241: Buffer overflow in Tint in Google Chrome on on Android",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "categories": [
-    "kwetsbaarheden",
-    "microsoft"
-   ],
-   "region": "INT",
-   "published": "2026-12-22T16:00:00Z",
-   "updated": "2026-12-24T12:16:29Z",
-   "firstSeen": "2026-12-24T12:16:29Z",
-   "eventDate": "",
-   "sources": [
-    {
-     "name": "Microsoft Security Update Guide",
-     "type": "leverancier",
-     "reliability": 4,
-     "primary": true,
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153241",
-     "title": "Chromium CVE-2026-153241: Buffer overflow in Tint in Google Chrome on on Android",
-     "published": "2026-12-22T16:00:00Z"
-    }
-   ],
-   "cves": [
-    "CVE-2026-153241"
-   ],
-   "severity": {
-    "cvss": 9.6,
-    "source": "NVD",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
-   },
-   "likelihood": {
-    "kev": false,
-    "epss": 0.007,
-    "exploitedReported": false
-   },
-   "legalStatus": "",
-   "analysisType": "automatisch",
-   "priority": "Hoog",
-   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
-   "actionRequired": false,
-   "relevance": {
-    "score": 3,
-    "reason": "Geraakt: Microsoft-ecosysteem.",
-    "microsoft": true,
-    "nl": false,
-    "eu": false,
-    "government": false
-   },
-   "hasAnalysis": false
-  },
-  {
-   "id": "fa337e151ee4",
-   "title": "Chromium CVE-2026-153291: Use after free in PictureInPicture in Google Chrome",
+   "id": "e9eef1cb6222",
+   "title": "Chromium CVE-2026-153107: Use after free in ServiceWorker in Google Chrome",
    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
    "categories": [
     "kwetsbaarheden",
@@ -64,8 +12,8 @@
    ],
    "region": "INT",
    "published": "2026-12-18T16:00:00Z",
-   "updated": "2026-12-24T12:16:29Z",
-   "firstSeen": "2026-12-24T12:16:29Z",
+   "updated": "2026-12-25T12:02:02Z",
+   "firstSeen": "2026-12-25T12:02:02Z",
    "eventDate": "",
    "sources": [
     {
@@ -73,13 +21,13 @@
      "type": "leverancier",
      "reliability": 4,
      "primary": true,
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153291",
-     "title": "Chromium CVE-2026-153291: Use after free in PictureInPicture in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153107",
+     "title": "Chromium CVE-2026-153107: Use after free in ServiceWorker in Google Chrome",
      "published": "2026-12-18T16:00:00Z"
     }
    ],
    "cves": [
-    "CVE-2026-153291"
+    "CVE-2026-153107"
    ],
    "severity": {
     "cvss": 9.6,
@@ -88,7 +36,7 @@
    },
    "likelihood": {
     "kev": false,
-    "epss": 0.00726,
+    "epss": 0.00651,
     "exploitedReported": false
    },
    "legalStatus": "",
@@ -107,112 +55,8 @@
    "hasAnalysis": false
   },
   {
-   "id": "f4a0968d2ed2",
-   "title": "Chromium CVE-2026-141908: Use after free in FedCM in Google Chrome",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "categories": [
-    "kwetsbaarheden",
-    "microsoft"
-   ],
-   "region": "INT",
-   "published": "2026-12-22T16:00:00Z",
-   "updated": "2026-12-24T12:15:36Z",
-   "firstSeen": "2026-12-24T12:15:36Z",
-   "eventDate": "",
-   "sources": [
-    {
-     "name": "Microsoft Security Update Guide",
-     "type": "leverancier",
-     "reliability": 4,
-     "primary": true,
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908",
-     "title": "Chromium CVE-2026-141908: Use after free in FedCM in Google Chrome",
-     "published": "2026-12-22T16:00:00Z"
-    }
-   ],
-   "cves": [
-    "CVE-2026-141908"
-   ],
-   "severity": {
-    "cvss": 9.6,
-    "source": "NVD",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
-   },
-   "likelihood": {
-    "kev": false,
-    "epss": 0.00838,
-    "exploitedReported": false
-   },
-   "legalStatus": "",
-   "analysisType": "automatisch",
-   "priority": "Hoog",
-   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
-   "actionRequired": false,
-   "relevance": {
-    "score": 3,
-    "reason": "Geraakt: Microsoft-ecosysteem.",
-    "microsoft": true,
-    "nl": false,
-    "eu": false,
-    "government": false
-   },
-   "hasAnalysis": false
-  },
-  {
-   "id": "bbe8aebf7bb6",
-   "title": "Chromium CVE-2026-155242: Use after free in FileAPI in Google Chrome",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "categories": [
-    "kwetsbaarheden",
-    "microsoft"
-   ],
-   "region": "INT",
-   "published": "2026-12-22T16:00:00Z",
-   "updated": "2026-12-24T12:15:36Z",
-   "firstSeen": "2026-12-24T12:15:36Z",
-   "eventDate": "",
-   "sources": [
-    {
-     "name": "Microsoft Security Update Guide",
-     "type": "leverancier",
-     "reliability": 4,
-     "primary": true,
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155242",
-     "title": "Chromium CVE-2026-155242: Use after free in FileAPI in Google Chrome",
-     "published": "2026-12-22T16:00:00Z"
-    }
-   ],
-   "cves": [
-    "CVE-2026-155242"
-   ],
-   "severity": {
-    "cvss": 9.6,
-    "source": "NVD",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
-   },
-   "likelihood": {
-    "kev": false,
-    "epss": 0.01157,
-    "exploitedReported": false
-   },
-   "legalStatus": "",
-   "analysisType": "automatisch",
-   "priority": "Hoog",
-   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
-   "actionRequired": false,
-   "relevance": {
-    "score": 3,
-    "reason": "Geraakt: Microsoft-ecosysteem.",
-    "microsoft": true,
-    "nl": false,
-    "eu": false,
-    "government": false
-   },
-   "hasAnalysis": false
-  },
-  {
-   "id": "bd3671c65cdb",
-   "title": "Chromium CVE-2026-153284: Use after free in SiteIsolation in Google Chrome",
+   "id": "242cb0f22edc",
+   "title": "Chromium CVE-2026-153271: Use after free in Sessions in Google Chrome",
    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
    "categories": [
     "kwetsbaarheden",
@@ -220,8 +64,8 @@
    ],
    "region": "INT",
    "published": "2026-12-18T16:00:00Z",
-   "updated": "2026-12-24T12:15:36Z",
-   "firstSeen": "2026-12-24T12:15:36Z",
+   "updated": "2026-12-25T12:02:02Z",
+   "firstSeen": "2026-12-25T12:02:02Z",
    "eventDate": "",
    "sources": [
     {
@@ -229,13 +73,13 @@
      "type": "leverancier",
      "reliability": 4,
      "primary": true,
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153284",
-     "title": "Chromium CVE-2026-153284: Use after free in SiteIsolation in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153271",
+     "title": "Chromium CVE-2026-153271: Use after free in Sessions in Google Chrome",
      "published": "2026-12-18T16:00:00Z"
     }
    ],
    "cves": [
-    "CVE-2026-153284"
+    "CVE-2026-153271"
    ],
    "severity": {
     "cvss": 9.6,
@@ -244,7 +88,7 @@
    },
    "likelihood": {
     "kev": false,
-    "epss": 0.00726,
+    "epss": 0.0067,
     "exploitedReported": false
    },
    "legalStatus": "",
@@ -263,51 +107,43 @@
    "hasAnalysis": false
   },
   {
-   "id": "0835a67f2483",
-   "title": "Chromium CVE-2026-153285: Use after free in Navigation in Google Chrome",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "id": "cde9df20e81e",
+   "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+   "summary": "Wireshark has a new, nifty feature: distribution statistics. In the packet details pane, select a field and right-click: Select the \"Distribution...\" menu entry, and you'll get statistics for the selected field (in this example, the new field frame.process.name): To close out this diary, I'd like to express my thanks…",
    "categories": [
-    "kwetsbaarheden",
-    "microsoft"
+    "aanvallen"
    ],
    "region": "INT",
-   "published": "2026-12-18T16:00:00Z",
-   "updated": "2026-12-24T12:15:36Z",
-   "firstSeen": "2026-12-24T12:15:36Z",
+   "published": "2026-12-25T10:15:10Z",
+   "updated": "2026-12-25T10:15:10Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
    "eventDate": "",
    "sources": [
     {
-     "name": "Microsoft Security Update Guide",
-     "type": "leverancier",
-     "reliability": 4,
+     "name": "SANS Internet Storm Center",
+     "url": "https://isc.sans.edu/diary/rss/33654",
+     "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+     "published": "2026-12-25T10:15:10Z",
      "primary": true,
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153285",
-     "title": "Chromium CVE-2026-153285: Use after free in Navigation in Google Chrome",
-     "published": "2026-12-18T16:00:00Z"
+     "type": "onderzoeker",
+     "reliability": 4
     }
    ],
-   "cves": [
-    "CVE-2026-153285"
-   ],
-   "severity": {
-    "cvss": 9.6,
-    "source": "NVD",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
-   },
+   "cves": [],
+   "severity": {},
    "likelihood": {
     "kev": false,
-    "epss": 0.00726,
     "exploitedReported": false
    },
    "legalStatus": "",
    "analysisType": "automatisch",
-   "priority": "Hoog",
-   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
    "actionRequired": false,
    "relevance": {
-    "score": 3,
-    "reason": "Geraakt: Microsoft-ecosysteem.",
-    "microsoft": true,
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
     "nl": false,
     "eu": false,
     "government": false
@@ -315,51 +151,1138 @@
    "hasAnalysis": false
   },
   {
-   "id": "e0a5cf7c870a",
-   "title": "Chromium CVE-2026-153287: Use after free in ServiceWorker in Google Chrome",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "id": "ae09608f5ff7",
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten…",
    "categories": [
-    "kwetsbaarheden",
-    "microsoft"
+    "aanvallen"
    ],
    "region": "INT",
-   "published": "2026-12-18T16:00:00Z",
-   "updated": "2026-12-24T12:15:36Z",
-   "firstSeen": "2026-12-24T12:15:36Z",
+   "published": "2026-12-25T10:01:01Z",
+   "updated": "2026-12-25T10:01:01Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
    "eventDate": "",
    "sources": [
     {
-     "name": "Microsoft Security Update Guide",
-     "type": "leverancier",
-     "reliability": 4,
-     "primary": true,
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153287",
-     "title": "Chromium CVE-2026-153287: Use after free in ServiceWorker in Google Chrome",
-     "published": "2026-12-18T16:00:00Z"
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+     "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+     "published": "2026-12-25T10:01:01Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "97f72a19083b",
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client…",
+   "categories": [],
+   "region": "INT",
+   "published": "2026-12-25T09:15:38Z",
+   "updated": "2026-12-25T09:15:38Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+     "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+     "published": "2026-12-25T09:15:38Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Laag",
+   "priorityReason": "Geen directe actie herkend. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "7c882282404a",
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that…",
+   "categories": [
+    "kwetsbaarheden"
+   ],
+   "region": "INT",
+   "published": "2026-12-25T06:53:34Z",
+   "updated": "2026-12-25T06:53:34Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+     "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+     "published": "2026-12-25T06:53:34Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
     }
    ],
    "cves": [
-    "CVE-2026-153287"
+    "CVE-2026-114015"
    ],
    "severity": {
-    "cvss": 9.6,
+    "cvss": 8.1,
     "source": "NVD",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
    },
    "likelihood": {
     "kev": false,
-    "epss": 0.00726,
+    "epss": 0.00885,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "352d4106f9cb",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's…",
+   "categories": [],
+   "region": "INT",
+   "published": "2026-12-25T06:09:38Z",
+   "updated": "2026-12-25T06:09:38Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+     "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+     "published": "2026-12-25T06:09:38Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Laag",
+   "priorityReason": "Geen directe actie herkend. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "ed64ef5091a0",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein…",
+   "categories": [
+    "aanvallen"
+   ],
+   "region": "INT",
+   "published": "2026-12-25T05:46:28Z",
+   "updated": "2026-12-25T05:46:28Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+     "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+     "published": "2026-12-25T05:46:28Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "a8faa656489f",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+   "categories": [
+    "aanvallen",
+    "datalekken"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T22:41:27Z",
+   "updated": "2026-12-24T20:35:45Z",
+   "firstSeen": "2026-12-19T10:32:40Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+     "published": "2026-12-18T22:41:27Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+     "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+     "published": "2026-12-21T13:45:35Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+     "title": "Singapore healthcare data breach impacts 1.1 million people",
+     "published": "2026-12-24T20:35:45Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
     "exploitedReported": false
    },
    "legalStatus": "",
    "analysisType": "automatisch",
    "priority": "Hoog",
-   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "2dd039b1ebf0",
+   "title": "Exposed servers reveal how AI agents are going after the US government",
+   "summary": "Autonomous AI agents running an open-source hacking framework attacked or probed 51 U.S. government organizations and broke into defense suppliers, according to research published Wednesday by SOCRadar. The company’s Threat Research Unit based its findings on five servers used by attackers that had been left exposed…",
+   "categories": [
+    "datalekken",
+    "kwetsbaarheden",
+    "microsoft",
+    "overheid"
+   ],
+   "region": "INT",
+   "published": "2026-12-24T18:55:23Z",
+   "updated": "2026-12-24T18:55:23Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "CyberScoop",
+     "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+     "title": "Exposed servers reveal how AI agents are going after the US government",
+     "published": "2026-12-24T18:55:23Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+   "actionRequired": true,
+   "relevance": {
+    "score": 5,
+    "reason": "Geraakt: Microsoft-ecosysteem, identity, data of detectie, overheid.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": true
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "b929d781ac10",
+   "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+   "summary": "The post Pentagon unveils new cyber strategy that highlights AI threats and opportunities appeared first on CyberScoop .",
+   "categories": [],
+   "region": "INT",
+   "published": "2026-12-24T17:36:29Z",
+   "updated": "2026-12-24T17:36:29Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "CyberScoop",
+     "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+     "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+     "published": "2026-12-24T17:36:29Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Laag",
+   "priorityReason": "Geen directe actie herkend. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "c56c5ab286a0",
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings…",
+   "categories": [
+    "aanvallen",
+    "kwetsbaarheden"
+   ],
+   "region": "INT",
+   "published": "2026-12-24T16:02:30Z",
+   "updated": "2026-12-24T16:02:30Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+     "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+     "published": "2026-12-24T16:02:30Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "303338511deb",
+   "title": "NCSC-2026-0584 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
+   "summary": "Apple heeft meerdere kwetsbaarheden verholpen in iOS 27.3 en iPadOS 27.3. Daarnaast zijn beveiligingsproblemen aangepakt in iOS 26.7.4 en iPadOS 26.7.4. De beveiligingsupdates verhelpen uiteenlopende kwetsbaarheden in verschillende systeemonderdelen, waaronder autorisatie- en permissieproblemen, out-of-bounds lees- en…",
+   "categories": [
+    "aanvallen",
+    "kwetsbaarheden"
+   ],
+   "region": "NL",
+   "published": "2026-12-16T15:31:07Z",
+   "updated": "2026-12-24T15:46:18Z",
+   "firstSeen": "2026-12-17T21:48:55Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "NCSC-NL beveiligingsadviezen",
+     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0584",
+     "title": "NCSC-2026-0584 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
+     "published": "2026-12-16T15:31:07Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "NCSC-NL beveiligingsadviezen",
+     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0599",
+     "title": "NCSC-2026-0599 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
+     "published": "2026-12-24T12:43:11Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "NCSC-NL nieuws",
+     "url": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-apple-ios-en-ipados-actief-misbruik-gemeld-update-nu",
+     "title": "Kwetsbaarheden in Apple iOS en iPadOS, actief misbruik gemeld: update nu",
+     "published": "2026-12-24T15:46:18Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    }
+   ],
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "severity": {
+    "cvss": 7.0,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false,
+    "epss": 0.00574
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 2,
+    "reason": "Geraakt: Nederland.",
+    "microsoft": false,
+    "nl": true,
+    "eu": true,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "c29fccc39789",
+   "title": "NCSC-2026-0597 [1.00] [H/H] kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access",
+   "summary": "IBM heeft 27 kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access. De kwetsbaarheden treffen IBM Security Verify Access versies 10.0 tot en met 10.0.9.4 Interim Fix 001 en IBM Verify Identity Access versies 11.0 tot en met 11.0.3.2 Interim Fix 001. Van de 27 kwetsbaarheden hebben er…",
+   "categories": [
+    "kwetsbaarheden"
+   ],
+   "region": "NL",
+   "published": "2026-12-24T08:45:19Z",
+   "updated": "2026-12-24T15:40:28Z",
+   "firstSeen": "2026-12-24T12:12:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "NCSC-NL beveiligingsadviezen",
+     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0597",
+     "title": "NCSC-2026-0597 [1.00] [H/H] kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access",
+     "published": "2026-12-24T08:45:19Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "NCSC-NL nieuws",
+     "url": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-ibm-security-verify-access-en-verify-identity-access-update-nu",
+     "title": "Kwetsbaarheden in IBM Security Verify Access en Verify Identity Access: update nu",
+     "published": "2026-12-24T15:40:28Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    }
+   ],
+   "cves": [
+    "CVE-2026-11924",
+    "CVE-2026-12096",
+    "CVE-2026-13261",
+    "CVE-2026-13296",
+    "CVE-2026-16820",
+    "CVE-2026-16995",
+    "CVE-2026-17205",
+    "CVE-2026-18820",
+    "CVE-2026-19495"
+   ],
+   "severity": {
+    "cvss": 9.1,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+   },
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false,
+    "epss": 0.00545
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
    "actionRequired": false,
    "relevance": {
     "score": 3,
-    "reason": "Geraakt: Microsoft-ecosysteem.",
-    "microsoft": true,
+    "reason": "Geraakt: identity, data of detectie, Nederland.",
+    "microsoft": false,
+    "nl": true,
+    "eu": true,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "ebb75d44fa76",
+   "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+   "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+   "categories": [],
+   "region": "INT",
+   "published": "2026-12-24T15:00:00Z",
+   "updated": "2026-12-24T15:00:00Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+     "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+     "published": "2026-12-24T15:00:00Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Laag",
+   "priorityReason": "Geen directe actie herkend. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "3be9fc9b23bd",
+   "title": "Trump’s AI task force tells agencies to address risks with existing laws",
+   "summary": "The post Trump’s AI task force tells agencies to address risks with existing laws appeared first on CyberScoop .",
+   "categories": [],
+   "region": "INT",
+   "published": "2026-12-24T14:56:44Z",
+   "updated": "2026-12-24T14:56:44Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "CyberScoop",
+     "url": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
+     "title": "Trump’s AI task force tells agencies to address risks with existing laws",
+     "published": "2026-12-24T14:56:44Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Laag",
+   "priorityReason": "Geen directe actie herkend. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "fa02de0bf3ed",
+   "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+   "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+   "categories": [],
+   "region": "INT",
+   "published": "2026-12-24T14:30:00Z",
+   "updated": "2026-12-24T14:30:00Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+     "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+     "published": "2026-12-24T14:30:00Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Laag",
+   "priorityReason": "Geen directe actie herkend. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "36b882b9de62",
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication,…",
+   "categories": [
+    "aanvallen"
+   ],
+   "region": "INT",
+   "published": "2026-12-24T14:09:37Z",
+   "updated": "2026-12-24T14:09:37Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+     "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+     "published": "2026-12-24T14:09:37Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "85146fb91c01",
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone…",
+   "categories": [
+    "aanvallen",
+    "overheid"
+   ],
+   "region": "INT",
+   "published": "2026-12-24T14:06:20Z",
+   "updated": "2026-12-24T14:06:20Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+     "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+     "published": "2026-12-24T14:06:20Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 2,
+    "reason": "Geraakt: overheid.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": true
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "e63ea6c34ba4",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+   "categories": [
+    "aanvallen",
+    "datalekken"
+   ],
+   "region": "INT",
+   "published": "2026-12-24T14:00:43Z",
+   "updated": "2026-12-24T14:00:43Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+     "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+     "published": "2026-12-24T14:00:43Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "bd6b6eeac872",
+   "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+   "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+   "categories": [
+    "aanvallen",
+    "kwetsbaarheden"
+   ],
+   "region": "INT",
+   "published": "2026-12-24T14:00:33Z",
+   "updated": "2026-12-24T14:00:33Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+     "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+     "published": "2026-12-24T14:00:33Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "6e1bcdf164bb",
+   "title": "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
+   "summary": "IBM heeft meerdere kwetsbaarheden verholpen in IBM Langflow OSS versies 1.0.0 tot en met 1.13.1. De kwetsbaarheden in IBM Langflow OSS betreffen onder andere: - Command injection door onvoldoende neutralisatie van speciale tekens in commando's, waardoor aanvallers willekeurige OS-commando's kunnen uitvoeren. - Remote…",
+   "categories": [
+    "aanvallen",
+    "kwetsbaarheden"
+   ],
+   "region": "NL",
+   "published": "2026-12-24T13:05:16Z",
+   "updated": "2026-12-24T13:05:16Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "NCSC-NL beveiligingsadviezen",
+     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0600",
+     "title": "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
+     "published": "2026-12-24T13:05:16Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 2,
+    "reason": "Geraakt: Nederland.",
+    "microsoft": false,
+    "nl": true,
+    "eu": true,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "b1ca902f3a6c",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+   "categories": [
+    "aanvallen",
+    "kwetsbaarheden"
+   ],
+   "region": "INT",
+   "published": "2026-12-24T13:02:50Z",
+   "updated": "2026-12-24T13:02:50Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+     "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+     "published": "2026-12-24T13:02:50Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "54e55a37d24f",
+   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
+   "categories": [
+    "kwetsbaarheden"
+   ],
+   "region": "INT",
+   "published": "2026-12-24T12:34:14Z",
+   "updated": "2026-12-24T12:34:14Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+     "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+     "published": "2026-12-24T12:34:14Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "da4a0d6562a5",
+   "title": "NCSC-2026-0598 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
+   "summary": "Tanium heeft meerdere kwetsbaarheden verholpen in verschillende componenten van haar product suite, waaronder Engage, Cloud Workloads, Enforce, Client Management, Tanium Server, Comply, Performance, Investigate, Reveal, Deploy, Provision, Automate en Threat Response. Van de 22 kwetsbaarheden hebben er vijf een…",
+   "categories": [
+    "kwetsbaarheden"
+   ],
+   "region": "NL",
+   "published": "2026-12-24T12:32:50Z",
+   "updated": "2026-12-24T12:32:50Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "NCSC-NL beveiligingsadviezen",
+     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0598",
+     "title": "NCSC-2026-0598 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
+     "published": "2026-12-24T12:32:50Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    }
+   ],
+   "cves": [
+    "CVE-2026-140259",
+    "CVE-2026-140307",
+    "CVE-2026-155241",
+    "CVE-2026-155264",
+    "CVE-2026-155434",
+    "CVE-2026-155931"
+   ],
+   "severity": {
+    "cvss": 8.8,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00911,
+    "exploitedReported": true
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Nederland, actief misbruik.",
+    "microsoft": false,
+    "nl": true,
+    "eu": true,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "e89821bcbd3b",
+   "title": "[NEU] [hoch] MongoDB Ops Manager, MCP Server und Compass: Mehrere Schwachstellen",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in MongoDB ausnutzen, um seine Berechtigungen bis hin zu vollständigen Administratorrechten zu erweitern, beliebigen Code auszuführen, Daten zu manipulieren und offenzulegen oder einen Denial-of-Service-Zustand auszulösen.",
+   "categories": [],
+   "region": "EU",
+   "published": "2026-12-24T12:30:46Z",
+   "updated": "2026-12-24T12:30:46Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "BSI / CERT-Bund",
+     "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5540",
+     "title": "[NEU] [hoch] MongoDB Ops Manager, MCP Server und Compass: Mehrere Schwachstellen",
+     "published": "2026-12-24T12:30:46Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Laag",
+   "priorityReason": "Geen directe actie herkend. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 2,
+    "reason": "Geraakt: Europa.",
+    "microsoft": false,
+    "nl": false,
+    "eu": true,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "fbb6686dca06",
+   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+   "categories": [
+    "kwetsbaarheden"
+   ],
+   "region": "INT",
+   "published": "2026-12-24T12:25:47Z",
+   "updated": "2026-12-24T12:25:47Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+     "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+     "published": "2026-12-24T12:25:47Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": true
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 2,
+    "reason": "Geraakt: actief misbruik.",
+    "microsoft": false,
     "nl": false,
     "eu": false,
     "government": false
@@ -378,7 +1301,7 @@
    ],
    "region": "EU",
    "published": "2026-12-17T10:00:47Z",
-   "updated": "2026-12-24T11:50:46Z",
+   "updated": "2026-12-24T12:20:46Z",
    "firstSeen": "2026-12-17T21:48:55Z",
    "eventDate": "",
    "sources": [
@@ -5970,6 +6893,42 @@
      "primary": true,
      "type": "CERT",
      "reliability": 5
+    },
+    {
+     "name": "BSI / CERT-Bund",
+     "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5536",
+     "title": "[NEU] [hoch] Webmin: Mehrere Schwachstellen ermöglichen Erlangen von Administratorrechten",
+     "published": "2026-12-24T12:15:46Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "BSI / CERT-Bund",
+     "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5537",
+     "title": "[NEU] [UNGEPATCHT] [mittel] Keycloak: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+     "published": "2026-12-24T12:15:47Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "BSI / CERT-Bund",
+     "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5539",
+     "title": "[NEU] [hoch] Amazon Deep Java Library: Mehrere Schwachstellen ermöglichen Codeausführung",
+     "published": "2026-12-24T12:20:46Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "BSI / CERT-Bund",
+     "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5538",
+     "title": "[NEU] [mittel] vllm: Schwachstellen ermöglicht Denial of Service",
+     "published": "2026-12-24T12:20:46Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
     }
    ],
    "cves": [],
@@ -5989,6 +6948,415 @@
     "microsoft": true,
     "nl": false,
     "eu": true,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "c5bdf89a6918",
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+   "categories": [
+    "aanvallen",
+    "kwetsbaarheden"
+   ],
+   "region": "INT",
+   "published": "2026-12-24T12:19:04Z",
+   "updated": "2026-12-24T12:19:04Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+     "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+     "published": "2026-12-24T12:19:04Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "829c841b45b8",
+   "title": "Chromium CVE-2026-153241: Buffer overflow in Tint in Google Chrome on on Android",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-22T16:00:00Z",
+   "updated": "2026-12-24T12:16:29Z",
+   "firstSeen": "2026-12-24T12:16:29Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153241",
+     "title": "Chromium CVE-2026-153241: Buffer overflow in Tint in Google Chrome on on Android",
+     "published": "2026-12-22T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153241"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.007,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "fa337e151ee4",
+   "title": "Chromium CVE-2026-153291: Use after free in PictureInPicture in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-24T12:16:29Z",
+   "firstSeen": "2026-12-24T12:16:29Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153291",
+     "title": "Chromium CVE-2026-153291: Use after free in PictureInPicture in Google Chrome",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153291"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00726,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "f4a0968d2ed2",
+   "title": "Chromium CVE-2026-141908: Use after free in FedCM in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-22T16:00:00Z",
+   "updated": "2026-12-24T12:15:36Z",
+   "firstSeen": "2026-12-24T12:15:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908",
+     "title": "Chromium CVE-2026-141908: Use after free in FedCM in Google Chrome",
+     "published": "2026-12-22T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-141908"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00838,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "bbe8aebf7bb6",
+   "title": "Chromium CVE-2026-155242: Use after free in FileAPI in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-22T16:00:00Z",
+   "updated": "2026-12-24T12:15:36Z",
+   "firstSeen": "2026-12-24T12:15:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155242",
+     "title": "Chromium CVE-2026-155242: Use after free in FileAPI in Google Chrome",
+     "published": "2026-12-22T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-155242"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.01157,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "bd3671c65cdb",
+   "title": "Chromium CVE-2026-153284: Use after free in SiteIsolation in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-24T12:15:36Z",
+   "firstSeen": "2026-12-24T12:15:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153284",
+     "title": "Chromium CVE-2026-153284: Use after free in SiteIsolation in Google Chrome",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153284"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00726,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "0835a67f2483",
+   "title": "Chromium CVE-2026-153285: Use after free in Navigation in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-24T12:15:36Z",
+   "firstSeen": "2026-12-24T12:15:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153285",
+     "title": "Chromium CVE-2026-153285: Use after free in Navigation in Google Chrome",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153285"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00726,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "e0a5cf7c870a",
+   "title": "Chromium CVE-2026-153287: Use after free in ServiceWorker in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-24T12:15:36Z",
+   "firstSeen": "2026-12-24T12:15:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153287",
+     "title": "Chromium CVE-2026-153287: Use after free in ServiceWorker in Google Chrome",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153287"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00726,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
     "government": false
    },
    "hasAnalysis": false
@@ -7977,64 +9345,6 @@
    "hasAnalysis": false
   },
   {
-   "id": "c29fccc39789",
-   "title": "NCSC-2026-0597 [1.00] [H/H] kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access",
-   "summary": "IBM heeft 27 kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access. De kwetsbaarheden treffen IBM Security Verify Access versies 10.0 tot en met 10.0.9.4 Interim Fix 001 en IBM Verify Identity Access versies 11.0 tot en met 11.0.3.2 Interim Fix 001. Van de 27 kwetsbaarheden hebben er…",
-   "categories": [
-    "kwetsbaarheden"
-   ],
-   "region": "NL",
-   "published": "2026-12-24T08:45:19Z",
-   "updated": "2026-12-24T08:45:19Z",
-   "firstSeen": "2026-12-24T12:12:32Z",
-   "eventDate": "",
-   "sources": [
-    {
-     "name": "NCSC-NL beveiligingsadviezen",
-     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0597",
-     "title": "NCSC-2026-0597 [1.00] [H/H] kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access",
-     "published": "2026-12-24T08:45:19Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    }
-   ],
-   "cves": [
-    "CVE-2026-11924",
-    "CVE-2026-12096",
-    "CVE-2026-13261",
-    "CVE-2026-13296",
-    "CVE-2026-16820",
-    "CVE-2026-16995",
-    "CVE-2026-17205",
-    "CVE-2026-18820",
-    "CVE-2026-19495"
-   ],
-   "severity": {
-    "cvss": 9.1,
-    "source": "NVD",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
-   },
-   "likelihood": {
-    "kev": false,
-    "exploitedReported": false
-   },
-   "legalStatus": "",
-   "analysisType": "automatisch",
-   "priority": "Gemiddeld",
-   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
-   "actionRequired": false,
-   "relevance": {
-    "score": 3,
-    "reason": "Geraakt: identity, data of detectie, Nederland.",
-    "microsoft": false,
-    "nl": true,
-    "eu": true,
-    "government": false
-   },
-   "hasAnalysis": false
-  },
-  {
    "id": "72da1793a4ff",
    "title": "'Website certificaatautoriteit DigiCert bevatte creditcardsteler'",
    "summary": "De website van certificaatautoriteit DigiCert bevatte malware speciaal ontwikkeld voor het stelen van creditcardgegevens, zo ...",
@@ -8531,6 +9841,223 @@
    "hasAnalysis": false
   },
   {
+   "id": "bb0e089e4078",
+   "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+   "summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "categories": [
+    "kwetsbaarheden"
+   ],
+   "region": "EU",
+   "published": "2026-12-15T00:00:00Z",
+   "updated": "2026-12-24T00:00:00Z",
+   "firstSeen": "2026-12-17T21:48:55Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "CERT-FR",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+     "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+     "published": "2026-12-15T00:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "CERT-FR",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
+     "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
+     "published": "2026-12-16T00:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "CERT-FR",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+     "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
+     "published": "2026-12-17T00:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "CERT-FR",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
+     "title": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
+     "published": "2026-12-17T00:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "CERT-FR",
+     "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+     "title": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
+     "published": "2026-12-17T00:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "NCSC-NL nieuws",
+     "url": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-cisco-secure-firewall-asa-en-ftd-vpn-webservers",
+     "title": "Kwetsbaarheden in Cisco Secure Firewall ASA en FTD VPN-webservers",
+     "published": "2026-12-17T13:26:12Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "NCSC-NL beveiligingsadviezen",
+     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
+     "title": "NCSC-2026-0585 [1.02] [H/H] Kwetsbaarheden verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
+     "published": "2026-12-17T14:12:53Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "CERT-FR",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
+     "title": "Vulnérabilité dans Keycloak (17 décembre 2026)",
+     "published": "2026-12-17T00:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "CERT-FR",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
+     "title": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
+     "published": "2026-12-17T00:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "CERT-FR",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+     "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+     "published": "2026-12-18T00:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "CERT-FR",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+     "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
+     "published": "2026-12-18T00:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "CERT-FR",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+     "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
+     "published": "2026-12-22T00:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "CERT-FR",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+     "title": "Vulnérabilité dans les produits Carel (22 décembre 2026)",
+     "published": "2026-12-22T00:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "CERT-FR",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+     "title": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
+     "published": "2026-12-22T00:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "CERT-FR",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
+     "title": "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
+     "published": "2026-12-22T00:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "CERT-FR",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+     "title": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
+     "published": "2026-12-23T00:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "CERT-FR",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
+     "title": "Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)",
+     "published": "2026-12-23T00:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "CERT-FR",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+     "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+     "published": "2026-12-24T00:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    },
+    {
+     "name": "CERT-FR",
+     "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+     "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+     "published": "2026-12-24T00:00:00Z",
+     "primary": true,
+     "type": "CERT",
+     "reliability": 5
+    }
+   ],
+   "cves": [
+    "CVE-2026-131524",
+    "CVE-2026-131525",
+    "CVE-2026-131526",
+    "CVE-2026-131527",
+    "CVE-2026-131529"
+   ],
+   "severity": {
+    "cvss": 7.4,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.09849,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 2,
+    "reason": "Geraakt: Europa.",
+    "microsoft": false,
+    "nl": false,
+    "eu": true,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
    "id": "d2d7e756ebeb",
    "title": "2026 Wrapped: Unit 42 Insights Edition",
    "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 .",
@@ -8548,6 +10075,48 @@
      "published": "2026-12-23T23:00:36Z",
      "primary": true,
      "type": "leverancier",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Laag",
+   "priorityReason": "Geen directe actie herkend. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "330d95eb94a7",
+   "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+   "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+   "categories": [],
+   "region": "INT",
+   "published": "2026-12-23T22:51:14Z",
+   "updated": "2026-12-23T22:51:14Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+     "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+     "published": "2026-12-23T22:51:14Z",
+     "primary": false,
+     "type": "media",
      "reliability": 4
     }
    ],
@@ -8873,6 +10442,48 @@
    "analysisType": "automatisch",
    "priority": "Gemiddeld",
    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "b2ee2c5edb0a",
+   "title": "Healthcare Gets New AI-Focused Playbooks",
+   "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+   "categories": [],
+   "region": "INT",
+   "published": "2026-12-23T18:49:38Z",
+   "updated": "2026-12-23T18:49:38Z",
+   "firstSeen": "2026-12-25T11:59:36Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+     "title": "Healthcare Gets New AI-Focused Playbooks",
+     "published": "2026-12-23T18:49:38Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Laag",
+   "priorityReason": "Geen directe actie herkend. (automatische regel)",
    "actionRequired": false,
    "relevance": {
     "score": 1,
@@ -12937,205 +14548,6 @@
     "microsoft": true,
     "nl": false,
     "eu": false,
-    "government": false
-   },
-   "hasAnalysis": false
-  },
-  {
-   "id": "bb0e089e4078",
-   "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
-   "summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "categories": [
-    "kwetsbaarheden"
-   ],
-   "region": "EU",
-   "published": "2026-12-15T00:00:00Z",
-   "updated": "2026-12-23T00:00:00Z",
-   "firstSeen": "2026-12-17T21:48:55Z",
-   "eventDate": "",
-   "sources": [
-    {
-     "name": "CERT-FR",
-     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
-     "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
-     "published": "2026-12-15T00:00:00Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    },
-    {
-     "name": "CERT-FR",
-     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
-     "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
-     "published": "2026-12-16T00:00:00Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    },
-    {
-     "name": "CERT-FR",
-     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
-     "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
-     "published": "2026-12-17T00:00:00Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    },
-    {
-     "name": "CERT-FR",
-     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
-     "title": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
-     "published": "2026-12-17T00:00:00Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    },
-    {
-     "name": "CERT-FR",
-     "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
-     "title": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
-     "published": "2026-12-17T00:00:00Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    },
-    {
-     "name": "NCSC-NL nieuws",
-     "url": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-cisco-secure-firewall-asa-en-ftd-vpn-webservers",
-     "title": "Kwetsbaarheden in Cisco Secure Firewall ASA en FTD VPN-webservers",
-     "published": "2026-12-17T13:26:12Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    },
-    {
-     "name": "NCSC-NL beveiligingsadviezen",
-     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
-     "title": "NCSC-2026-0585 [1.02] [H/H] Kwetsbaarheden verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
-     "published": "2026-12-17T14:12:53Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    },
-    {
-     "name": "CERT-FR",
-     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
-     "title": "Vulnérabilité dans Keycloak (17 décembre 2026)",
-     "published": "2026-12-17T00:00:00Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    },
-    {
-     "name": "CERT-FR",
-     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
-     "title": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
-     "published": "2026-12-17T00:00:00Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    },
-    {
-     "name": "CERT-FR",
-     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
-     "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
-     "published": "2026-12-18T00:00:00Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    },
-    {
-     "name": "CERT-FR",
-     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
-     "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
-     "published": "2026-12-18T00:00:00Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    },
-    {
-     "name": "CERT-FR",
-     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
-     "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
-     "published": "2026-12-22T00:00:00Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    },
-    {
-     "name": "CERT-FR",
-     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
-     "title": "Vulnérabilité dans les produits Carel (22 décembre 2026)",
-     "published": "2026-12-22T00:00:00Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    },
-    {
-     "name": "CERT-FR",
-     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
-     "title": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
-     "published": "2026-12-22T00:00:00Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    },
-    {
-     "name": "CERT-FR",
-     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
-     "title": "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
-     "published": "2026-12-22T00:00:00Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    },
-    {
-     "name": "CERT-FR",
-     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
-     "title": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
-     "published": "2026-12-23T00:00:00Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    },
-    {
-     "name": "CERT-FR",
-     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
-     "title": "Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)",
-     "published": "2026-12-23T00:00:00Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    }
-   ],
-   "cves": [
-    "CVE-2026-131524",
-    "CVE-2026-131525",
-    "CVE-2026-131526",
-    "CVE-2026-131527",
-    "CVE-2026-131529"
-   ],
-   "severity": {
-    "cvss": 7.4,
-    "source": "NVD",
-    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
-   },
-   "likelihood": {
-    "kev": false,
-    "epss": 0.09849,
-    "exploitedReported": false
-   },
-   "legalStatus": "",
-   "analysisType": "automatisch",
-   "priority": "Gemiddeld",
-   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
-   "actionRequired": false,
-   "relevance": {
-    "score": 2,
-    "reason": "Geraakt: Europa.",
-    "microsoft": false,
-    "nl": false,
-    "eu": true,
     "government": false
    },
    "hasAnalysis": false
@@ -19809,60 +21221,6 @@
    "hasAnalysis": false
   },
   {
-   "id": "a8faa656489f",
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-   "categories": [
-    "aanvallen",
-    "datalekken"
-   ],
-   "region": "INT",
-   "published": "2026-12-18T22:41:27Z",
-   "updated": "2026-12-21T13:45:35Z",
-   "firstSeen": "2026-12-19T10:32:40Z",
-   "eventDate": "",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-     "published": "2026-12-18T22:41:27Z",
-     "primary": false,
-     "type": "media",
-     "reliability": 4
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-     "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-     "published": "2026-12-21T13:45:35Z",
-     "primary": false,
-     "type": "media",
-     "reliability": 4
-    }
-   ],
-   "cves": [],
-   "severity": {},
-   "likelihood": {
-    "kev": false,
-    "exploitedReported": false
-   },
-   "legalStatus": "",
-   "analysisType": "automatisch",
-   "priority": "Hoog",
-   "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
-   "actionRequired": false,
-   "relevance": {
-    "score": 1,
-    "reason": "Geraakt: geen kerngebied.",
-    "microsoft": false,
-    "nl": false,
-    "eu": false,
-    "government": false
-   },
-   "hasAnalysis": false
-  },
-  {
    "id": "17f90302b036",
    "title": "Britse fiscus lekte data 8,5 miljoen mensen door niet installeren Oracle-patch",
    "summary": "De Britse belastingdienst HMRC heeft de persoonlijke gegevens van 8,5 miljoen mensen gelekt omdat het er bewust voor koos een ...",
@@ -24836,7 +26194,7 @@
    "id": "b2a1d2c8175e",
    "kind": "bundel",
    "title": "Microsoft Security Update Guide 18 december 2026: Microsoft Edge (Chromium), deel 1 van 8 (30 kwetsbaarheden)",
-   "summary": "Dit is een bundel, geen los incident. Op 18 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 24 alleen hier (24x Gemiddeld) en 6 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+   "summary": "Dit is een bundel, geen los incident. Op 18 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 23 alleen hier (23x Gemiddeld) en 7 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
    "categories": [
     "kwetsbaarheden",
     "microsoft"
@@ -24910,7 +26268,7 @@
     "eu": false,
     "government": false
    },
-   "bundleCount": 24,
+   "bundleCount": 23,
    "hasAnalysis": false
   },
   {
@@ -24970,7 +26328,10 @@
     "CVE-2026-153158",
     "CVE-2026-153159"
    ],
-   "severity": {},
+   "severity": {
+    "cvss": 8.8,
+    "source": "NVD"
+   },
    "likelihood": {
     "kev": false,
     "exploitedReported": false
@@ -25238,7 +26599,7 @@
    "id": "4110ac1475a8",
    "kind": "bundel",
    "title": "Microsoft Security Update Guide 18 december 2026: Microsoft Edge (Chromium), deel 6 van 8 (30 kwetsbaarheden)",
-   "summary": "Dit is een bundel, geen los incident. Op 18 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 19 alleen hier (19x Gemiddeld) en 11 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+   "summary": "Dit is een bundel, geen los incident. Op 18 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 18 alleen hier (18x Gemiddeld) en 12 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
    "categories": [
     "kwetsbaarheden",
     "microsoft"
@@ -25312,7 +26673,7 @@
     "eu": false,
     "government": false
    },
-   "bundleCount": 19,
+   "bundleCount": 18,
    "hasAnalysis": false
   },
   {
@@ -37729,50 +39090,6 @@
     "microsoft": true,
     "nl": false,
     "eu": false,
-    "government": false
-   },
-   "hasAnalysis": false
-  },
-  {
-   "id": "303338511deb",
-   "title": "NCSC-2026-0584 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
-   "summary": "Apple heeft meerdere kwetsbaarheden verholpen in iOS 27.3 en iPadOS 27.3. Daarnaast zijn beveiligingsproblemen aangepakt in iOS 26.7.4 en iPadOS 26.7.4. De beveiligingsupdates verhelpen uiteenlopende kwetsbaarheden in verschillende systeemonderdelen, waaronder autorisatie- en permissieproblemen, out-of-bounds lees- en…",
-   "categories": [
-    "kwetsbaarheden"
-   ],
-   "region": "NL",
-   "published": "2026-12-16T15:31:07Z",
-   "updated": "2026-12-16T15:31:07Z",
-   "firstSeen": "2026-12-17T21:48:55Z",
-   "eventDate": "",
-   "sources": [
-    {
-     "name": "NCSC-NL beveiligingsadviezen",
-     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0584",
-     "title": "NCSC-2026-0584 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
-     "published": "2026-12-16T15:31:07Z",
-     "primary": true,
-     "type": "CERT",
-     "reliability": 5
-    }
-   ],
-   "cves": [],
-   "severity": {},
-   "likelihood": {
-    "kev": false,
-    "exploitedReported": false
-   },
-   "legalStatus": "",
-   "analysisType": "automatisch",
-   "priority": "Gemiddeld",
-   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
-   "actionRequired": false,
-   "relevance": {
-    "score": 2,
-    "reason": "Geraakt: Nederland.",
-    "microsoft": false,
-    "nl": true,
-    "eu": true,
     "government": false
    },
    "hasAnalysis": false

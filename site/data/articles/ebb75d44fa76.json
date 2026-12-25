@@ -1,0 +1,43 @@
+{
+ "id": "ebb75d44fa76",
+ "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+ "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-24T15:00:00Z",
+ "updated": "2026-12-24T15:00:00Z",
+ "firstSeen": "2026-12-25T11:59:36Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "The Record",
+   "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+   "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+   "published": "2026-12-24T15:00:00Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

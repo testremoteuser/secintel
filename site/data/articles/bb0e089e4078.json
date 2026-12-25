@@ -7,7 +7,7 @@
  ],
  "region": "EU",
  "published": "2026-12-15T00:00:00Z",
- "updated": "2026-12-23T00:00:00Z",
+ "updated": "2026-12-24T00:00:00Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -163,6 +163,24 @@
    "primary": true,
    "type": "CERT",
    "reliability": 5
+  },
+  {
+   "name": "CERT-FR",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+   "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+   "published": "2026-12-24T00:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "CERT-FR",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+   "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+   "published": "2026-12-24T00:00:00Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
   }
  ],
  "cves": [
@@ -260,6 +278,14 @@
   },
   {
    "date": "2026-12-23T00:00:00Z",
+   "note": "Aanvullende berichtgeving: CERT-FR"
+  },
+  {
+   "date": "2026-12-24T00:00:00Z",
+   "note": "Aanvullende berichtgeving: CERT-FR"
+  },
+  {
+   "date": "2026-12-24T00:00:00Z",
    "note": "Aanvullende berichtgeving: CERT-FR"
   }
  ]

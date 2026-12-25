@@ -408,8 +408,8 @@
     "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147963",
     "published": "2026-12-15T16:00:00Z",
-    "cvss": null,
-    "cvssVector": null,
+    "cvss": 8.8,
+    "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "epss": 0.00658,
     "kev": false,
     "exploited": false,
@@ -423,13 +423,13 @@
      "reason": "Geraakt: Microsoft-ecosysteem."
     },
     "assessment": {
-     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "severity": "CVSS 8.8 (hoog), vector CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H.",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
      "likelihood": "EPSS 0.7% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },
-    "nvdChecked": null
+    "nvdChecked": "2026-12-25T12:01:36Z"
    },
    {
     "cve": "CVE-2026-147965",

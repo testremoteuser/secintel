@@ -1,0 +1,57 @@
+{
+ "id": "da4a0d6562a5",
+ "title": "NCSC-2026-0598 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
+ "summary": "Tanium heeft meerdere kwetsbaarheden verholpen in verschillende componenten van haar product suite, waaronder Engage, Cloud Workloads, Enforce, Client Management, Tanium Server, Comply, Performance, Investigate, Reveal, Deploy, Provision, Automate en Threat Response. Van de 22 kwetsbaarheden hebben er vijf een…",
+ "categories": [
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-24T12:32:50Z",
+ "updated": "2026-12-24T12:32:50Z",
+ "firstSeen": "2026-12-25T11:59:36Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0598",
+   "title": "NCSC-2026-0598 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
+   "published": "2026-12-24T12:32:50Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  }
+ ],
+ "cves": [
+  "CVE-2026-140259",
+  "CVE-2026-140307",
+  "CVE-2026-155241",
+  "CVE-2026-155264",
+  "CVE-2026-155434",
+  "CVE-2026-155931"
+ ],
+ "severity": {
+  "cvss": 8.8,
+  "source": "NVD",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+ },
+ "likelihood": {
+  "kev": false,
+  "epss": 0.00911,
+  "exploitedReported": true
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Er zijn aanwijzingen voor actief misbruik. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 3,
+  "reason": "Geraakt: Nederland, actief misbruik.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "3be9fc9b23bd",
+ "title": "Trump’s AI task force tells agencies to address risks with existing laws",
+ "summary": "The post Trump’s AI task force tells agencies to address risks with existing laws appeared first on CyberScoop .",
+ "categories": [],
+ "region": "INT",
+ "published": "2026-12-24T14:56:44Z",
+ "updated": "2026-12-24T14:56:44Z",
+ "firstSeen": "2026-12-25T11:59:36Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "url": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
+   "title": "Trump’s AI task force tells agencies to address risks with existing laws",
+   "published": "2026-12-24T14:56:44Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 4
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Laag",
+ "priorityReason": "Geen directe actie herkend. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 1,
+  "reason": "Geraakt: geen kerngebied.",
+  "microsoft": false,
+  "nl": false,
+  "eu": false,
+  "government": false
+ }
+}

@@ -26,9 +26,7 @@
   "exploitedReported": false
  },
  "legalStatus": "",
- "analysis": null,
  "analysisType": "automatisch",
- "updates": [],
  "priority": "Laag",
  "priorityReason": "Geen directe actie herkend. (automatische regel)",
  "actionRequired": false,
@@ -39,5 +37,8 @@
   "nl": false,
   "eu": false,
   "government": false
- }
+ },
+ "hasAnalysis": false,
+ "analysis": null,
+ "updates": []
 }

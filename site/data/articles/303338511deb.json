@@ -3,11 +3,12 @@
  "title": "NCSC-2026-0584 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
  "summary": "Apple heeft meerdere kwetsbaarheden verholpen in iOS 27.3 en iPadOS 27.3. Daarnaast zijn beveiligingsproblemen aangepakt in iOS 26.7.4 en iPadOS 26.7.4. De beveiligingsupdates verhelpen uiteenlopende kwetsbaarheden in verschillende systeemonderdelen, waaronder autorisatie- en permissieproblemen, out-of-bounds lees- en…",
  "categories": [
+  "aanvallen",
   "kwetsbaarheden"
  ],
  "region": "NL",
  "published": "2026-12-16T15:31:07Z",
- "updated": "2026-12-16T15:31:07Z",
+ "updated": "2026-12-24T15:46:18Z",
  "firstSeen": "2026-12-17T21:48:55Z",
  "eventDate": "",
  "sources": [
@@ -19,18 +20,43 @@
    "primary": true,
    "type": "CERT",
    "reliability": 5
+  },
+  {
+   "name": "NCSC-NL beveiligingsadviezen",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0599",
+   "title": "NCSC-2026-0599 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
+   "published": "2026-12-24T12:43:11Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
+  },
+  {
+   "name": "NCSC-NL nieuws",
+   "url": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-apple-ios-en-ipados-actief-misbruik-gemeld-update-nu",
+   "title": "Kwetsbaarheden in Apple iOS en iPadOS, actief misbruik gemeld: update nu",
+   "published": "2026-12-24T15:46:18Z",
+   "primary": true,
+   "type": "CERT",
+   "reliability": 5
   }
  ],
- "cves": [],
- "severity": {},
+ "cves": [
+  "CVE-2026-145459"
+ ],
+ "severity": {
+  "cvss": 7.0,
+  "source": "NVD",
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+ },
  "likelihood": {
   "kev": false,
-  "exploitedReported": false
+  "exploitedReported": false,
+  "epss": 0.00574
  },
  "legalStatus": "",
  "analysisType": "automatisch",
- "priority": "Gemiddeld",
- "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
  "actionRequired": false,
  "relevance": {
   "score": 2,
@@ -42,5 +68,14 @@
  },
  "hasAnalysis": false,
  "analysis": null,
- "updates": []
+ "updates": [
+  {
+   "date": "2026-12-24T12:43:11Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL beveiligingsadviezen"
+  },
+  {
+   "date": "2026-12-24T15:46:18Z",
+   "note": "Aanvullende berichtgeving: NCSC-NL nieuws"
+  }
+ ]
 }
