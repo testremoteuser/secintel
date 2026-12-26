@@ -8,33 +8,44 @@
  ],
  "region": "INT",
  "published": "2026-12-18T16:00:00Z",
- "updated": "2026-12-18T16:00:00Z",
- "firstSeen": "2026-12-19T10:32:40Z",
+ "updated": "2026-12-26T11:32:18Z",
+ "firstSeen": "2026-12-26T11:32:18Z",
  "eventDate": "",
  "sources": [
   {
    "name": "Microsoft Security Update Guide",
+   "type": "leverancier",
+   "reliability": 4,
+   "primary": true,
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153120",
    "title": "Chromium CVE-2026-153120: Use after free in Downloads in Google Chrome",
-   "published": "2026-12-18T16:00:00Z",
-   "primary": true,
-   "type": "leverancier",
-   "reliability": 4
+   "published": "2026-12-18T16:00:00Z"
   }
  ],
  "cves": [
   "CVE-2026-153120"
  ],
- "severity": {},
+ "severity": {
+  "cvss": 9.6,
+  "source": "NVD",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+ },
  "likelihood": {
   "kev": false,
-  "epss": 0.00642,
+  "epss": 0.00643,
   "exploitedReported": false
  },
  "legalStatus": "",
+ "analysis": null,
  "analysisType": "automatisch",
- "priority": "Gemiddeld",
- "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+ "updates": [
+  {
+   "date": "2026-12-26T11:32:18Z",
+   "note": "Eerder gebundeld, nu los bericht: prioriteit Hoog. Ernst: CVSS 9.6 (kritiek), vector CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H. Misbruik: Geen misbruik gemeld en niet in CISA KEV. Kans: EPSS 0.6% kans op misbruik binnen 30 dagen."
+  }
+ ],
+ "priority": "Hoog",
+ "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
  "actionRequired": false,
  "relevance": {
   "score": 3,
@@ -43,8 +54,5 @@
   "nl": false,
   "eu": false,
   "government": false
- },
- "hasAnalysis": false,
- "analysis": null,
- "updates": []
+ }
 }

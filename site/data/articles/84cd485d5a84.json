@@ -1,0 +1,46 @@
+{
+ "id": "84cd485d5a84",
+ "title": "Google ontdekt backdoor die aanvallers rootrechten op Ubuntu en Kali kon geven",
+ "summary": "Google heeft een backdoor in Anacron ontdekt. Dat is software die standaard bij Linux-distro's Ubuntu, Debian en Kali Linux wordt geleverd. Al een jaar lang kon een aanvaller met beperkte toegang tot een Linux-pc daarmee rootrechten krijgen. De kwetsbaarheid is inmiddels gepatcht.",
+ "categories": [
+  "aanvallen",
+  "kwetsbaarheden"
+ ],
+ "region": "NL",
+ "published": "2026-12-26T09:20:18Z",
+ "updated": "2026-12-26T09:20:18Z",
+ "firstSeen": "2026-12-26T11:31:04Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255944/google-ontdekt-backdoor-die-aanvallers-rootrechten-op-ubuntu-en-kali-kon-geven.html",
+   "title": "Google ontdekt backdoor die aanvallers rootrechten op Ubuntu en Kali kon geven",
+   "published": "2026-12-26T09:20:18Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

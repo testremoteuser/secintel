@@ -1,7 +1,1282 @@
 {
- "generated": "2026-12-25T12:03:10Z",
+ "generated": "2026-12-26T11:33:33Z",
  "archives": [],
  "articles": [
+  {
+   "id": "b20132f7f686",
+   "title": "Chromium CVE-2026-153154: Use after free in Browser in Google Chrome on on Windows",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-26T11:33:32Z",
+   "firstSeen": "2026-12-26T11:33:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153154",
+     "title": "Chromium CVE-2026-153154: Use after free in Browser in Google Chrome on on Windows",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153154"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00643,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "c4eddc807a35",
+   "title": "Chromium CVE-2026-153158: Out of bounds write in Media in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-26T11:33:32Z",
+   "firstSeen": "2026-12-26T11:33:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153158",
+     "title": "Chromium CVE-2026-153158: Out of bounds write in Media in Google Chrome",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153158"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00643,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "c6be8a2b5972",
+   "title": "Chromium CVE-2026-153172: Use after free in Navigation in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-26T11:33:32Z",
+   "firstSeen": "2026-12-26T11:33:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153172",
+     "title": "Chromium CVE-2026-153172: Use after free in Navigation in Google Chrome",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153172"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00643,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "fc8eb87ed540",
+   "title": "Chromium CVE-2026-153175: Use after free in Model in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-26T11:33:32Z",
+   "firstSeen": "2026-12-26T11:33:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153175",
+     "title": "Chromium CVE-2026-153175: Use after free in Model in Google Chrome",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153175"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00643,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "54d19a3332bd",
+   "title": "Chromium CVE-2026-153191: Use after free in Auth in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-26T11:33:32Z",
+   "firstSeen": "2026-12-26T11:33:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153191",
+     "title": "Chromium CVE-2026-153191: Use after free in Auth in Google Chrome",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153191"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00643,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "f3439e79d23e",
+   "title": "Chromium CVE-2026-153193: Use after free in Auth in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-26T11:33:32Z",
+   "firstSeen": "2026-12-26T11:33:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153193",
+     "title": "Chromium CVE-2026-153193: Use after free in Auth in Google Chrome",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153193"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00643,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "5f9c95a9d0ce",
+   "title": "Chromium CVE-2026-153220: Use after free in TabStrip in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-26T11:33:32Z",
+   "firstSeen": "2026-12-26T11:33:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153220",
+     "title": "Chromium CVE-2026-153220: Use after free in TabStrip in Google Chrome",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153220"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00643,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "9b663915532f",
+   "title": "Chromium CVE-2026-153221: Use after free in Translate in Google Chrome on on Android",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-26T11:33:32Z",
+   "firstSeen": "2026-12-26T11:33:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153221",
+     "title": "Chromium CVE-2026-153221: Use after free in Translate in Google Chrome on on Android",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153221"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00643,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "df4fcf2d9b94",
+   "title": "Chromium CVE-2026-153225: Use after free in Media in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-26T11:33:32Z",
+   "firstSeen": "2026-12-26T11:33:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153225",
+     "title": "Chromium CVE-2026-153225: Use after free in Media in Google Chrome",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153225"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00643,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "3be2ceb72688",
+   "title": "Chromium CVE-2026-153228: Use after free in Safebrowsing in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-26T11:33:32Z",
+   "firstSeen": "2026-12-26T11:33:32Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153228",
+     "title": "Chromium CVE-2026-153228: Use after free in Safebrowsing in Google Chrome",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153228"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00643,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "8b930e33a83f",
+   "title": "Chromium CVE-2026-153128: Use after free in SidePanel in Google Chrome",
+   "summary": "Information published.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-19T05:53:06Z",
+   "updated": "2026-12-26T11:32:18Z",
+   "firstSeen": "2026-12-26T11:32:18Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153128",
+     "title": "Chromium CVE-2026-153128: Use after free in SidePanel in Google Chrome",
+     "published": "2026-12-19T05:53:06Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153128"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00643,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "c8a453f95036",
+   "title": "Chromium CVE-2026-153119: Use after free in Navigation in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-26T11:32:18Z",
+   "firstSeen": "2026-12-26T11:32:18Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153119",
+     "title": "Chromium CVE-2026-153119: Use after free in Navigation in Google Chrome",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153119"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00643,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "f8eca4f778c1",
+   "title": "Chromium CVE-2026-153120: Use after free in Downloads in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-26T11:32:18Z",
+   "firstSeen": "2026-12-26T11:32:18Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153120",
+     "title": "Chromium CVE-2026-153120: Use after free in Downloads in Google Chrome",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153120"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00643,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "e9aca1530bce",
+   "title": "Chromium CVE-2026-153140: Use after free in Safebrowsing in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-26T11:32:18Z",
+   "firstSeen": "2026-12-26T11:32:18Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153140",
+     "title": "Chromium CVE-2026-153140: Use after free in Safebrowsing in Google Chrome",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153140"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00643,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "8c1e25c6e72f",
+   "title": "Chromium CVE-2026-153143: Use after free in WebGL in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-26T11:32:18Z",
+   "firstSeen": "2026-12-26T11:32:18Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153143",
+     "title": "Chromium CVE-2026-153143: Use after free in WebGL in Google Chrome",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153143"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00643,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "5565d50fcfe7",
+   "title": "Chromium CVE-2026-153152: Use after free in Views in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "categories": [
+    "kwetsbaarheden",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-18T16:00:00Z",
+   "updated": "2026-12-26T11:32:18Z",
+   "firstSeen": "2026-12-26T11:32:18Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Microsoft Security Update Guide",
+     "type": "leverancier",
+     "reliability": 4,
+     "primary": true,
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153152",
+     "title": "Chromium CVE-2026-153152: Use after free in Views in Google Chrome",
+     "published": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "cves": [
+    "CVE-2026-153152"
+   ],
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+   },
+   "likelihood": {
+    "kev": false,
+    "epss": 0.00643,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "84cd485d5a84",
+   "title": "Google ontdekt backdoor die aanvallers rootrechten op Ubuntu en Kali kon geven",
+   "summary": "Google heeft een backdoor in Anacron ontdekt. Dat is software die standaard bij Linux-distro's Ubuntu, Debian en Kali Linux wordt geleverd. Al een jaar lang kon een aanvaller met beperkte toegang tot een Linux-pc daarmee rootrechten krijgen. De kwetsbaarheid is inmiddels gepatcht.",
+   "categories": [
+    "aanvallen",
+    "kwetsbaarheden"
+   ],
+   "region": "NL",
+   "published": "2026-12-26T09:20:18Z",
+   "updated": "2026-12-26T09:20:18Z",
+   "firstSeen": "2026-12-26T11:31:04Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Tweakers",
+     "url": "https://tweakers.net/nieuws/255944/google-ontdekt-backdoor-die-aanvallers-rootrechten-op-ubuntu-en-kali-kon-geven.html",
+     "title": "Google ontdekt backdoor die aanvallers rootrechten op Ubuntu en Kali kon geven",
+     "published": "2026-12-26T09:20:18Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 2,
+    "reason": "Geraakt: Nederland.",
+    "microsoft": false,
+    "nl": true,
+    "eu": true,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "b9394972bca7",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction…",
+   "categories": [
+    "aanvallen"
+   ],
+   "region": "INT",
+   "published": "2026-12-26T08:47:44Z",
+   "updated": "2026-12-26T08:47:44Z",
+   "firstSeen": "2026-12-26T11:31:04Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+     "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+     "published": "2026-12-26T08:47:44Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "90da9cebf1c7",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24,…",
+   "categories": [
+    "aanvallen"
+   ],
+   "region": "INT",
+   "published": "2026-12-26T06:46:11Z",
+   "updated": "2026-12-26T06:46:11Z",
+   "firstSeen": "2026-12-26T11:31:04Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+     "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+     "published": "2026-12-26T06:46:11Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "c160a64b505c",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various…",
+   "categories": [
+    "aanvallen"
+   ],
+   "region": "INT",
+   "published": "2026-12-25T22:10:54Z",
+   "updated": "2026-12-25T22:10:54Z",
+   "firstSeen": "2026-12-26T11:31:04Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+     "published": "2026-12-25T22:10:54Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "e24ba72ff7ed",
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are…",
+   "categories": [
+    "aanvallen"
+   ],
+   "region": "INT",
+   "published": "2026-12-25T18:28:52Z",
+   "updated": "2026-12-25T18:28:52Z",
+   "firstSeen": "2026-12-26T11:31:04Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+     "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+     "published": "2026-12-25T18:28:52Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "89c144aa7398",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected.…",
+   "categories": [
+    "aanvallen",
+    "kwetsbaarheden"
+   ],
+   "region": "INT",
+   "published": "2026-12-25T17:19:21Z",
+   "updated": "2026-12-25T17:19:21Z",
+   "firstSeen": "2026-12-26T11:31:04Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+     "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+     "published": "2026-12-25T17:19:21Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "e0673355fb32",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today…",
+   "categories": [
+    "kwetsbaarheden"
+   ],
+   "region": "INT",
+   "published": "2026-12-25T15:53:47Z",
+   "updated": "2026-12-25T15:53:47Z",
+   "firstSeen": "2026-12-26T11:31:04Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+     "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+     "published": "2026-12-25T15:53:47Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "e6998bf9b3b9",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+   "categories": [
+    "aanvallen"
+   ],
+   "region": "INT",
+   "published": "2026-12-25T15:21:32Z",
+   "updated": "2026-12-25T15:21:32Z",
+   "firstSeen": "2026-12-26T11:31:04Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+     "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+     "published": "2026-12-25T15:21:32Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 1,
+    "reason": "Geraakt: geen kerngebied.",
+    "microsoft": false,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "87fb8dfb785e",
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .",
+   "categories": [
+    "aanvallen",
+    "microsoft"
+   ],
+   "region": "INT",
+   "published": "2026-12-25T12:33:46Z",
+   "updated": "2026-12-25T12:33:46Z",
+   "firstSeen": "2026-12-26T11:31:04Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+     "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+     "published": "2026-12-25T12:33:46Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 4
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Gemiddeld",
+   "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 3,
+    "reason": "Geraakt: Microsoft-ecosysteem.",
+    "microsoft": true,
+    "nl": false,
+    "eu": false,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
+  {
+   "id": "729364fee1ce",
+   "title": "Datalek bij leverancier raakt 198.000 Achmea- en 115.000 Menzis-klanten",
+   "summary": "Honderdduizenden klanten van onder andere Achmea, Menzis en DELA zijn getroffen door een datalek. Dat gebeurde bij Serrala, een leverancier die online betalingsbevestigingen regelt. Het gaat voor zover bekend alleen om gegevens uit betaalbevestigingen, niet om medische dossiers.",
+   "categories": [
+    "datalekken"
+   ],
+   "region": "NL",
+   "published": "2026-12-25T12:11:34Z",
+   "updated": "2026-12-25T12:11:34Z",
+   "firstSeen": "2026-12-26T11:31:04Z",
+   "eventDate": "",
+   "sources": [
+    {
+     "name": "Tweakers",
+     "url": "https://tweakers.net/nieuws/255942/datalek-bij-leverancier-raakt-198000-achmea-en-115000-menzis-klanten.html",
+     "title": "Datalek bij leverancier raakt 198.000 Achmea- en 115.000 Menzis-klanten",
+     "published": "2026-12-25T12:11:34Z",
+     "primary": false,
+     "type": "media",
+     "reliability": 3
+    }
+   ],
+   "cves": [],
+   "severity": {},
+   "likelihood": {
+    "kev": false,
+    "exploitedReported": false
+   },
+   "legalStatus": "",
+   "analysisType": "automatisch",
+   "priority": "Hoog",
+   "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+   "actionRequired": false,
+   "relevance": {
+    "score": 2,
+    "reason": "Geraakt: Nederland.",
+    "microsoft": false,
+    "nl": true,
+    "eu": true,
+    "government": false
+   },
+   "hasAnalysis": false
+  },
   {
    "id": "e9eef1cb6222",
    "title": "Chromium CVE-2026-153107: Use after free in ServiceWorker in Google Chrome",
@@ -25424,7 +26699,7 @@
    "id": "9102bbd0f5a1",
    "kind": "bundel",
    "title": "Microsoft Security Update Guide 19 december 2026: Microsoft Edge (Chromium) (3 kwetsbaarheden)",
-   "summary": "Dit is een bundel, geen los incident. Op 19 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 3: 3 alleen hier (3x Gemiddeld) . Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+   "summary": "Dit is een bundel, geen los incident. Op 19 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 3: 2 alleen hier (2x Gemiddeld) en 1 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
    "categories": [
     "kwetsbaarheden",
     "microsoft"
@@ -25450,7 +26725,10 @@
     "CVE-2026-153233",
     "CVE-2026-153311"
    ],
-   "severity": {},
+   "severity": {
+    "cvss": 9.6,
+    "source": "NVD"
+   },
    "likelihood": {
     "kev": false,
     "exploitedReported": false
@@ -25468,7 +26746,7 @@
     "eu": false,
     "government": false
    },
-   "bundleCount": 3,
+   "bundleCount": 2,
    "hasAnalysis": false
   },
   {
@@ -26194,7 +27472,7 @@
    "id": "b2a1d2c8175e",
    "kind": "bundel",
    "title": "Microsoft Security Update Guide 18 december 2026: Microsoft Edge (Chromium), deel 1 van 8 (30 kwetsbaarheden)",
-   "summary": "Dit is een bundel, geen los incident. Op 18 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 23 alleen hier (23x Gemiddeld) en 7 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+   "summary": "Dit is een bundel, geen los incident. Op 18 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 21 alleen hier (21x Gemiddeld) en 9 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
    "categories": [
     "kwetsbaarheden",
     "microsoft"
@@ -26268,14 +27546,14 @@
     "eu": false,
     "government": false
    },
-   "bundleCount": 23,
+   "bundleCount": 21,
    "hasAnalysis": false
   },
   {
    "id": "a4c078dbeffd",
    "kind": "bundel",
    "title": "Microsoft Security Update Guide 18 december 2026: Microsoft Edge (Chromium), deel 2 van 8 (30 kwetsbaarheden)",
-   "summary": "Dit is een bundel, geen los incident. Op 18 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 30 alleen hier (30x Gemiddeld) . Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+   "summary": "Dit is een bundel, geen los incident. Op 18 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 25 alleen hier (25x Gemiddeld) en 5 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
    "categories": [
     "kwetsbaarheden",
     "microsoft"
@@ -26329,7 +27607,7 @@
     "CVE-2026-153159"
    ],
    "severity": {
-    "cvss": 8.8,
+    "cvss": 9.6,
     "source": "NVD"
    },
    "likelihood": {
@@ -26349,14 +27627,14 @@
     "eu": false,
     "government": false
    },
-   "bundleCount": 30,
+   "bundleCount": 25,
    "hasAnalysis": false
   },
   {
    "id": "aa8a77b181ae",
    "kind": "bundel",
    "title": "Microsoft Security Update Guide 18 december 2026: Microsoft Edge (Chromium), deel 3 van 8 (30 kwetsbaarheden)",
-   "summary": "Dit is een bundel, geen los incident. Op 18 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 29 alleen hier (29x Gemiddeld) en 1 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+   "summary": "Dit is een bundel, geen los incident. Op 18 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 27 alleen hier (27x Gemiddeld) en 3 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
    "categories": [
     "kwetsbaarheden",
     "microsoft"
@@ -26430,14 +27708,14 @@
     "eu": false,
     "government": false
    },
-   "bundleCount": 29,
+   "bundleCount": 27,
    "hasAnalysis": false
   },
   {
    "id": "feee85608e8b",
    "kind": "bundel",
    "title": "Microsoft Security Update Guide 18 december 2026: Microsoft Edge (Chromium), deel 4 van 8 (30 kwetsbaarheden)",
-   "summary": "Dit is een bundel, geen los incident. Op 18 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 29 alleen hier (29x Gemiddeld) en 1 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+   "summary": "Dit is een bundel, geen los incident. Op 18 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 25 alleen hier (25x Gemiddeld) en 5 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
    "categories": [
     "kwetsbaarheden",
     "microsoft"
@@ -26511,14 +27789,14 @@
     "eu": false,
     "government": false
    },
-   "bundleCount": 29,
+   "bundleCount": 25,
    "hasAnalysis": false
   },
   {
    "id": "534845c6fbe2",
    "kind": "bundel",
    "title": "Microsoft Security Update Guide 18 december 2026: Microsoft Edge (Chromium), deel 5 van 8 (30 kwetsbaarheden)",
-   "summary": "Dit is een bundel, geen los incident. Op 18 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 27 alleen hier (27x Gemiddeld) en 3 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+   "summary": "Dit is een bundel, geen los incident. Op 18 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 25 alleen hier (25x Gemiddeld) en 5 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
    "categories": [
     "kwetsbaarheden",
     "microsoft"
@@ -26592,7 +27870,7 @@
     "eu": false,
     "government": false
    },
-   "bundleCount": 27,
+   "bundleCount": 25,
    "hasAnalysis": false
   },
   {

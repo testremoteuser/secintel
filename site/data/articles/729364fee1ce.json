@@ -1,0 +1,45 @@
+{
+ "id": "729364fee1ce",
+ "title": "Datalek bij leverancier raakt 198.000 Achmea- en 115.000 Menzis-klanten",
+ "summary": "Honderdduizenden klanten van onder andere Achmea, Menzis en DELA zijn getroffen door een datalek. Dat gebeurde bij Serrala, een leverancier die online betalingsbevestigingen regelt. Het gaat voor zover bekend alleen om gegevens uit betaalbevestigingen, niet om medische dossiers.",
+ "categories": [
+  "datalekken"
+ ],
+ "region": "NL",
+ "published": "2026-12-25T12:11:34Z",
+ "updated": "2026-12-25T12:11:34Z",
+ "firstSeen": "2026-12-26T11:31:04Z",
+ "eventDate": "",
+ "sources": [
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/nieuws/255942/datalek-bij-leverancier-raakt-198000-achmea-en-115000-menzis-klanten.html",
+   "title": "Datalek bij leverancier raakt 198.000 Achmea- en 115.000 Menzis-klanten",
+   "published": "2026-12-25T12:11:34Z",
+   "primary": false,
+   "type": "media",
+   "reliability": 3
+  }
+ ],
+ "cves": [],
+ "severity": {},
+ "likelihood": {
+  "kev": false,
+  "exploitedReported": false
+ },
+ "legalStatus": "",
+ "analysis": null,
+ "analysisType": "automatisch",
+ "updates": [],
+ "priority": "Hoog",
+ "priorityReason": "Aanval of datalek met mogelijke impact op Europese of publieke organisaties. (automatische regel)",
+ "actionRequired": false,
+ "relevance": {
+  "score": 2,
+  "reason": "Geraakt: Nederland.",
+  "microsoft": false,
+  "nl": true,
+  "eu": true,
+  "government": false
+ }
+}

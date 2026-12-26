@@ -2,7 +2,7 @@
  "id": "9102bbd0f5a1",
  "kind": "bundel",
  "title": "Microsoft Security Update Guide 19 december 2026: Microsoft Edge (Chromium) (3 kwetsbaarheden)",
- "summary": "Dit is een bundel, geen los incident. Op 19 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 3: 3 alleen hier (3x Gemiddeld) . Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+ "summary": "Dit is een bundel, geen los incident. Op 19 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 3: 2 alleen hier (2x Gemiddeld) en 1 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
  "categories": [
   "kwetsbaarheden",
   "microsoft"
@@ -28,7 +28,10 @@
   "CVE-2026-153233",
   "CVE-2026-153311"
  ],
- "severity": {},
+ "severity": {
+  "cvss": 9.6,
+  "source": "NVD"
+ },
  "likelihood": {
   "kev": false,
   "exploitedReported": false
@@ -66,28 +69,30 @@
     "summary": "Information published.",
     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153128",
     "published": "2026-12-19T05:53:06Z",
-    "cvss": null,
-    "cvssVector": null,
+    "cvss": 9.6,
+    "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
     "epss": 0.00643,
     "kev": false,
     "exploited": false,
-    "articleId": null,
+    "articleId": "8b930e33a83f",
     "legacyId": "8b930e33a83f",
-    "standalone": null,
-    "priority": "Gemiddeld",
-    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "standalone": "prioriteit Hoog",
+    "priority": "Hoog",
+    "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
     "relevance": {
      "score": 3,
      "reason": "Geraakt: Microsoft-ecosysteem."
     },
     "assessment": {
-     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "severity": "CVSS 9.6 (kritiek), vector CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H.",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
      "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
-     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+     "priority": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)"
     },
-    "nvdChecked": null
+    "nvdChecked": "2026-12-26T11:31:45Z",
+    "standaloneAxis": "prioriteit",
+    "promoted": true
    },
    {
     "cve": "CVE-2026-153233",
@@ -136,7 +141,7 @@
     "published": "2026-12-19T05:53:15Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00404,
+    "epss": 0.00437,
     "kev": false,
     "exploited": false,
     "articleId": null,

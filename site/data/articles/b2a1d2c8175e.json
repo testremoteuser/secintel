@@ -2,7 +2,7 @@
  "id": "b2a1d2c8175e",
  "kind": "bundel",
  "title": "Microsoft Security Update Guide 18 december 2026: Microsoft Edge (Chromium), deel 1 van 8 (30 kwetsbaarheden)",
- "summary": "Dit is een bundel, geen los incident. Op 18 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 23 alleen hier (23x Gemiddeld) en 7 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
+ "summary": "Dit is een bundel, geen los incident. Op 18 december 2026 publiceerde Microsoft kwetsbaarheden in de categorie Microsoft Edge (Chromium). Deze bundel bevat er 30: 21 alleen hier (21x Gemiddeld) en 9 die als los bericht zijn gepubliceerd omdat ze actief worden misbruikt, ernstig zijn of een kernproduct raken. Elke kwetsbaarheid wordt opnieuw beoordeeld en kan later alsnog een los bericht worden. Zoek of filter de lijst op CVE, product of prioriteit.",
  "categories": [
   "kwetsbaarheden",
   "microsoft"
@@ -98,7 +98,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": 8.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "epss": 0.00689,
+    "epss": 0.00708,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -132,7 +132,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": 8.3,
     "cvssVector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
-    "epss": 0.00698,
+    "epss": 0.00718,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -166,7 +166,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.0037,
+    "epss": 0.00381,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -198,9 +198,9 @@
     "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153099",
     "published": "2026-12-18T16:00:00Z",
-    "cvss": null,
-    "cvssVector": null,
-    "epss": 0.00631,
+    "cvss": 8.8,
+    "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "epss": 0.00649,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -213,13 +213,13 @@
      "reason": "Geraakt: Microsoft-ecosysteem."
     },
     "assessment": {
-     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "severity": "CVSS 8.8 (hoog), vector CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H.",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
      "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },
-    "nvdChecked": null
+    "nvdChecked": "2026-12-26T11:31:19Z"
    },
    {
     "cve": "CVE-2026-153100",
@@ -268,9 +268,9 @@
     "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153101",
     "published": "2026-12-18T16:00:00Z",
-    "cvss": null,
-    "cvssVector": null,
-    "epss": 0.00631,
+    "cvss": 8.8,
+    "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "epss": 0.00649,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -283,13 +283,13 @@
      "reason": "Geraakt: Microsoft-ecosysteem."
     },
     "assessment": {
-     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "severity": "CVSS 8.8 (hoog), vector CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H.",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
      "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },
-    "nvdChecked": null
+    "nvdChecked": "2026-12-26T11:31:26Z"
    },
    {
     "cve": "CVE-2026-153102",
@@ -480,7 +480,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00284,
+    "epss": 0.00292,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -514,7 +514,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00231,
+    "epss": 0.00257,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -529,7 +529,7 @@
     "assessment": {
      "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
-     "likelihood": "EPSS 0.2% kans op misbruik binnen 30 dagen.",
+     "likelihood": "EPSS 0.3% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
      "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
     },
@@ -548,7 +548,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.0037,
+    "epss": 0.00381,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -582,7 +582,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00295,
+    "epss": 0.00304,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -616,7 +616,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.00575,
+    "epss": 0.00576,
     "kev": false,
     "exploited": false,
     "articleId": null,
@@ -856,28 +856,30 @@
     "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153119",
     "published": "2026-12-18T16:00:00Z",
-    "cvss": null,
-    "cvssVector": null,
-    "epss": 0.00642,
+    "cvss": 9.6,
+    "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "epss": 0.00643,
     "kev": false,
     "exploited": false,
-    "articleId": null,
+    "articleId": "c8a453f95036",
     "legacyId": "c8a453f95036",
-    "standalone": null,
-    "priority": "Gemiddeld",
-    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "standalone": "prioriteit Hoog",
+    "priority": "Hoog",
+    "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
     "relevance": {
      "score": 3,
      "reason": "Geraakt: Microsoft-ecosysteem."
     },
     "assessment": {
-     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "severity": "CVSS 9.6 (kritiek), vector CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H.",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
      "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
-     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+     "priority": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)"
     },
-    "nvdChecked": null
+    "nvdChecked": "2026-12-26T11:31:52Z",
+    "standaloneAxis": "prioriteit",
+    "promoted": true
    },
    {
     "cve": "CVE-2026-153120",
@@ -890,28 +892,30 @@
     "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153120",
     "published": "2026-12-18T16:00:00Z",
-    "cvss": null,
-    "cvssVector": null,
-    "epss": 0.00642,
+    "cvss": 9.6,
+    "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "epss": 0.00643,
     "kev": false,
     "exploited": false,
-    "articleId": null,
+    "articleId": "f8eca4f778c1",
     "legacyId": "f8eca4f778c1",
-    "standalone": null,
-    "priority": "Gemiddeld",
-    "priorityReason": "Relevant om te beoordelen of voor te bereiden. (automatische regel)",
+    "standalone": "prioriteit Hoog",
+    "priority": "Hoog",
+    "priorityReason": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)",
     "relevance": {
      "score": 3,
      "reason": "Geraakt: Microsoft-ecosysteem."
     },
     "assessment": {
-     "severity": "CVSS niet beschikbaar (NVD heeft nog geen score of is niet bevraagd).",
+     "severity": "CVSS 9.6 (kritiek), vector CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H.",
      "exploitation": "Geen misbruik gemeld en niet in CISA KEV.",
      "likelihood": "EPSS 0.6% kans op misbruik binnen 30 dagen.",
      "relevance": "Geraakt: Microsoft-ecosysteem.",
-     "priority": "Relevant om te beoordelen of voor te bereiden. (automatische regel)"
+     "priority": "CVSS 9.6 in veelgebruikte software; geen bevestigd misbruik gevonden. (automatische regel)"
     },
-    "nvdChecked": null
+    "nvdChecked": "2026-12-26T11:31:58Z",
+    "standaloneAxis": "prioriteit",
+    "promoted": true
    },
    {
     "cve": "CVE-2026-153121",
@@ -994,7 +998,7 @@
     "published": "2026-12-18T16:00:00Z",
     "cvss": null,
     "cvssVector": null,
-    "epss": 0.0037,
+    "epss": 0.00381,
     "kev": false,
     "exploited": false,
     "articleId": null,
